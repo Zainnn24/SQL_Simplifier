@@ -1,0 +1,6 @@
+{
+  "schema_sql": "CREATE TABLE jobs (row_id BIGINT NOT NULL, start_day BIGINT NOT NULL, end_day BIGINT NOT NULL, CHECK (start_day <= end_day))",
+  "original_sql": "SELECT row_id FROM jobs WHERE start_day >= 10 AND end_day >= 10",
+  "candidate_sql": "SELECT row_id FROM jobs WHERE end_day >= 10",
+  "timeout_ms": 5000
+}
