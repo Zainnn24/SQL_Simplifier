@@ -1,0 +1,23 @@
+{
+  "task_id": "D2-03",
+  "family": "D2",
+  "split": "test",
+  "schema_sql": "CREATE TABLE sensor_windows (row_id BIGINT NOT NULL, reading BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM sensor_windows WHERE (reading > 4 AND reading <= 2) OR (reading >= 10 AND reading <= 13)",
+  "reference_sql": "SELECT row_id FROM sensor_windows WHERE reading >= 10 AND reading <= 13",
+  "sample_rows": [
+    {"row_id": 1, "reading": 1},
+    {"row_id": 2, "reading": 2},
+    {"row_id": 3, "reading": 3},
+    {"row_id": 4, "reading": 4},
+    {"row_id": 5, "reading": 5},
+    {"row_id": 6, "reading": 9},
+    {"row_id": 7, "reading": 10},
+    {"row_id": 8, "reading": 13},
+    {"row_id": 9, "reading": 14}
+  ],
+  "expected_rows": [[7],[8]],
+  "derivation": "The first branch requires a reading both above 4 and at most 2, so it is impossible. The disjoint live interval from 10 through 13 determines the result.",
+  "source": "Team-derived variant of the D2 seed with an independent live interval.",
+  "error_exposed": "Returning FALSE loses rows 7 and 8 in the live interval. Keeping only reading > 4 from the impossible branch admits rows 5, 6, and 9."
+}

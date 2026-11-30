@@ -1,0 +1,17 @@
+{
+  "task_id": "D2-02",
+  "family": "D2",
+  "split": "test",
+  "schema_sql": "CREATE TABLE margin_checks (row_id BIGINT NOT NULL, margin_cents BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM margin_checks WHERE margin_cents >= 8 AND margin_cents < 8",
+  "reference_sql": "SELECT row_id FROM margin_checks WHERE FALSE",
+  "sample_rows": [
+    {"row_id": 1, "margin_cents": 7},
+    {"row_id": 2, "margin_cents": 8},
+    {"row_id": 3, "margin_cents": 9}
+  ],
+  "expected_rows": [],
+  "derivation": "The lower bound includes its endpoint, and the strict upper bound excludes that same endpoint and every larger value. The two conditions have no shared values.",
+  "source": "Team-derived variant of the D2 seed where strict and inclusive bounds meet at one endpoint.",
+  "error_exposed": "Changing the strict upper bound to margin_cents <= 8 incorrectly accepts row 2 at the shared endpoint."
+}

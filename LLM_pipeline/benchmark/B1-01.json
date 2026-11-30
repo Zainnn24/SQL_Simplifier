@@ -1,0 +1,18 @@
+{
+  "task_id": "B1-01",
+  "family": "B1",
+  "split": "test",
+  "schema_sql": "CREATE TABLE shipments (row_id BIGINT NOT NULL, weight_kg BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM shipments WHERE weight_kg > 20 AND weight_kg > 5",
+  "reference_sql": "SELECT row_id FROM shipments WHERE weight_kg > 20",
+  "sample_rows": [
+    {"row_id": 1, "weight_kg": 5},
+    {"row_id": 2, "weight_kg": 6},
+    {"row_id": 3, "weight_kg": 20},
+    {"row_id": 4, "weight_kg": 21}
+  ],
+  "expected_rows": [[4]],
+  "derivation": "A weight greater than 20 is necessarily greater than 5. The stronger lower bound already guarantees the weaker one.",
+  "source": "B1 seed in data/SQL_Predicate_Family_Examples.sql, adapted from Apache Calcite RexProgramTest.java testSimplifyFilter at commit 57ad4ff.",
+  "error_exposed": "Keeping only weight_kg > 5 incorrectly accepts rows 2 and 3. Changing the stronger bound to weight_kg >= 20 also incorrectly accepts row 3."
+}

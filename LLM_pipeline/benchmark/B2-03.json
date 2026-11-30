@@ -1,0 +1,21 @@
+{
+  "task_id": "B2-03",
+  "family": "B2",
+  "split": "test",
+  "schema_sql": "CREATE TABLE pack_counts (row_id BIGINT NOT NULL, item_count BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM pack_counts WHERE item_count = 6 AND item_count >= 4 AND item_count < 9",
+  "reference_sql": "SELECT row_id FROM pack_counts WHERE item_count = 6",
+  "sample_rows": [
+    {"row_id": 1, "item_count": 3},
+    {"row_id": 2, "item_count": 4},
+    {"row_id": 3, "item_count": 5},
+    {"row_id": 4, "item_count": 6},
+    {"row_id": 5, "item_count": 7},
+    {"row_id": 6, "item_count": 8},
+    {"row_id": 7, "item_count": 9}
+  ],
+  "expected_rows": [[4]],
+  "derivation": "The value 6 satisfies both bounds at 4 and 9. Any row meeting the equality therefore already satisfies each extra comparison.",
+  "source": "Team-derived variant of the B2 seed with two bounds implied by the same equality.",
+  "error_exposed": "Keeping the range item_count >= 4 AND item_count < 9 while losing the equality wrongly accepts rows 2, 3, 5, and 6."
+}

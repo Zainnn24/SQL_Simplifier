@@ -1,0 +1,18 @@
+{
+  "task_id": "B1-03",
+  "family": "B1",
+  "split": "test",
+  "schema_sql": "CREATE TABLE ranked_entries (row_id BIGINT NOT NULL, score_tick BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM ranked_entries WHERE score_tick >= -2 AND score_tick > -2",
+  "reference_sql": "SELECT row_id FROM ranked_entries WHERE score_tick > -2",
+  "sample_rows": [
+    {"row_id": 1, "score_tick": -3},
+    {"row_id": 2, "score_tick": -2},
+    {"row_id": 3, "score_tick": -1},
+    {"row_id": 4, "score_tick": 0}
+  ],
+  "expected_rows": [[3],[4]],
+  "derivation": "The bounds share an endpoint. A score strictly above -2 already meets the inclusive bound, so the strict comparison alone suffices.",
+  "source": "Team-derived variant of the B1 seed mixing strict and inclusive bounds at the same endpoint.",
+  "error_exposed": "Keeping only score_tick >= -2 incorrectly includes row 2 at the shared endpoint."
+}

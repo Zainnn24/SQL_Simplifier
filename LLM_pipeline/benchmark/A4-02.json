@@ -1,0 +1,18 @@
+{
+  "task_id": "A4-02",
+  "family": "A4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE flight_readings (row_id BIGINT NOT NULL, wind_kph BIGINT NOT NULL, visibility_m BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM flight_readings WHERE NOT ((NOT (wind_kph <= 20)) OR (NOT (visibility_m >= 500)))",
+  "reference_sql": "SELECT row_id FROM flight_readings WHERE wind_kph <= 20 AND visibility_m >= 500",
+  "sample_rows": [
+    {"row_id": 1, "wind_kph": 20, "visibility_m": 499},
+    {"row_id": 2, "wind_kph": 20, "visibility_m": 500},
+    {"row_id": 3, "wind_kph": 21, "visibility_m": 499},
+    {"row_id": 4, "wind_kph": 21, "visibility_m": 500}
+  ],
+  "expected_rows": [[2]],
+  "derivation": "Negating the inner disjunction requires both inner negations to be false. Removing the double negations therefore gives the conjunction of the wind and visibility comparisons.",
+  "source": "Team-derived dual of A4-01 with OR between the two inner negations.",
+  "error_exposed": "Keeping OR between the restored comparisons incorrectly accepts rows 1 and 4. Each satisfies only one of the two required thresholds."
+}

@@ -1,0 +1,20 @@
+{
+  "task_id": "D2-04",
+  "family": "D2",
+  "split": "test",
+  "schema_sql": "CREATE TABLE alert_queue (row_id BIGINT NOT NULL, ready_flag BIGINT NOT NULL, escalation_flag BIGINT NOT NULL, offset_units BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM alert_queue WHERE (ready_flag = 1 OR escalation_flag = 1) AND NOT (offset_units >= 5 AND offset_units < 3)",
+  "reference_sql": "SELECT row_id FROM alert_queue WHERE ready_flag = 1 OR escalation_flag = 1",
+  "sample_rows": [
+    {"row_id": 1, "ready_flag": 0, "escalation_flag": 0, "offset_units": 2},
+    {"row_id": 2, "ready_flag": 1, "escalation_flag": 0, "offset_units": 2},
+    {"row_id": 3, "ready_flag": 0, "escalation_flag": 1, "offset_units": 5},
+    {"row_id": 4, "ready_flag": 1, "escalation_flag": 1, "offset_units": 4},
+    {"row_id": 5, "ready_flag": 0, "escalation_flag": 0, "offset_units": 4},
+    {"row_id": 6, "ready_flag": 0, "escalation_flag": 1, "offset_units": 3}
+  ],
+  "expected_rows": [[2],[3],[4],[6]],
+  "derivation": "No offset can satisfy both bounds in the negated conjunction, so its negation is always true. The disjunction of the ready and escalation flags still determines row selection.",
+  "source": "Team-derived variant of the D2 seed with a negated contradiction inside a larger predicate.",
+  "error_exposed": "Changing AND inside the negation to OR wrongly rejects rows 2 and 3. Returning TRUE for the whole predicate wrongly accepts rows 1 and 5, whose flags are both off."
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "A3-02",
+  "family": "A3",
+  "split": "test",
+  "schema_sql": "CREATE TABLE dispatch_packages (row_id BIGINT NOT NULL, expedited_flag BIGINT NOT NULL, boxes BIGINT NOT NULL, value_cents BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM dispatch_packages WHERE (expedited_flag = 1 OR boxes >= 5) AND (expedited_flag = 1 OR value_cents >= 1000)",
+  "reference_sql": "SELECT row_id FROM dispatch_packages WHERE expedited_flag = 1 OR (boxes >= 5 AND value_cents >= 1000)",
+  "sample_rows": [
+    {"row_id": 1, "expedited_flag": 0, "boxes": 4, "value_cents": 999},
+    {"row_id": 2, "expedited_flag": 0, "boxes": 4, "value_cents": 1000},
+    {"row_id": 3, "expedited_flag": 0, "boxes": 5, "value_cents": 999},
+    {"row_id": 4, "expedited_flag": 0, "boxes": 5, "value_cents": 1000},
+    {"row_id": 5, "expedited_flag": 1, "boxes": 4, "value_cents": 999},
+    {"row_id": 6, "expedited_flag": 1, "boxes": 4, "value_cents": 1000},
+    {"row_id": 7, "expedited_flag": 1, "boxes": 5, "value_cents": 999},
+    {"row_id": 8, "expedited_flag": 1, "boxes": 5, "value_cents": 1000}
+  ],
+  "expected_rows": [[4],[5],[6],[7],[8]],
+  "derivation": "An expedited package satisfies both disjunctions through their shared branch. For any other package, both box count and value must reach their thresholds. This is the dual form of factoring.",
+  "source": "Team-derived dual of A3-01 with a shared disjunct in two clauses.",
+  "error_exposed": "Joining all three comparisons by OR incorrectly accepts rows 2 and 3. Dropping the expedited alternative loses rows 5, 6, and 7."
+}

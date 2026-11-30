@@ -1,0 +1,20 @@
+{
+  "task_id": "A3-03",
+  "family": "A3",
+  "split": "test",
+  "schema_sql": "CREATE TABLE special_shipments (row_id BIGINT NOT NULL, checked_flag BIGINT NOT NULL, volume_l BIGINT NOT NULL, weight_kg BIGINT NOT NULL, cold_flag BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM special_shipments WHERE (checked_flag = 1 AND volume_l > 60) OR (checked_flag = 1 AND weight_kg >= 30) OR (checked_flag = 1 AND cold_flag = 1)",
+  "reference_sql": "SELECT row_id FROM special_shipments WHERE checked_flag = 1 AND (volume_l > 60 OR weight_kg >= 30 OR cold_flag = 1)",
+  "sample_rows": [
+    {"row_id": 1, "checked_flag": 0, "volume_l": 61, "weight_kg": 30, "cold_flag": 1},
+    {"row_id": 2, "checked_flag": 1, "volume_l": 60, "weight_kg": 29, "cold_flag": 0},
+    {"row_id": 3, "checked_flag": 1, "volume_l": 61, "weight_kg": 29, "cold_flag": 0},
+    {"row_id": 4, "checked_flag": 1, "volume_l": 60, "weight_kg": 30, "cold_flag": 0},
+    {"row_id": 5, "checked_flag": 1, "volume_l": 60, "weight_kg": 29, "cold_flag": 1},
+    {"row_id": 6, "checked_flag": 1, "volume_l": 61, "weight_kg": 30, "cold_flag": 1}
+  ],
+  "expected_rows": [[3],[4],[5],[6]],
+  "derivation": "Every branch requires checked_flag = 1. Factoring out that condition preserves all three ways a checked shipment can qualify.",
+  "source": "Team-derived variant of A3-01 with one shared condition across three alternatives.",
+  "error_exposed": "Dropping the checked flag admits row 1. Dropping cold_flag = 1 after factoring loses row 5, which qualifies through that branch alone."
+}

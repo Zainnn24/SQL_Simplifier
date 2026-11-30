@@ -1,0 +1,22 @@
+{
+  "task_id": "A5-04",
+  "family": "A5",
+  "split": "test",
+  "schema_sql": "CREATE TABLE packing_queue (row_id BIGINT NOT NULL, region_code BIGINT NOT NULL, tier BIGINT NOT NULL, volume_l BIGINT NOT NULL, fragile_flag BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM packing_queue WHERE ((region_code = 2 AND tier >= 3) AND volume_l >= 10) OR (NOT (region_code = 2 AND tier >= 3) AND fragile_flag = 1) OR (volume_l >= 10 AND fragile_flag = 1)",
+  "reference_sql": "SELECT row_id FROM packing_queue WHERE ((region_code = 2 AND tier >= 3) AND volume_l >= 10) OR (NOT (region_code = 2 AND tier >= 3) AND fragile_flag = 1)",
+  "sample_rows": [
+    {"row_id": 1, "region_code": 2, "tier": 3, "volume_l": 10, "fragile_flag": 0},
+    {"row_id": 2, "region_code": 2, "tier": 2, "volume_l": 9, "fragile_flag": 1},
+    {"row_id": 3, "region_code": 1, "tier": 3, "volume_l": 9, "fragile_flag": 1},
+    {"row_id": 4, "region_code": 2, "tier": 3, "volume_l": 9, "fragile_flag": 1},
+    {"row_id": 5, "region_code": 2, "tier": 2, "volume_l": 10, "fragile_flag": 0},
+    {"row_id": 6, "region_code": 2, "tier": 3, "volume_l": 10, "fragile_flag": 1},
+    {"row_id": 7, "region_code": 2, "tier": 2, "volume_l": 10, "fragile_flag": 1},
+    {"row_id": 8, "region_code": 1, "tier": 3, "volume_l": 10, "fragile_flag": 0}
+  ],
+  "expected_rows": [[1],[2],[3],[6],[7]],
+  "derivation": "The selector is the entire region-and-tier conjunction. When both volume and fragility hold, a row already qualifies through the true or false case of that selector. Removing the consensus branch keeps both parts of the selector in both cases.",
+  "source": "Team-derived variant of A5-01 with a compound selector and samples for both selector cases.",
+  "error_exposed": "Keeping only region_code = 2 as the selector loses row 2 and accepts row 5. Keeping only tier >= 3 as the selector loses row 3 and accepts row 8."
+}

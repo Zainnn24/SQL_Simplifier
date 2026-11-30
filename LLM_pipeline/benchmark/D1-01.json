@@ -1,0 +1,17 @@
+{
+  "task_id": "D1-01",
+  "family": "D1",
+  "split": "dev",
+  "schema_sql": "CREATE TABLE tickets (row_id BIGINT NOT NULL, status_code BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM tickets WHERE status_code = 2 AND status_code = 9",
+  "reference_sql": "SELECT row_id FROM tickets WHERE FALSE",
+  "sample_rows": [
+    {"row_id": 1, "status_code": 1},
+    {"row_id": 2, "status_code": 2},
+    {"row_id": 3, "status_code": 9}
+  ],
+  "expected_rows": [],
+  "derivation": "One status_code cannot equal both 2 and 9. The conjunction is false for every legal row.",
+  "source": "D1 seed in data/SQL_Predicate_Family_Examples.sql, adapted from Apache Calcite RexProgramTest.java testSimplifyFilter at commit 57ad4ff.",
+  "error_exposed": "Keeping only status_code = 2 incorrectly accepts row 2. Keeping only status_code = 9 incorrectly accepts row 3. Changing AND to OR incorrectly accepts both rows."
+}

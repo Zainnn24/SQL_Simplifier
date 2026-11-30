@@ -1,0 +1,19 @@
+{
+  "task_id": "D1-02",
+  "family": "D1",
+  "split": "dev",
+  "schema_sql": "CREATE TABLE priority_slots (row_id BIGINT NOT NULL, slot_id BIGINT NOT NULL, override_flag BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM priority_slots WHERE (slot_id = 4 AND slot_id = 6) OR override_flag = 1",
+  "reference_sql": "SELECT row_id FROM priority_slots WHERE override_flag = 1",
+  "sample_rows": [
+    {"row_id": 1, "slot_id": 4, "override_flag": 0},
+    {"row_id": 2, "slot_id": 6, "override_flag": 0},
+    {"row_id": 3, "slot_id": 5, "override_flag": 1},
+    {"row_id": 4, "slot_id": 4, "override_flag": 1},
+    {"row_id": 5, "slot_id": 5, "override_flag": 0}
+  ],
+  "expected_rows": [[3], [4]],
+  "derivation": "A slot_id cannot equal 4 and 6 at the same time, so the first OR branch is impossible. The independent override branch determines row selection.",
+  "source": "Team-derived variant of the D1 seed with an independent live alternative.",
+  "error_exposed": "Returning FALSE loses the override rows 3 and 4. Keeping either equality as a separate OR branch wrongly includes row 1 or row 2 with override_flag = 0."
+}

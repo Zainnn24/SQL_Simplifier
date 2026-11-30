@@ -1,0 +1,19 @@
+{
+  "task_id": "A4-04",
+  "family": "A4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE instrument_readings (row_id BIGINT NOT NULL, voltage_mv BIGINT NOT NULL, signal_level BIGINT NOT NULL, override_flag BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM instrument_readings WHERE NOT ((NOT (voltage_mv >= 1200 AND signal_level > 5)) AND (NOT (override_flag = 1)))",
+  "reference_sql": "SELECT row_id FROM instrument_readings WHERE (voltage_mv >= 1200 AND signal_level > 5) OR override_flag = 1",
+  "sample_rows": [
+    {"row_id": 1, "voltage_mv": 1199, "signal_level": 6, "override_flag": 0},
+    {"row_id": 2, "voltage_mv": 1200, "signal_level": 5, "override_flag": 0},
+    {"row_id": 3, "voltage_mv": 1200, "signal_level": 6, "override_flag": 0},
+    {"row_id": 4, "voltage_mv": 1199, "signal_level": 5, "override_flag": 1},
+    {"row_id": 5, "voltage_mv": 1200, "signal_level": 6, "override_flag": 1}
+  ],
+  "expected_rows": [[3],[4],[5]],
+  "derivation": "The first inner negation applies to a compound condition. De Morgan's law restores that conjunction as one alternative and the override comparison as the other.",
+  "source": "Team-derived variant of A4-01 with a compound comparison expression as one negated operand.",
+  "error_exposed": "Flattening the restored predicate into three OR comparisons wrongly includes rows 1 and 2. Dropping the override branch loses row 4."
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "A4-01",
+  "family": "A4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE readings (row_id BIGINT NOT NULL, temp_c BIGINT NOT NULL, pressure_kpa BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM readings WHERE NOT ((NOT (temp_c > 70)) AND (NOT (pressure_kpa >= 200)))",
+  "reference_sql": "SELECT row_id FROM readings WHERE temp_c > 70 OR pressure_kpa >= 200",
+  "sample_rows": [
+    {"row_id": 1, "temp_c": 70, "pressure_kpa": 199},
+    {"row_id": 2, "temp_c": 70, "pressure_kpa": 200},
+    {"row_id": 3, "temp_c": 71, "pressure_kpa": 199},
+    {"row_id": 4, "temp_c": 71, "pressure_kpa": 200}
+  ],
+  "expected_rows": [[2],[3],[4]],
+  "derivation": "De Morgan's law negates each inner negation and changes the conjunction to a disjunction. Double negation restores both original threshold comparisons.",
+  "source": "A4 seed in data/SQL_Predicate_Family_Examples.sql, applying De Morgan's law and double negation from Jarke and Koch, Query Optimization in Database Systems, Table 2.",
+  "error_exposed": "Keeping AND between the restored comparisons loses rows 2 and 3. Each of those rows meets exactly one threshold and must qualify."
+}

@@ -1,0 +1,21 @@
+{
+  "task_id": "A4-03",
+  "family": "A4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE motor_readings (row_id BIGINT NOT NULL, powered_flag BIGINT NOT NULL, temperature_c BIGINT NOT NULL, vibration_um BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM motor_readings WHERE powered_flag = 1 AND NOT ((NOT (temperature_c > 75)) AND (NOT (vibration_um >= 12)))",
+  "reference_sql": "SELECT row_id FROM motor_readings WHERE powered_flag = 1 AND (temperature_c > 75 OR vibration_um >= 12)",
+  "sample_rows": [
+    {"row_id": 1, "powered_flag": 0, "temperature_c": 76, "vibration_um": 12},
+    {"row_id": 2, "powered_flag": 1, "temperature_c": 75, "vibration_um": 11},
+    {"row_id": 3, "powered_flag": 1, "temperature_c": 76, "vibration_um": 11},
+    {"row_id": 4, "powered_flag": 1, "temperature_c": 75, "vibration_um": 12},
+    {"row_id": 5, "powered_flag": 0, "temperature_c": 75, "vibration_um": 12},
+    {"row_id": 6, "powered_flag": 1, "temperature_c": 76, "vibration_um": 12},
+    {"row_id": 7, "powered_flag": 0, "temperature_c": 76, "vibration_um": 11}
+  ],
+  "expected_rows": [[3],[4],[6]],
+  "derivation": "De Morgan's law and double negation give the disjunction of the temperature and vibration thresholds. The outer powered flag still applies to either way of meeting the thresholds.",
+  "source": "Team-derived variant of A4-01 with an independent guard around the identity.",
+  "error_exposed": "Dropping powered_flag = 1 admits rows 1, 5, and 7. Writing powered_flag = 1 AND temperature_c > 75 OR vibration_um >= 12 admits rows 1 and 5 by placing vibration outside the guard."
+}
