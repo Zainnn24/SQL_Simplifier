@@ -5,9 +5,10 @@ B3-01 through B3-04 and C1-01 through C1-04, Martin now contributes 32 tasks:
 eight families, four tasks per family, eight development tasks and 24 test tasks.
 The accepted starting revision was e25c0e2f2856f1157feeec1a51d5f9b2c0da85ae.
 
-All checks here are offline author checks. No evaluated model was called; these
-test tasks, reference answers and sample results were not used to tune a prompt.
-Independent approval and production-verifier confirmation remain outstanding.
+The stage 1, round 3 results below are offline author checks. No evaluated model
+was called; these test tasks, reference answers and sample results were not used
+to tune a prompt. Independent approval and production-verifier confirmation were
+outstanding at that author checkpoint; current handoffs are summarized at the end.
 
 ## Index of the 24 test tasks
 
@@ -53,6 +54,8 @@ shorter `stock_delta != 0` reference is the team's derivation.
 ## Existing development tasks: author node counts
 
 The eight existing JSON records and SQL seed file are unchanged.
+The pending production labels below record the stage 1, round 3 author checkpoint,
+not the status of the later production receipt.
 
 | Task | Original to reference nodes | Production verifier |
 | --- | --- | --- |
@@ -65,9 +68,9 @@ The eight existing JSON records and SQL seed file are unchanged.
 | [C1-03](C1-03.json) | 23 to 15 | PENDING_EXPERIMENT_A |
 | [C1-04](C1-04.json) | 23 to 15 | PENDING_EXPERIMENT_A |
 
-The same production status applies to all 24 test tasks. Author node counts for
-those tasks are stored separately from that status in the three JSON fixtures
-under `tests/fixtures/`. A signed integer is one literal, parentheses add no nodes,
+At that checkpoint the same pending production status applied to all 24 test
+tasks. Author node counts are stored separately from that status in the three
+JSON fixtures under `tests/fixtures/`. A signed integer is one literal, parentheses add no nodes,
 and each operator or column occurrence adds one. All 32 references strictly shrink.
 No solver verdict is fabricated or inferred from sample agreement.
 
@@ -88,8 +91,8 @@ literal ranks, while retaining integer adjacency and BIGINT endpoint roles.
 No normalized duplicate group was found among the 32 originals. Retaining literal
 relationships matters: a bound in a gap differs from a bound that clips a live
 interval; MIN/MAX bounds are not ordinary constants. This screening is not a proof
-that all possible structural duplicates have been excluded. Alvin still reviews
-family membership, boundary intent and substantive coverage independently.
+that all possible structural duplicates have been excluded. It does not replace
+independent assessment of family membership, boundary intent and substantive coverage.
 
 ## Representative negative checks for the 18 new variants
 
@@ -167,10 +170,22 @@ Observed author acceptance results:
 
 ## Remaining handoffs
 
-Alvin approved the eight B3 and C1 development tasks. The 24 test tasks in
-this packet still need his independent review.
-David must deliver the production verifier/encoder and its validation evidence.
-After Experiment A passes, all 32 references still need formal equivalence and
-strict-size confirmation using that production implementation. This packet does
-not certify the team's complete 100-task benchmark or authorize prompt tuning on
-the held-out test families.
+The current approval registration covers all 32 tasks: Alvin's 24 independent
+test-task approvals apply to the unchanged Git blobs reviewed at Martin
+`4107b6fb9370a060d7fa61a37d2ac086b8cbbdfa`, alongside the eight previously
+registered B3/C1 approvals. The original eight records remain byte-identical.
+The review file now contains 32 APPROVED and zero PENDING records.
+
+The refreshed formal receipt accepts the unchanged production Experiment A
+evidence for verifier `0f932667b5b34d081cb08114f50bf43257f6b2d6`. In the retained
+Windows integration environment, all 32 distinct references were actually
+checked EQUIVALENT with strictly smaller candidates. The draft returns DRAFT/0;
+formal acceptance remains FORMAL_BLOCKED/2 solely because the team's other 68
+tasks are missing. PENDING_REVIEWS is no longer a blocker.
+The complete evaluation suite was rerun for this registration: 202/202 tests passed.
+
+The stage 1, round 3 author-checkpoint numbers above remain historical evidence.
+Current receipt details are in `BENCHMARK_VALIDATION.md` and the two refreshed
+benchmark reports. This packet does not certify the complete 100-task benchmark
+or authorize prompt tuning on the held-out test families. No model experiment
+was started for this registration.

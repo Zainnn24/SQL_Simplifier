@@ -20,11 +20,14 @@ been accepted. The console and JSON report distinguish these states.
 
 ## Reproduce the actual partial receipt
 
-From the repository root using the existing isolated environment:
+Run from the repository root of the retained temporary Windows integration
+checkout, using Python 3.13.7 with DuckDB 2.0.1, SQLGlot 30.35.0 and z3-solver
+5.4.1.0. That checkout pairs Martin's unchanged evaluation code and manifest with
+the verifier sources required by the saved production Experiment A evidence:
 
 ```powershell
 .\.venv\Scripts\python.exe -m evaluation validate-benchmark --manifest evaluation/manifests/martin_draft.jsonl --reviews evaluation/benchmark_reviews.jsonl --mode draft --output evaluation/results/benchmark_draft.json
-.\.venv\Scripts\python.exe -m evaluation validate-benchmark --manifest evaluation/manifests/martin_draft.jsonl --reviews evaluation/benchmark_reviews.jsonl --mode formal --experiment-a-report evaluation/results/experiment_a_production.json --output evaluation/results/benchmark_formal.json
+.\.venv\Scripts\python.exe -m evaluation validate-benchmark --manifest evaluation/manifests/martin_draft.jsonl --reviews evaluation/benchmark_reviews.jsonl --mode formal --experiment-a-report evaluation/results/experiment_a_production.json --timeout-ms 5000 --output evaluation/results/benchmark_formal.json
 ```
 
 The second command actually returns **2**, not a formal success. The manifest
@@ -37,17 +40,28 @@ The receipt covers Martin's contribution to the 100-task team benchmark.
 | Complete received families | B3, B4, B5, C1, C2, C3, C4, C5; four tasks each |
 | Split | dev 8, test 24 |
 | Missing contributions | LLM 36 tasks; verifier 32 tasks |
-| Review records | 8 APPROVED (B3 and C1), 24 PENDING |
+| Review records | 32 APPROVED, 0 PENDING |
 | Query checks against expected multisets | 64/64 |
 | Seed input checks | 8/8 |
 | Seed DDL/original/reference fidelity triples | 8/8 |
 | Structural duplicate groups | 0 |
 | Draft | DRAFT, exit 0 |
 | Formal | FORMAL_BLOCKED, exit 2 |
+| Saved production Experiment A evidence | Accepted without changing the report |
+| Actual production reference checks | 32/32 EQUIVALENT with strictly smaller candidates |
+| Remaining formal blocker | INCOMPLETE_BENCHMARK: 68 missing tasks |
 
-Missing families are A1-A5, B1-B2, D1-D5 and E1-E5. The formal report lists all
-68 absent IDs, the 24 pending reviews, the four missing production interfaces
-and the missing successful production Experiment A evidence separately.
+Alvin's 24 test-task decisions were registered against the matching task blobs
+reviewed at Martin `4107b6fb9370a060d7fa61a37d2ac086b8cbbdfa`. The eight existing
+B3/C1 approval records were preserved byte for byte. Each of the 32 tasks has
+exactly one APPROVED review; PENDING_REVIEWS is no longer a blocker.
+
+Missing families are A1-A5, B1-B2, D1-D5 and E1-E5. The refreshed formal report
+lists all 68 absent IDs under its sole blocker, INCOMPLETE_BENCHMARK. It accepts
+the saved production Experiment A evidence and records 32 distinct reference
+checks, each EQUIVALENT with candidate_nodes < original_nodes. Both refreshed
+receipt reports hash the actual updated review file. This remains a partial
+team benchmark, not FORMAL_PASSED or permission to start the model experiment.
 
 ## Validation gates
 
@@ -121,17 +135,19 @@ positive counts, matching original-node counts and a strictly smaller candidate.
 The benchmark report records versions, timeout, production details and exact
 input hashes. Reports never invoke the evaluated model.
 
-Generate new production evidence once David delivers the implementation:
+This approval registration reuses the successful
+`evaluation/results/experiment_a_production.json` unchanged. Its verified
+implementation is verifier commit `0f932667b5b34d081cb08114f50bf43257f6b2d6`.
+The temporary Windows integration checkout must reproduce the ten verifier Python
+files with the exact CRLF bytes recorded in that report's per-file hashes. Restore
+that verified environment if a fingerprint differs; do not change the saved
+hashes, substitute a newer verifier, or overwrite the accepted production report.
+Martin's branch does not merge those verifier sources for this registration.
 
-```powershell
-.\.venv\Scripts\python.exe -m evaluation check-verifier --fixtures evaluation/verifier_cases.jsonl --timeout-ms 5000 --output evaluation/results/experiment_a_production.json
-.\.venv\Scripts\python.exe -m evaluation validate-benchmark --manifest benchmark.jsonl --reviews benchmark_reviews.jsonl --mode formal --experiment-a-report evaluation/results/experiment_a_production.json --timeout-ms 5000 --output results/benchmark_acceptance.json
-```
-
-The saved production Experiment A report records NOT_RUN (exit 2). Alvin's
-scripted pipeline handoff at `88b87d0c0ceb9754ea3bd7f532eff87ce2ab9cb8`
-uses the E2-01 verifier stub. Both regenerated traces passed the scorer with
-zero issues. His eight independent approvals are in `benchmark_reviews.jsonl`.
+The separate scripted pipeline handoff at
+`88b87d0c0ceb9754ea3bd7f532eff87ce2ab9cb8` uses the E2-01 verifier stub.
+Both regenerated scripted traces passed the scorer with zero issues; they remain
+scripted evidence separate from the successful production Experiment A report.
 
 ## Reproduction and regression
 
@@ -149,7 +165,7 @@ in Git. Hashes always describe actual input bytes, not normalized surrogate data
 The review update preserves all 32 task files and the SQL seeds. Both saved
 receipt reports hash the updated review file.
 
-The final complete evaluation suite passed **202/202** tests. Author checks still
+This approval-registration refresh reran the complete suite: **202/202** tests passed. Author checks still
 pass 24/24 seed checks, 64/64 query checks, 26/26 wrong-reference captures across
 18 variants and 32/32 size reductions. The original sample command passes 6/6.
 Experiment A offline retains 30 fixtures, 10 independent replays, 182 finite
