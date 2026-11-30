@@ -1,5 +1,9 @@
 # Experiment A: independent evidence and production integration
 
+## Windows production reproduction (2026-11-29)
+
+Evaluation/Martin `02a12fbfd18ca42bed1ab5fe642b042fafed424e` and Verifier/David `0f932667b5b34d081cb08114f50bf43257f6b2d6` were reproduced in a detached worktree on Windows 11 (10.0.22631), using Python 3.13.7, DuckDB 2.0.1, SQLGlot 30.35.0 and z3-solver 5.4.1.0. An on-disk `git archive --format=tar` export of David's `verifier/` was extracted into that worktree; the real APIs imported from there, with only `evaluation/requirements.txt` installed. Git's Windows archive conversion produced CRLF sources; after line-ending normalization, all ten Python files exactly matched the fixed David commit blobs. Reports retain their actual Windows byte fingerprints. Verifier tests passed 31/31. Production Experiment A exited 0: 30 full-range checks, 23 bounded checks, 364 row comparisons, 19/19 confirmed disagreement replays, eight separate BIGINT probes and three node calibrations, with zero errors, inconclusive outcomes or discrepancies. The formal benchmark command accepted that A evidence and checked 32 unique references, all EQUIVALENT and strictly smaller; it exited 2 with only INCOMPLETE_BENCHMARK and PENDING_REVIEWS (68 missing tasks, 24 pending reviews, eight approved). Evaluation regressions passed 202/202. The two production/formal JSON reports record this actual run. No model was called or verifier source merged. The preparation notes below are retained as historical evidence.
+
 Stage 1, round 4 completes the evaluation-side preparation. Production
 Experiment A has **not run** because the verifier implementation is unavailable.
 No second SQL-to-Z3 translator or runtime substitute is provided.
