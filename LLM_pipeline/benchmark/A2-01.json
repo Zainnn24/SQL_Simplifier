@@ -1,0 +1,18 @@
+{
+  "task_id": "A2-01",
+  "family": "A2",
+  "split": "dev",
+  "schema_sql": "CREATE TABLE orders (row_id BIGINT NOT NULL, units BIGINT NOT NULL, discount_pct BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM orders WHERE units >= 10 OR (units >= 10 AND discount_pct > 0)",
+  "reference_sql": "SELECT row_id FROM orders WHERE units >= 10",
+  "sample_rows": [
+    {"row_id": 1, "units": 9, "discount_pct": 0},
+    {"row_id": 2, "units": 9, "discount_pct": 5},
+    {"row_id": 3, "units": 10, "discount_pct": 0},
+    {"row_id": 4, "units": 10, "discount_pct": 5}
+  ],
+  "expected_rows": [[3], [4]],
+  "derivation": "Any row satisfying the discounted branch also satisfies units >= 10. The first branch therefore absorbs the discounted branch.",
+  "source": "A2 seed in data/SQL_Predicate_Family_Examples.sql. The seed adapts the SQLGlot absorption tests and cites Jarke and Koch, Query Optimization in Database Systems, Table 2.",
+  "error_exposed": "Keeping only units >= 10 AND discount_pct > 0 loses row 3, which qualifies with a zero discount. Keeping only discount_pct > 0 also incorrectly selects row 2, which has 9 units."
+}
