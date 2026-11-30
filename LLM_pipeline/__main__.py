@@ -1,5 +1,6 @@
 import argparse
 import json
+import re
 from pathlib import Path
 
 from .config import load_run_config
@@ -9,15 +10,17 @@ from .runner import run_task
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Run the E2-01 development task in scripted or live mode.")
+    parser = argparse.ArgumentParser(description="Run a development task in scripted or live mode.")
     commands = parser.add_subparsers(dest="command", required=True)
     run = commands.add_parser("run", help="Run one task and write its JSONL trace.")
     run.add_argument("--manifest", type=Path, required=True)
-    run.add_argument("--task", choices=["E2-01"], required=True)
+    run.add_argument("--task", required=True, help="ID of a development task in the manifest.")
     run.add_argument("--repeat", type=int, default=1)
     run.add_argument("--config", type=Path, required=True)
     run.add_argument("--output", type=Path, required=True, help="Directory for the new trace.")
     args = parser.parse_args()
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", args.task):
+        run.error("--task must be a filename-safe task ID")
     if args.repeat < 1:
         run.error("--repeat must be a positive integer")
 
@@ -29,10 +32,12 @@ def main() -> int:
             if line.strip()
         ]
         matches = [task for task in tasks if task["task_id"] == args.task]
-        if len(matches) != 1 or matches[0]["split"] != "dev":
-            raise ValueError("The manifest must contain one E2-01 development task.")
+        if len(matches) != 1:
+            raise ValueError(f"The manifest must contain exactly one record for {args.task}.")
 
         task = matches[0]
+        if task["split"] != "dev":
+            raise ValueError(f"Task {args.task} must be in the development split for this command.")
         model_id = config["model_id"]
         if config["run_kind"] == "model":
             try:
@@ -56,6 +61,8 @@ def main() -> int:
             client = OpenAI(api_key=api_key, max_retries=0, timeout=config["model_timeout_s"])
             model = OpenAIModel(client, model_id, config["sampling"])
         else:
+            if args.task != "E2-01":
+                raise ValueError("The scripted model configs use the E2-01 fixture.")
             validate_input, verify = dummy_validate_input, dummy_verify
             if model_id == E2_COPY_FIRST_MODEL_ID:
                 model = ScriptedModel((task["original_sql"], task["reference_sql"]), model_id=model_id)
