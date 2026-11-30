@@ -2,14 +2,14 @@ import argparse
 import json
 from pathlib import Path
 
-from .config import load_scripted_config
+from .config import load_run_config
 from .e2_fixture import dummy_validate_input, dummy_verify
-from .model import E2_COPY_FIRST_MODEL_ID, ScriptedModel
+from .model import E2_COPY_FIRST_MODEL_ID, OpenAIModel, ScriptedModel
 from .runner import run_task
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Run the scripted E2-01 development task.")
+    parser = argparse.ArgumentParser(description="Run the E2-01 development task in scripted or live mode.")
     commands = parser.add_subparsers(dest="command", required=True)
     run = commands.add_parser("run", help="Run one task and write its JSONL trace.")
     run.add_argument("--manifest", type=Path, required=True)
@@ -22,7 +22,7 @@ def main() -> int:
         run.error("--repeat must be a positive integer")
 
     try:
-        config = load_scripted_config(args.config)
+        config = load_run_config(args.config)
         tasks = [
             json.loads(line)
             for line in args.manifest.read_text(encoding="utf-8").splitlines()
@@ -34,17 +34,40 @@ def main() -> int:
 
         task = matches[0]
         model_id = config["model_id"]
-        if model_id == E2_COPY_FIRST_MODEL_ID:
-            model = ScriptedModel((task["original_sql"], task["reference_sql"]), model_id=model_id)
+        if config["run_kind"] == "model":
+            try:
+                from verifier import validate_input, verify
+            except ImportError as error:
+                raise ValueError(
+                    "Live mode requires verifier.validate_input and verifier.verify. "
+                    f"The verifier import failed with {error}."
+                ) from error
+
+            try:
+                from dotenv import dotenv_values
+                from openai import OpenAI
+            except ImportError as error:
+                raise ValueError("Live mode requires the openai and python-dotenv packages.") from error
+
+            env_file = Path(__file__).resolve().parents[1] / ".env"
+            api_key = dotenv_values(env_file, interpolate=False).get("OPENAI_API_KEY")
+            if not api_key:
+                raise ValueError(f"Set OPENAI_API_KEY in {env_file}.")
+            client = OpenAI(api_key=api_key, max_retries=0, timeout=config["model_timeout_s"])
+            model = OpenAIModel(client, model_id, config["sampling"])
         else:
-            model = ScriptedModel()
+            validate_input, verify = dummy_validate_input, dummy_verify
+            if model_id == E2_COPY_FIRST_MODEL_ID:
+                model = ScriptedModel((task["original_sql"], task["reference_sql"]), model_id=model_id)
+            else:
+                model = ScriptedModel()
 
         args.output.mkdir(parents=True, exist_ok=True)
         trace_path = args.output / f"{config['config_id']}-{args.task}-r{args.repeat}.jsonl"
         with trace_path.open("x", encoding="utf-8", newline="\n") as log:
             summary = run_task(
                 task, config, repeat=args.repeat, model=model,
-                validate_input=dummy_validate_input, verify=dummy_verify, log=log,
+                validate_input=validate_input, verify=verify, log=log,
             )
     except FileExistsError:
         run.error("the trace path already exists; use a fresh --output directory")

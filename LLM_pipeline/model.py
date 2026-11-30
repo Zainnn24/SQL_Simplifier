@@ -47,3 +47,27 @@ class ScriptedModel:
             output_tokens=0,
             elapsed_ms=(perf_counter() - started_at) * 1000,
         )
+
+
+class OpenAIModel:
+    def __init__(self, client, model_id: str, sampling: dict) -> None:
+        self._client = client
+        self._model_id = model_id
+        self._sampling = sampling.copy()
+
+    def generate(self, prompt: str) -> ModelResponse:
+        started_at = perf_counter()
+        response = self._client.responses.create(
+            model=self._model_id,
+            input=prompt,
+            store=False,
+            **self._sampling,
+        )
+        usage = response.usage
+        return ModelResponse(
+            raw_response=response.output_text,
+            model_id=response.model,
+            input_tokens=usage.input_tokens if usage is not None else None,
+            output_tokens=usage.output_tokens if usage is not None else None,
+            elapsed_ms=(perf_counter() - started_at) * 1000,
+        )
