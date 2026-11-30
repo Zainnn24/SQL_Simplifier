@@ -10,13 +10,13 @@
   "max_model_calls": 4,
   "transport_policy": "no_automatic_retry",
   "benchmark_version": "e2-seed-v1",
-  "code_revision": "88b87d0c0ceb9754ea3bd7f532eff87ce2ab9cb8+working-tree",
+  "code_revision": "40801c03e731930fcec2c9154128a6d5187e3e7a",
   "dependency_versions": {
     "python": "3.12.7",
     "openai": "2.8.0",
     "python-dotenv": "0.21.0",
-    "sqlglot": "TBD_VERIFIER_VERSION",
-    "z3-solver": "5.3.3.0",
-    "duckdb": "TBD_VERIFIER_VERSION"
+    "sqlglot": "30.35.0",
+    "z3-solver": "5.4.1.0",
+    "duckdb": "1.5.6"
   }
 }
