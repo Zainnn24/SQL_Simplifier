@@ -1,0 +1,18 @@
+{
+  "task_id": "E1-04",
+  "family": "E1",
+  "split": "test",
+  "schema_sql": "CREATE TABLE score_offsets (row_id BIGINT NOT NULL, offset_value BIGINT NOT NULL, score BIGINT NOT NULL, CHECK (offset_value >= -10))",
+  "original_sql": "SELECT row_id FROM score_offsets WHERE NOT (offset_value < -10 OR score < 6)",
+  "reference_sql": "SELECT row_id FROM score_offsets WHERE score >= 6",
+  "sample_rows": [
+    {"row_id": 1, "offset_value": -10, "score": 5},
+    {"row_id": 2, "offset_value": -10, "score": 6},
+    {"row_id": 3, "offset_value": -9, "score": 7},
+    {"row_id": 4, "offset_value": 0, "score": 1}
+  ],
+  "expected_rows": [[2], [3]],
+  "derivation": "The first disjunct inside NOT is always false under the CHECK. Negating the remaining strict score bound keeps scores of at least 6.",
+  "source": "Team-authored variant of E1-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Using score > 6 loses row 2. Returning TRUE incorrectly keeps row 1."
+}

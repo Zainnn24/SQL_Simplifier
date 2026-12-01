@@ -1,0 +1,19 @@
+{
+  "task_id": "D3-04",
+  "family": "D3",
+  "split": "test",
+  "schema_sql": "CREATE TABLE shipment_batches (row_id BIGINT NOT NULL, quantity BIGINT NOT NULL, manual_flag BIGINT NOT NULL, congestion BIGINT NOT NULL, preferred BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM shipment_batches WHERE (quantity > 6 AND quantity < 7) OR (manual_flag = 1 AND congestion < 2) OR preferred = 1",
+  "reference_sql": "SELECT row_id FROM shipment_batches WHERE (manual_flag = 1 AND congestion < 2) OR preferred = 1",
+  "sample_rows": [
+    {"row_id": 1, "quantity": 6, "manual_flag": 0, "congestion": 1, "preferred": 0},
+    {"row_id": 2, "quantity": 7, "manual_flag": 1, "congestion": 2, "preferred": 0},
+    {"row_id": 3, "quantity": 5, "manual_flag": 1, "congestion": 1, "preferred": 0},
+    {"row_id": 4, "quantity": 8, "manual_flag": 0, "congestion": 3, "preferred": 1},
+    {"row_id": 5, "quantity": 7, "manual_flag": 1, "congestion": 1, "preferred": 1}
+  ],
+  "expected_rows": [[3], [4], [5]],
+  "derivation": "The open interval from 6 to 7 admits no integer. Manual review with low congestion and preferred handling each remain sufficient to keep a row.",
+  "source": "Team-authored variant of D3-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). The PostgreSQL 17 documentation, Section 8.17.7, explains integer adjacency (https://www.postgresql.org/docs/17/rangetypes.html#RANGETYPES-DISCRETE). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Dropping the manual review branch loses row 3. Dropping the preferred branch loses row 4. Making the lower endpoint inclusive also adds row 1."
+}

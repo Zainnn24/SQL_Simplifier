@@ -1,0 +1,19 @@
+{
+  "task_id": "E3-04",
+  "family": "E3",
+  "split": "test",
+  "schema_sql": "CREATE TABLE dispatch_routes (row_id BIGINT NOT NULL, driver_code BIGINT NOT NULL, confirmed_code BIGINT NOT NULL, distance_km BIGINT NOT NULL, priority_flag BIGINT NOT NULL, CHECK (driver_code = confirmed_code))",
+  "original_sql": "SELECT row_id FROM dispatch_routes WHERE (driver_code = 4 AND distance_km > 90) OR (confirmed_code = 4 AND priority_flag = 1)",
+  "reference_sql": "SELECT row_id FROM dispatch_routes WHERE driver_code = 4 AND (distance_km > 90 OR priority_flag = 1)",
+  "sample_rows": [
+    {"row_id": 1, "driver_code": 4, "confirmed_code": 4, "distance_km": 91, "priority_flag": 0},
+    {"row_id": 2, "driver_code": 4, "confirmed_code": 4, "distance_km": 88, "priority_flag": 1},
+    {"row_id": 3, "driver_code": 4, "confirmed_code": 4, "distance_km": 90, "priority_flag": 0},
+    {"row_id": 4, "driver_code": 3, "confirmed_code": 3, "distance_km": 91, "priority_flag": 1},
+    {"row_id": 5, "driver_code": 4, "confirmed_code": 4, "distance_km": 92, "priority_flag": 1}
+  ],
+  "expected_rows": [[1], [2], [5]],
+  "derivation": "The CHECK makes both code comparisons identical. Factor that code test out of the disjunction and keep both distance and priority alternatives.",
+  "source": "Team-authored variant of E3-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Section 4.2 also discusses identifying equal variables for substitution (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=19)",
+  "error_exposed": "Keeping only distance loses row 2. Keeping only priority loses row 1. Dropping the code test adds row 4."
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "E1-03",
+  "family": "E1",
+  "split": "test",
+  "schema_sql": "CREATE TABLE funded_requests (row_id BIGINT NOT NULL, funded BIGINT NOT NULL, total_cents BIGINT NOT NULL, risk_score BIGINT NOT NULL, CHECK (funded >= 1))",
+  "original_sql": "SELECT row_id FROM funded_requests WHERE funded >= 1 AND total_cents >= 450 AND risk_score <= 4",
+  "reference_sql": "SELECT row_id FROM funded_requests WHERE total_cents >= 450 AND risk_score <= 4",
+  "sample_rows": [
+    {"row_id": 1, "funded": 1, "total_cents": 449, "risk_score": 4},
+    {"row_id": 2, "funded": 1, "total_cents": 450, "risk_score": 4},
+    {"row_id": 3, "funded": 4, "total_cents": 450, "risk_score": 5},
+    {"row_id": 4, "funded": 4, "total_cents": 800, "risk_score": 1}
+  ],
+  "expected_rows": [[2], [4]],
+  "derivation": "Funding is already guaranteed by the CHECK. The price and risk bounds independently restrict which requests qualify.",
+  "source": "Team-authored variant of E1-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Dropping the total bound accepts row 1. Dropping the risk bound accepts row 3. Strict bounds on either endpoint lose row 2."
+}

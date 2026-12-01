@@ -1,0 +1,17 @@
+{
+  "task_id": "E3-01",
+  "family": "E3",
+  "split": "test",
+  "schema_sql": "CREATE TABLE invoices ( row_id BIGINT NOT NULL, billed_cents BIGINT NOT NULL, posted_cents BIGINT NOT NULL, CHECK (billed_cents = posted_cents) )",
+  "original_sql": "SELECT row_id FROM invoices WHERE billed_cents < 50 OR posted_cents = 50",
+  "reference_sql": "SELECT row_id FROM invoices WHERE billed_cents <= 50",
+  "sample_rows": [
+    {"row_id": 1, "billed_cents": 49, "posted_cents": 49},
+    {"row_id": 2, "billed_cents": 50, "posted_cents": 50},
+    {"row_id": 3, "billed_cents": 51, "posted_cents": 51}
+  ],
+  "expected_rows": [[1], [2]],
+  "derivation": "The CHECK makes both amounts equal. A billed amount below 50 or a posted amount equal to 50 therefore means the billed amount is at most 50.",
+  "source": "E3 seed in data/SQL_Predicate_Family_Examples.sql. Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Section 4.2 also discusses identifying equal variables for substitution (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=19)",
+  "error_exposed": "Keeping billed_cents < 50 alone drops row 2 at the equality boundary."
+}

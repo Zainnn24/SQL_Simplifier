@@ -1,0 +1,17 @@
+{
+  "task_id": "E2-02",
+  "family": "E2",
+  "split": "dev",
+  "schema_sql": "CREATE TABLE jobs (row_id BIGINT NOT NULL, start_day BIGINT NOT NULL, end_day BIGINT NOT NULL, urgent BIGINT NOT NULL, CHECK (start_day <= end_day))",
+  "original_sql": "SELECT row_id FROM jobs WHERE urgent = 1 OR (end_day <= 20 AND start_day <= 20)",
+  "reference_sql": "SELECT row_id FROM jobs WHERE urgent = 1 OR end_day <= 20",
+  "sample_rows": [
+    {"row_id": 1, "start_day": 20, "end_day": 20, "urgent": 0},
+    {"row_id": 2, "start_day": 20, "end_day": 21, "urgent": 0},
+    {"row_id": 3, "start_day": 21, "end_day": 21, "urgent": 1}
+  ],
+  "expected_rows": [[1], [3]],
+  "derivation": "A job ending by day 20 also starts by day 20 under the ordering CHECK. The separate urgent branch keeps jobs even after the deadline.",
+  "source": "Team-authored variant of E2-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Jarke and Koch, Query Optimization in Database Systems (1984), Section 3.2, discusses transitivity in predicate simplification (https://www.csd.uoc.gr/~hy460/pdf/computersurveys84.pdf#page=13)",
+  "error_exposed": "Keeping the start bound instead of the end bound accepts row 2. Dropping the urgent branch loses row 3."
+}
