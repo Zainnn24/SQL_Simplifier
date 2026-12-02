@@ -18,3 +18,6 @@
 /data/SQL_Predicate_Family_Examples.sql text eol=lf
 /evaluation/results/benchmark_draft.json text eol=lf
 /evaluation/results/benchmark_formal.json text eol=lf
+
+# Published team benchmark and byte-hashed reports use portable LF bytes.
+/evaluation/team100/* text eol=lf
