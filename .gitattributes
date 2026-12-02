@@ -21,3 +21,6 @@
 
 # Published team benchmark and byte-hashed reports use portable LF bytes.
 /evaluation/team100/* text eol=lf
+
+# Frozen Experiment B evidence and configuration retain their hashed LF bytes.
+/evaluation/experiment_b/** text eol=lf

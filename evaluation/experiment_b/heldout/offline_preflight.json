@@ -1,0 +1,107 @@
+{
+  "status": "FROZEN_OFFLINE_READY",
+  "exit_code": 0,
+  "execution_status": "NOT_STARTED",
+  "model_calls": 0,
+  "provider_auth": "NOT_TESTED",
+  "resume_requested": false,
+  "config_id": "team-test-terra-v1",
+  "config_path": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1\\evaluation\\experiment_b\\heldout\\team-test-terra-v1.json",
+  "execution_root": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1",
+  "python_executable": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1\\.venv\\Scripts\\python.exe",
+  "source_revisions": {
+    "evaluation": "4124a47e95cb8b9246fd345a648d9905b71d64aa",
+    "runner": "afb125d91bce30aafa12f6409aed0f1974665a90",
+    "verifier": "846e9f30ef596f9dcafa0d02b3a78748b386e5f4"
+  },
+  "issues": [],
+  "checks": {
+    "policy": true,
+    "source_bytes": true
+  },
+  "module_paths": {
+    "evaluation": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1\\evaluation\\__init__.py",
+    "verifier": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1\\verifier\\__init__.py",
+    "LLM_pipeline": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1\\LLM_pipeline\\__init__.py"
+  },
+  "plan": {
+    "split": "test",
+    "repeats": [
+      1,
+      2,
+      3
+    ],
+    "tasks_per_repeat": 80,
+    "runs": 240,
+    "dev_runs": 0,
+    "max_model_requests": 960
+  },
+  "config_sha256": "c660b49a81c08197949314015e4850fd238af537af715080cf9bb72850ef62c0",
+  "heldout_output_directory": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1\\results\\team-test-terra-v1",
+  "output_directory_exists": false,
+  "journal_inspected": false,
+  "dependency_versions": {
+    "python": "3.13.7",
+    "openai": "2.8.0",
+    "python-dotenv": "0.21.0",
+    "sqlglot": "30.35.0",
+    "z3-solver": "5.4.1.0",
+    "duckdb": "2.0.1"
+  },
+  "package_lock": {
+    "path": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1\\evaluation\\experiment_b\\heldout\\requirements.lock.txt",
+    "sha256": "4bcd0197087fce9cd148a603a87f1d19260f3f1ab16988cbd5e44ff2733f5a5e",
+    "packages": 22
+  },
+  "verifier_provenance": {
+    "verified": true,
+    "module": "verifier",
+    "files": {
+      "verifier/__init__.py": "c2c92ec97a343965ca172c380d40ba0509621d2b5a03e9a201473ba76ff36d5a",
+      "verifier/__main__.py": "6810f721619af883b67147d665f8ab64f2458b373e07a961f91acf048a8e80cb",
+      "verifier/_replay.py": "2c6eeb33f9ea040c679e4917daeb5058372a36e8d4e97ad99b15970743b382cb",
+      "verifier/checking.py": "bdd0f3629aa4fe7729e95c3c9c5d4d7dd9b9080319968e79abb1c5f9bfc69710",
+      "verifier/contracts.py": "b92ab2d7dfbdefe0ca2d0613dd676fc99e9aa51a20af1bfb1224d47b21aa2a60",
+      "verifier/encoding.py": "46b6ebd398b03e897e57725b9b1e9febc4ee2284547c96a2a4b8b4e3af5bb522",
+      "verifier/tests/__init__.py": "fea69b13da2805995ddae00a151a2471247d381d1d91d05ca50fa9e7bcac6bd2",
+      "verifier/tests/test_checking.py": "e9aed68ae5948d4d1832e2acb9fb3d8d720bb12188df7f826f98380ce302d272",
+      "verifier/tests/test_cli.py": "eca99a377f0b75eb51f1808a8201678004d91e6873981f706ee6c703e64314b1",
+      "verifier/tests/test_schema.py": "aab584fe29eebe3ab9d872bef646b8ff3b098d103b8e63ab7651c7b3276583ff",
+      "verifier/tests/test_select.py": "698b4905abf6f651a1632676bd7d177980a959a759fe7b072df6a73f95fb8e2a",
+      "verifier/tests/test_verify.py": "42ec421fd849bb33b22ac3e0372d876b6f258d800c5040fd206fecdc03b0f0de"
+    },
+    "exports": {
+      "validate_input": {
+        "module": "verifier.checking",
+        "qualname": "validate_input",
+        "file": "verifier/checking.py"
+      },
+      "verify": {
+        "module": "verifier.checking",
+        "qualname": "verify",
+        "file": "verifier/checking.py"
+      },
+      "encode_query": {
+        "module": "verifier.encoding",
+        "qualname": "encode_query",
+        "file": "verifier/encoding.py"
+      },
+      "InputError": {
+        "module": "verifier.contracts",
+        "qualname": "InputError",
+        "file": "verifier/contracts.py"
+      }
+    },
+    "fingerprint": "7e14037aaa1fb80696e9c89f66a9ece287ce60852406bf6e911b187e5d32cf9b",
+    "diagnostic": null
+  },
+  "manifest": {
+    "path": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1\\evaluation\\team100\\team100.jsonl",
+    "sha256": "dbdf74076486dd20d925631e0bd1143aa8352334d60e185d51152163801e28fd",
+    "tasks": 100,
+    "test": 80,
+    "dev": 20
+  },
+  "scheduled_runs": 240,
+  "preflight_tool_sha256": "9a941824378c0294a9d24ebea8317ccac27a3029fc1c38661bf25cfde8cbb791"
+}

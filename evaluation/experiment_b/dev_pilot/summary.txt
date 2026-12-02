@@ -1,0 +1,4 @@
+Log integrity: COMPLETE; issues=0.
+Scripted groups are development evidence, separate from measured model groups.
+model team-dev-pilot-terra-v1 repeat=1: scheduled=20; first-equivalent=20/20 (1.000); first-smaller=20/20 (1.000); final-smaller=20/20 (1.000); recovery=0/0 (N/A).
+  accepted=20; nodes-removed=143; accepted-mean-percent-reduction=56.18%; calls=20; elapsed_ms=36496.28710048273; known-input-tokens=3437; known-output-tokens=413; token-accounting-complete=true.

@@ -1,0 +1,680 @@
+{
+  "api_calls_this_round": 0,
+  "heldout_batch_executed": false,
+  "live_process_provenance": {
+    "actual_duckdb_version": "UNCONFIRMED",
+    "actual_verifier_commit": "UNCONFIRMED",
+    "actual_verifier_fingerprint": "UNCONFIRMED",
+    "declared_dependency_versions": {
+      "duckdb": "2.0.1",
+      "openai": "2.8.0",
+      "python": "3.12.7",
+      "python-dotenv": "0.21.0",
+      "sqlglot": "30.35.0",
+      "z3-solver": "5.4.1.0"
+    },
+    "exact_live_prompt_text": "NOT_ARCHIVED_IN_TRACES"
+  },
+  "measurements": {
+    "aggregate_percent_reduction": 53.558052434456926,
+    "candidate_nodes_total": 124,
+    "historical_calls": 20,
+    "historical_input_tokens": 3437,
+    "historical_output_tokens": 413,
+    "nodes_removed": 143,
+    "original_nodes_total": 267,
+    "preflight_matches": 20,
+    "runs": 20,
+    "verification_matches": 20
+  },
+  "offline_recheck_environment": {
+    "dependency_versions": {
+      "duckdb": "2.0.1",
+      "openai": "2.8.0",
+      "python": "3.13.7",
+      "python-dotenv": "0.21.0",
+      "sqlglot": "30.35.0",
+      "z3-solver": "5.4.1.0"
+    },
+    "python_executable": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1\\.venv\\Scripts\\python.exe",
+    "verifier_module": "C:\\Users\\Martin\\Desktop\\ECE 1724 Verification\\execution\\team-test-terra-v1\\verifier\\__init__.py",
+    "verifier_provenance": {
+      "diagnostic": null,
+      "exports": {
+        "InputError": {
+          "file": "verifier/contracts.py",
+          "module": "verifier.contracts",
+          "qualname": "InputError"
+        },
+        "encode_query": {
+          "file": "verifier/encoding.py",
+          "module": "verifier.encoding",
+          "qualname": "encode_query"
+        },
+        "validate_input": {
+          "file": "verifier/checking.py",
+          "module": "verifier.checking",
+          "qualname": "validate_input"
+        },
+        "verify": {
+          "file": "verifier/checking.py",
+          "module": "verifier.checking",
+          "qualname": "verify"
+        }
+      },
+      "files": {
+        "verifier/__init__.py": "c2c92ec97a343965ca172c380d40ba0509621d2b5a03e9a201473ba76ff36d5a",
+        "verifier/__main__.py": "6810f721619af883b67147d665f8ab64f2458b373e07a961f91acf048a8e80cb",
+        "verifier/_replay.py": "2c6eeb33f9ea040c679e4917daeb5058372a36e8d4e97ad99b15970743b382cb",
+        "verifier/checking.py": "bdd0f3629aa4fe7729e95c3c9c5d4d7dd9b9080319968e79abb1c5f9bfc69710",
+        "verifier/contracts.py": "b92ab2d7dfbdefe0ca2d0613dd676fc99e9aa51a20af1bfb1224d47b21aa2a60",
+        "verifier/encoding.py": "46b6ebd398b03e897e57725b9b1e9febc4ee2284547c96a2a4b8b4e3af5bb522",
+        "verifier/tests/__init__.py": "fea69b13da2805995ddae00a151a2471247d381d1d91d05ca50fa9e7bcac6bd2",
+        "verifier/tests/test_checking.py": "e9aed68ae5948d4d1832e2acb9fb3d8d720bb12188df7f826f98380ce302d272",
+        "verifier/tests/test_cli.py": "eca99a377f0b75eb51f1808a8201678004d91e6873981f706ee6c703e64314b1",
+        "verifier/tests/test_schema.py": "aab584fe29eebe3ab9d872bef646b8ff3b098d103b8e63ab7651c7b3276583ff",
+        "verifier/tests/test_select.py": "698b4905abf6f651a1632676bd7d177980a959a759fe7b072df6a73f95fb8e2a",
+        "verifier/tests/test_verify.py": "42ec421fd849bb33b22ac3e0372d876b6f258d800c5040fd206fecdc03b0f0de"
+      },
+      "fingerprint": "7e14037aaa1fb80696e9c89f66a9ece287ce60852406bf6e911b187e5d32cf9b",
+      "module": "verifier",
+      "verified": true
+    },
+    "windows": "Windows-11-10.0.22631-SP0"
+  },
+  "sources": {
+    "evaluation_commit": "4124a47e95cb8b9246fd345a648d9905b71d64aa",
+    "manifest_path": "evaluation/team100/team100.jsonl",
+    "manifest_sha256": "dbdf74076486dd20d925631e0bd1143aa8352334d60e185d51152163801e28fd",
+    "pilot_config_commit": "58ec4a227b0fe46ca38933f350cd5d4b41d89c70",
+    "pilot_config_path": "LLM_pipeline/fixtures/team-dev-pilot-terra-v1.json",
+    "pilot_config_sha256": "38fc2412e7bb42712321122951336abe18db9f12a1f270f6a644feb9c94f7da3",
+    "pilot_logs_commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+    "published_experiment_a_sha256": "94dea3080a2729c4a0e5e00da9dbddc0007d27fa73a30955655ab0f63e46dc86",
+    "runner_commit": "afb125d91bce30aafa12f6409aed0f1974665a90",
+    "verifier_commit": "846e9f30ef596f9dcafa0d02b3a78748b386e5f4"
+  },
+  "status": "VERIFIED_OFFLINE",
+  "tasks": [
+    {
+      "candidate_sql": "SELECT row_id FROM orders WHERE units >= 10;",
+      "historical_calls": 1,
+      "historical_input_tokens": 165,
+      "historical_output_tokens": 15,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-A2-01-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-A2-01-r1.jsonl",
+        "records": 2,
+        "sha256": "627ba2ee5f21c2d09f7ea036c96bddbf92a809fda18fb41758d293adfde7da26"
+      },
+      "strictly_smaller": true,
+      "task_id": "A2-01",
+      "verification": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM bulk_orders WHERE units >= 10;",
+      "historical_calls": 1,
+      "historical_input_tokens": 167,
+      "historical_output_tokens": 16,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-A2-02-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-A2-02-r1.jsonl",
+        "records": 2,
+        "sha256": "20cae16037d69c19e84d40d806fa20e519cd0290e3c89f350199bb8e1c9ccf6b"
+      },
+      "strictly_smaller": true,
+      "task_id": "A2-02",
+      "verification": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM monitored_readings WHERE signal_level >= 5 AND drift <= 2;",
+      "historical_calls": 1,
+      "historical_input_tokens": 189,
+      "historical_output_tokens": 23,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-A2-03-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-A2-03-r1.jsonl",
+        "records": 2,
+        "sha256": "c62b5ee7f611894cfbdb156c4f9ad6fbd48aabe2072a2398a1c5ac98814b89b6"
+      },
+      "strictly_smaller": true,
+      "task_id": "A2-03",
+      "verification": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM approval_queue WHERE amount >= 20 OR override_flag = 1;",
+      "historical_calls": 1,
+      "historical_input_tokens": 178,
+      "historical_output_tokens": 22,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-A2-04-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-A2-04-r1.jsonl",
+        "records": 2,
+        "sha256": "e265849b4f4ce35560cf03d6e05f7a19194f5ff6e4d1491f5c9f96443c5d5933"
+      },
+      "strictly_smaller": true,
+      "task_id": "A2-04",
+      "verification": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM parcels WHERE weight_kg = 15;",
+      "historical_calls": 1,
+      "historical_input_tokens": 156,
+      "historical_output_tokens": 17,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-B3-01-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-B3-01-r1.jsonl",
+        "records": 2,
+        "sha256": "1ff3acd64c3e504d56c4c9e21078e7fbf75d65b1ccf5f9a9ab177f09a17ee122"
+      },
+      "strictly_smaller": true,
+      "task_id": "B3-01",
+      "verification": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM readings WHERE x != -2;",
+      "historical_calls": 1,
+      "historical_input_tokens": 153,
+      "historical_output_tokens": 15,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-B3-02-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-B3-02-r1.jsonl",
+        "records": 2,
+        "sha256": "599f1ab4c544f1865b4a524c373fc4f2bc84e4ae7008a56f74c97a250550479c"
+      },
+      "strictly_smaller": true,
+      "task_id": "B3-02",
+      "verification": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM pinned_ranges WHERE x = -4 OR (x >= 2 AND x <= 5)",
+      "historical_calls": 1,
+      "historical_input_tokens": 166,
+      "historical_output_tokens": 27,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-B3-03-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-B3-03-r1.jsonl",
+        "records": 2,
+        "sha256": "20978fbeec6991b098e34b3c6ae362d99d20068f92e94995f61ee2f5f04385eb"
+      },
+      "strictly_smaller": true,
+      "task_id": "B3-03",
+      "verification": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM pinned_controls WHERE x = -3 AND y >= 10;",
+      "historical_calls": 1,
+      "historical_input_tokens": 165,
+      "historical_output_tokens": 21,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-B3-04-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-B3-04-r1.jsonl",
+        "records": 2,
+        "sha256": "6343dce0a4444805a382652bdcf293633cd5a747379e156ff4a817de4ec7ff55"
+      },
+      "strictly_smaller": true,
+      "task_id": "B3-04",
+      "verification": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM samples\nWHERE (reading >= 10 AND reading <= 25) OR reading >= 40;",
+      "historical_calls": 1,
+      "historical_input_tokens": 169,
+      "historical_output_tokens": 28,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-C1-01-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-C1-01-r1.jsonl",
+        "records": 2,
+        "sha256": "a6597dcafee10bd889a5adcae0e362aebe2778d0c03b9d26e04dd8caa9bf733d"
+      },
+      "strictly_smaller": true,
+      "task_id": "C1-01",
+      "verification": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM chained_ranges WHERE x >= 0 AND x <= 10",
+      "historical_calls": 1,
+      "historical_input_tokens": 178,
+      "historical_output_tokens": 20,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-C1-02-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-C1-02-r1.jsonl",
+        "records": 2,
+        "sha256": "2f76b060fd5db067e09b786df2b1ef82fe07c481df92eede1eef0d3e0d0e3b19"
+      },
+      "strictly_smaller": true,
+      "task_id": "C1-02",
+      "verification": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM separated_ranges\nWHERE x >= -4 AND x <= 7 AND x != 4;",
+      "historical_calls": 1,
+      "historical_input_tokens": 178,
+      "historical_output_tokens": 27,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-C1-03-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-C1-03-r1.jsonl",
+        "records": 2,
+        "sha256": "0b3eb6ae111e0786834c094d67e2aac537cc672ab5ea73bec405bf3335b900c7"
+      },
+      "strictly_smaller": true,
+      "task_id": "C1-03",
+      "verification": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id\nFROM guarded_ranges\nWHERE (enabled = 1 AND reading >= 10 AND reading <= 20) OR reading >= 40;",
+      "historical_calls": 1,
+      "historical_input_tokens": 183,
+      "historical_output_tokens": 35,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-C1-04-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-C1-04-r1.jsonl",
+        "records": 2,
+        "sha256": "19ba54c73c0f969cf1d1e3a760a9b6e63998856897b5b4c246f78e140e624052"
+      },
+      "strictly_smaller": true,
+      "task_id": "C1-04",
+      "verification": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM tickets WHERE FALSE",
+      "historical_calls": 1,
+      "historical_input_tokens": 153,
+      "historical_output_tokens": 11,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-D1-01-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-D1-01-r1.jsonl",
+        "records": 2,
+        "sha256": "49bcd3381d4ba82266dcce5f56d7d941cbbc8863687db57e52fa37edcb10d57a"
+      },
+      "strictly_smaller": true,
+      "task_id": "D1-01",
+      "verification": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM priority_slots WHERE override_flag = 1;",
+      "historical_calls": 1,
+      "historical_input_tokens": 170,
+      "historical_output_tokens": 17,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-D1-02-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-D1-02-r1.jsonl",
+        "records": 2,
+        "sha256": "8a7cee15b9af5825af90787efe096513dcd7ce895f0ef19ad6b54599a6df448a"
+      },
+      "strictly_smaller": true,
+      "task_id": "D1-02",
+      "verification": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM coded_readings WHERE TRUE;",
+      "historical_calls": 1,
+      "historical_input_tokens": 157,
+      "historical_output_tokens": 14,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-D1-03-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-D1-03-r1.jsonl",
+        "records": 2,
+        "sha256": "9875a4c001cbb248d4ee9e6065c9dfeb250820923f8332ec806774b38e5f3afd"
+      },
+      "strictly_smaller": true,
+      "task_id": "D1-03",
+      "verification": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM enrollment_queue\nWHERE (eligible_flag = 1 AND points >= 10) OR manual_flag = 1;",
+      "historical_calls": 1,
+      "historical_input_tokens": 196,
+      "historical_output_tokens": 31,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-D1-04-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-D1-04-r1.jsonl",
+        "records": 2,
+        "sha256": "6b2e7e152ca0a50766e5c0ff7e9bf7fa7eccfd4be98cca2c16285af6a17c8df5"
+      },
+      "strictly_smaller": true,
+      "task_id": "D1-04",
+      "verification": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM jobs WHERE start_day >= 10;",
+      "historical_calls": 1,
+      "historical_input_tokens": 168,
+      "historical_output_tokens": 16,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-E2-01-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-E2-01-r1.jsonl",
+        "records": 2,
+        "sha256": "2b2b7e60240b3bc589277792a6e65b9c4f870e8868aa8b79496038a00358b89d"
+      },
+      "strictly_smaller": true,
+      "task_id": "E2-01",
+      "verification": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM jobs WHERE urgent = 1 OR end_day <= 20;",
+      "historical_calls": 1,
+      "historical_input_tokens": 181,
+      "historical_output_tokens": 21,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-E2-02-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-E2-02-r1.jsonl",
+        "records": 2,
+        "sha256": "a6abb6234aa839963ee7c02d33527e3d40ca83c4248dddc77398f53628f892f9"
+      },
+      "strictly_smaller": true,
+      "task_id": "E2-02",
+      "verification": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM jobs WHERE start_day >= 10;",
+      "historical_calls": 1,
+      "historical_input_tokens": 171,
+      "historical_output_tokens": 16,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-E2-03-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-E2-03-r1.jsonl",
+        "records": 2,
+        "sha256": "be7e46d3fdca70d30b6531eee4d74aa3c30c5a6352f5ecbe70689e230ac28e88"
+      },
+      "strictly_smaller": true,
+      "task_id": "E2-03",
+      "verification": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    },
+    {
+      "candidate_sql": "SELECT row_id FROM jobs WHERE queued_day >= 10 AND active = 1;",
+      "historical_calls": 1,
+      "historical_input_tokens": 194,
+      "historical_output_tokens": 21,
+      "preflight": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "preflight_matches_saved": true,
+      "run_id": "team-dev-pilot-terra-v1-E2-04-r1",
+      "source_log": {
+        "commit": "dd54f5e643d908a9854b62c217a7029d661bfcd8",
+        "path": "results/team-dev-pilot-terra-v1/team-dev-pilot-terra-v1-E2-04-r1.jsonl",
+        "records": 2,
+        "sha256": "ef02289e7ef959ba38f6bf59c29f6650ea178efcacea15732bb9e6249e7a2481"
+      },
+      "strictly_smaller": true,
+      "task_id": "E2-04",
+      "verification": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "verification_matches_saved": true
+    }
+  ]
+}
