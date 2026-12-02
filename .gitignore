@@ -2,3 +2,6 @@
 __pycache__/
 *.py[cod]
 /.env
+.runner.lock
+.runner.sqlite3*
+.runner-*.tmp

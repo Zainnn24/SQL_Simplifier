@@ -20,6 +20,12 @@ class ModelResponse:
     elapsed_ms: float
 
 
+class ModelRequestError(RuntimeError):
+    def __init__(self, diagnostic: str, response: ModelResponse) -> None:
+        super().__init__(diagnostic)
+        self.response = response
+
+
 class ScriptedModel:
     """Return the predefined answers for one scripted run."""
 
@@ -64,10 +70,15 @@ class OpenAIModel:
             **self._sampling,
         )
         usage = response.usage
-        return ModelResponse(
+        result = ModelResponse(
             raw_response=response.output_text,
             model_id=response.model,
             input_tokens=usage.input_tokens if usage is not None else None,
             output_tokens=usage.output_tokens if usage is not None else None,
             elapsed_ms=(perf_counter() - started_at) * 1000,
         )
+        status = getattr(response, "status", None)
+        if status in {"failed", "cancelled"}:
+            diagnostic = getattr(getattr(response, "error", None), "message", None)
+            raise ModelRequestError(diagnostic or f"Model request {status}.", result)
+        return result

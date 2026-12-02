@@ -1,13 +1,15 @@
 import argparse
 import json
 import re
+import sqlite3
 from contextlib import ExitStack
 from pathlib import Path
 
 from .config import load_run_config
 from .e2_fixture import dummy_validate_input, dummy_verify
+from .journal import RunJournal, open_journal
 from .model import E2_COPY_FIRST_MODEL_ID, OpenAIModel, ScriptedModel
-from .runner import run_task
+from .runner import recover_run, run_task
 
 
 _TASK_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]*")
@@ -20,6 +22,7 @@ def main() -> int:
     common.add_argument("--manifest", type=Path, required=True)
     common.add_argument("--config", type=Path, required=True)
     common.add_argument("--output", type=Path, required=True, help="Directory for the JSONL traces.")
+    common.add_argument("--resume", action="store_true", help="Recover interrupted runs and continue with the same inputs.")
 
     run = commands.add_parser("run", parents=[common], help="Run one development task.")
     run.add_argument("--task", required=True, help="ID of a development task in the manifest.")
@@ -45,38 +48,56 @@ def main() -> int:
             if line.strip()
         ]
         scheduled = _schedule_runs(tasks, config, args)
-        for _, _, trace_path in scheduled:
-            if trace_path.exists() or trace_path.is_symlink():
-                raise ValueError(f"A trace already exists at {trace_path}. Use a fresh --output directory.")
-
         accepted = 0
+        args.output.mkdir(parents=True, exist_ok=True)
         with ExitStack() as resources:
-            if config["run_kind"] == "model":
+            connection = resources.enter_context(open_journal(args.output))
+            runs = _prepare_runs(connection, scheduled, config, resume=args.resume)
+            for task, _, journal in runs:
+                if journal.events:
+                    recover_run(journal, task, config)
+                    journal.publish()
+            if config["run_kind"] == "model" and any(not journal.events for _, _, journal in runs):
                 client, validate_input, verify = _live_components(config)
                 resources.callback(client.close)
             else:
                 client = None
                 validate_input, verify = dummy_validate_input, dummy_verify
 
-            args.output.mkdir(parents=True, exist_ok=True)
-            for task, repeat, trace_path in scheduled:
-                model = _new_model(task, config, client)
-                with trace_path.open("x", encoding="utf-8", newline="\n") as log:
+            for task, repeat, journal in runs:
+                summary = journal.run_end
+                if summary is None:
                     summary = run_task(
-                        task, config, repeat=repeat, model=model,
-                        validate_input=validate_input, verify=verify, log=log,
+                        task, config, repeat=repeat, model=_new_model(task, config, client),
+                        validate_input=validate_input, verify=verify, log=journal,
                     )
+                    journal.publish()
                 accepted += summary["accepted"]
                 print(f"{task['task_id']} {summary['terminal_reason']} after {summary['calls_used']} calls")
-                print(trace_path)
-    except FileExistsError:
-        command.error("the trace path already exists. Use a fresh --output directory.")
-    except (OSError, ValueError, KeyError, TypeError) as error:
+                print(journal.trace)
+    except (OSError, ValueError, KeyError, TypeError, sqlite3.Error) as error:
         command.error(str(error))
 
     if args.command == "batch":
         print(f"Batch finished with {accepted}/{len(scheduled)} runs accepted.")
     return 0 if accepted == len(scheduled) else 1
+
+
+def _prepare_runs(connection, scheduled, config, *, resume):
+    runs = []
+    for task, repeat, trace in scheduled:
+        exists = trace.exists() or trace.is_symlink()
+        if exists and not resume:
+            raise ValueError(f"A trace already exists at {trace}. Use a fresh --output directory.")
+        journal = RunJournal(connection, trace, task, config)
+        if journal.events and not resume:
+            raise ValueError(f"A run is already recorded for {trace}. Use --resume or a fresh --output directory.")
+        if exists and (
+            trace.is_symlink() or journal.run_end is None or trace.read_bytes() != journal.trace_bytes()
+        ):
+            raise ValueError(f"Existing trace {trace} does not match the runner journal. Use a fresh --output directory.")
+        runs.append((task, repeat, journal))
+    return runs
 
 
 def _schedule_runs(tasks: list[dict], config: dict, args: argparse.Namespace) -> list[tuple[dict, int, Path]]:
