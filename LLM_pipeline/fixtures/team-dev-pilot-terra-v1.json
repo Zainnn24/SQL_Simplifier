@@ -1,0 +1,32 @@
+{
+  "config_id": "team-dev-pilot-terra-v1",
+  "run_kind": "model",
+  "model_id": "gpt-6.1-terra",
+  "sampling": {
+    "reasoning": {
+      "effort": "none"
+    },
+    "max_output_tokens": 256
+  },
+  "prompt_version": "generic-v1",
+  "output_parser": "sql-or-single-fence-v1",
+  "solver_timeout_ms": 5000,
+  "model_timeout_s": 60,
+  "max_model_calls": 4,
+  "transport_policy": "no_automatic_retry",
+  "benchmark_version": "team100-4124a47e95cb8b9246fd345a648d9905b71d64aa",
+  "benchmark_manifest": {
+    "commit": "4124a47e95cb8b9246fd345a648d9905b71d64aa",
+    "path": "evaluation/team100/team100.jsonl",
+    "sha256": "dbdf74076486dd20d925631e0bd1143aa8352334d60e185d51152163801e28fd"
+  },
+  "code_revision": "afb125d91bce30aafa12f6409aed0f1974665a90",
+  "dependency_versions": {
+    "python": "3.12.7",
+    "openai": "2.8.0",
+    "python-dotenv": "0.21.0",
+    "sqlglot": "30.35.0",
+    "z3-solver": "5.4.1.0",
+    "duckdb": "2.0.1"
+  }
+}
