@@ -24,3 +24,6 @@
 
 # Frozen Experiment B evidence and configuration retain their hashed LF bytes.
 /evaluation/experiment_b/** text eol=lf
+
+# Preserve the exact original Experiment B JSONL trace bytes on Windows.
+/results/team-test-terra-v1/*.jsonl text eol=lf

@@ -1,0 +1,7212 @@
+{
+  "attempts": [
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A1-01-r1",
+      "task_id": "A1-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A1-01-r2",
+      "task_id": "A1-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A1-01-r3",
+      "task_id": "A1-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A1-02-r1",
+      "task_id": "A1-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A1-02-r2",
+      "task_id": "A1-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A1-02-r3",
+      "task_id": "A1-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A1-03-r1",
+      "task_id": "A1-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A1-03-r2",
+      "task_id": "A1-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A1-03-r3",
+      "task_id": "A1-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A1-04-r1",
+      "task_id": "A1-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A1-04-r2",
+      "task_id": "A1-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A1-04-r3",
+      "task_id": "A1-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A3-01-r1",
+      "task_id": "A3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A3-01-r2",
+      "task_id": "A3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A3-01-r3",
+      "task_id": "A3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A3-02-r1",
+      "task_id": "A3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A3-02-r2",
+      "task_id": "A3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A3-02-r3",
+      "task_id": "A3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A3-03-r1",
+      "task_id": "A3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A3-03-r2",
+      "task_id": "A3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A3-03-r3",
+      "task_id": "A3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A3-04-r1",
+      "task_id": "A3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A3-04-r2",
+      "task_id": "A3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A3-04-r3",
+      "task_id": "A3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A4-01-r1",
+      "task_id": "A4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A4-01-r2",
+      "task_id": "A4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A4-01-r3",
+      "task_id": "A4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A4-02-r1",
+      "task_id": "A4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A4-02-r2",
+      "task_id": "A4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A4-02-r3",
+      "task_id": "A4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A4-03-r1",
+      "task_id": "A4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A4-03-r2",
+      "task_id": "A4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A4-03-r3",
+      "task_id": "A4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A4-04-r1",
+      "task_id": "A4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A4-04-r2",
+      "task_id": "A4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A4-04-r3",
+      "task_id": "A4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A5-01-r1",
+      "task_id": "A5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A5-01-r2",
+      "task_id": "A5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A5-01-r3",
+      "task_id": "A5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A5-02-r1",
+      "task_id": "A5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A5-02-r2",
+      "task_id": "A5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A5-02-r3",
+      "task_id": "A5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 19,
+        "diagnostic": null,
+        "original_nodes": 28,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 19,
+        "diagnostic": null,
+        "original_nodes": 28,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A5-03-r1",
+      "task_id": "A5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 19,
+        "diagnostic": null,
+        "original_nodes": 28,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 19,
+        "diagnostic": null,
+        "original_nodes": 28,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A5-03-r2",
+      "task_id": "A5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 19,
+        "diagnostic": null,
+        "original_nodes": 28,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 19,
+        "diagnostic": null,
+        "original_nodes": 28,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A5-03-r3",
+      "task_id": "A5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 23,
+        "diagnostic": null,
+        "original_nodes": 32,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 23,
+        "diagnostic": null,
+        "original_nodes": 32,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-A5-04-r1",
+      "task_id": "A5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 24,
+        "diagnostic": null,
+        "original_nodes": 32,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 24,
+        "diagnostic": null,
+        "original_nodes": 32,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-A5-04-r2",
+      "task_id": "A5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 23,
+        "diagnostic": null,
+        "original_nodes": 32,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 23,
+        "diagnostic": null,
+        "original_nodes": 32,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-A5-04-r3",
+      "task_id": "A5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B1-01-r1",
+      "task_id": "B1-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B1-01-r2",
+      "task_id": "B1-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B1-01-r3",
+      "task_id": "B1-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B1-02-r1",
+      "task_id": "B1-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B1-02-r2",
+      "task_id": "B1-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B1-02-r3",
+      "task_id": "B1-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B1-03-r1",
+      "task_id": "B1-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B1-03-r2",
+      "task_id": "B1-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B1-03-r3",
+      "task_id": "B1-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B1-04-r1",
+      "task_id": "B1-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B1-04-r2",
+      "task_id": "B1-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B1-04-r3",
+      "task_id": "B1-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B2-01-r1",
+      "task_id": "B2-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B2-01-r2",
+      "task_id": "B2-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B2-01-r3",
+      "task_id": "B2-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B2-02-r1",
+      "task_id": "B2-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B2-02-r2",
+      "task_id": "B2-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B2-02-r3",
+      "task_id": "B2-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B2-03-r1",
+      "task_id": "B2-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B2-03-r2",
+      "task_id": "B2-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B2-03-r3",
+      "task_id": "B2-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B2-04-r1",
+      "task_id": "B2-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B2-04-r2",
+      "task_id": "B2-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B2-04-r3",
+      "task_id": "B2-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B4-01-r1",
+      "task_id": "B4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B4-01-r2",
+      "task_id": "B4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B4-01-r3",
+      "task_id": "B4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B4-02-r1",
+      "task_id": "B4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B4-02-r2",
+      "task_id": "B4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B4-02-r3",
+      "task_id": "B4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B4-03-r1",
+      "task_id": "B4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B4-03-r2",
+      "task_id": "B4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B4-03-r3",
+      "task_id": "B4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B4-04-r1",
+      "task_id": "B4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B4-04-r2",
+      "task_id": "B4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B4-04-r3",
+      "task_id": "B4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B5-01-r1",
+      "task_id": "B5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B5-01-r2",
+      "task_id": "B5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B5-01-r3",
+      "task_id": "B5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B5-02-r1",
+      "task_id": "B5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B5-02-r2",
+      "task_id": "B5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B5-02-r3",
+      "task_id": "B5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B5-03-r1",
+      "task_id": "B5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B5-03-r2",
+      "task_id": "B5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B5-03-r3",
+      "task_id": "B5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-B5-04-r1",
+      "task_id": "B5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-B5-04-r2",
+      "task_id": "B5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-B5-04-r3",
+      "task_id": "B5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C2-01-r1",
+      "task_id": "C2-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C2-01-r2",
+      "task_id": "C2-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C2-01-r3",
+      "task_id": "C2-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C2-02-r1",
+      "task_id": "C2-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C2-02-r2",
+      "task_id": "C2-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C2-02-r3",
+      "task_id": "C2-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C2-03-r1",
+      "task_id": "C2-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C2-03-r2",
+      "task_id": "C2-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C2-03-r3",
+      "task_id": "C2-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 12,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 12,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C2-04-r1",
+      "task_id": "C2-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 12,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 12,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C2-04-r2",
+      "task_id": "C2-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 12,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 12,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C2-04-r3",
+      "task_id": "C2-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C3-01-r1",
+      "task_id": "C3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C3-01-r2",
+      "task_id": "C3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C3-01-r3",
+      "task_id": "C3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C3-02-r1",
+      "task_id": "C3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C3-02-r2",
+      "task_id": "C3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C3-02-r3",
+      "task_id": "C3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C3-03-r1",
+      "task_id": "C3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C3-03-r2",
+      "task_id": "C3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C3-03-r3",
+      "task_id": "C3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+        "original_nodes": 15,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+        "original_nodes": 15,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C3-04-r1",
+      "task_id": "C3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 2,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C3-04-r1",
+      "task_id": "C3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+        "original_nodes": 15,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+        "original_nodes": 15,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C3-04-r2",
+      "task_id": "C3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 2,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C3-04-r2",
+      "task_id": "C3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+        "original_nodes": 15,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+        "original_nodes": 15,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C3-04-r3",
+      "task_id": "C3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 2,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C3-04-r3",
+      "task_id": "C3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C4-01-r1",
+      "task_id": "C4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C4-01-r2",
+      "task_id": "C4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C4-01-r3",
+      "task_id": "C4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C4-02-r1",
+      "task_id": "C4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C4-02-r2",
+      "task_id": "C4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C4-02-r3",
+      "task_id": "C4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x BETWEEN 0 AND 2",
+        "original_nodes": 23,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x BETWEEN 0 AND 2",
+        "original_nodes": 23,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C4-03-r1",
+      "task_id": "C4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 2,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C4-03-r1",
+      "task_id": "C4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C4-03-r2",
+      "task_id": "C4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C4-03-r3",
+      "task_id": "C4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C4-04-r1",
+      "task_id": "C4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C4-04-r2",
+      "task_id": "C4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C4-04-r3",
+      "task_id": "C4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: reading BETWEEN 1 AND 8",
+        "original_nodes": 19,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: reading BETWEEN 1 AND 8",
+        "original_nodes": 19,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C5-01-r1",
+      "task_id": "C5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 2,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C5-01-r1",
+      "task_id": "C5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C5-01-r2",
+      "task_id": "C5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C5-01-r3",
+      "task_id": "C5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C5-02-r1",
+      "task_id": "C5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C5-02-r2",
+      "task_id": "C5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 15,
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C5-02-r3",
+      "task_id": "C5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 23,
+        "diagnostic": null,
+        "original_nodes": 27,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 23,
+        "diagnostic": null,
+        "original_nodes": 27,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C5-03-r1",
+      "task_id": "C5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x IN (-2, 8)",
+        "original_nodes": 27,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x IN (-2, 8)",
+        "original_nodes": 27,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C5-03-r2",
+      "task_id": "C5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 23,
+        "diagnostic": null,
+        "original_nodes": 27,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 2,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 23,
+        "diagnostic": null,
+        "original_nodes": 27,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C5-03-r2",
+      "task_id": "C5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x BETWEEN -4 AND 0",
+        "original_nodes": 27,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": null,
+        "diagnostic": "Unsupported predicate: x BETWEEN -4 AND 0",
+        "original_nodes": 27,
+        "status": "INVALID_CANDIDATE",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C5-03-r3",
+      "task_id": "C5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 23,
+        "diagnostic": null,
+        "original_nodes": 27,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 2,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 23,
+        "diagnostic": null,
+        "original_nodes": 27,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C5-03-r3",
+      "task_id": "C5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C5-04-r1",
+      "task_id": "C5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C5-04-r2",
+      "task_id": "C5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C5-04-r3",
+      "task_id": "C5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D2-01-r1",
+      "task_id": "D2-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D2-01-r2",
+      "task_id": "D2-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D2-01-r3",
+      "task_id": "D2-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D2-02-r1",
+      "task_id": "D2-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D2-02-r2",
+      "task_id": "D2-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D2-02-r3",
+      "task_id": "D2-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D2-03-r1",
+      "task_id": "D2-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D2-03-r2",
+      "task_id": "D2-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D2-03-r3",
+      "task_id": "D2-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D2-04-r1",
+      "task_id": "D2-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D2-04-r2",
+      "task_id": "D2-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D2-04-r3",
+      "task_id": "D2-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D3-01-r1",
+      "task_id": "D3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D3-01-r2",
+      "task_id": "D3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D3-01-r3",
+      "task_id": "D3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D3-02-r1",
+      "task_id": "D3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D3-02-r2",
+      "task_id": "D3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D3-02-r3",
+      "task_id": "D3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D3-03-r1",
+      "task_id": "D3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D3-03-r2",
+      "task_id": "D3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 1,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D3-03-r3",
+      "task_id": "D3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D3-04-r1",
+      "task_id": "D3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D3-04-r2",
+      "task_id": "D3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D3-04-r3",
+      "task_id": "D3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D4-01-r1",
+      "task_id": "D4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D4-01-r2",
+      "task_id": "D4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D4-01-r3",
+      "task_id": "D4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D4-02-r1",
+      "task_id": "D4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D4-02-r2",
+      "task_id": "D4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D4-02-r3",
+      "task_id": "D4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D4-03-r1",
+      "task_id": "D4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D4-03-r2",
+      "task_id": "D4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D4-03-r3",
+      "task_id": "D4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D4-04-r1",
+      "task_id": "D4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D4-04-r2",
+      "task_id": "D4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D4-04-r3",
+      "task_id": "D4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D5-01-r1",
+      "task_id": "D5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D5-01-r2",
+      "task_id": "D5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D5-01-r3",
+      "task_id": "D5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D5-02-r1",
+      "task_id": "D5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D5-02-r2",
+      "task_id": "D5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D5-02-r3",
+      "task_id": "D5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D5-03-r1",
+      "task_id": "D5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D5-03-r2",
+      "task_id": "D5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D5-03-r3",
+      "task_id": "D5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-D5-04-r1",
+      "task_id": "D5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-D5-04-r2",
+      "task_id": "D5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-D5-04-r3",
+      "task_id": "D5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E1-01-r1",
+      "task_id": "E1-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E1-01-r2",
+      "task_id": "E1-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E1-01-r3",
+      "task_id": "E1-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E1-02-r1",
+      "task_id": "E1-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E1-02-r2",
+      "task_id": "E1-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E1-02-r3",
+      "task_id": "E1-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E1-03-r1",
+      "task_id": "E1-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E1-03-r2",
+      "task_id": "E1-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E1-03-r3",
+      "task_id": "E1-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E1-04-r1",
+      "task_id": "E1-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E1-04-r2",
+      "task_id": "E1-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E1-04-r3",
+      "task_id": "E1-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E3-01-r1",
+      "task_id": "E3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E3-01-r2",
+      "task_id": "E3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E3-01-r3",
+      "task_id": "E3-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E3-02-r1",
+      "task_id": "E3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E3-02-r2",
+      "task_id": "E3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 7,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E3-02-r3",
+      "task_id": "E3-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E3-03-r1",
+      "task_id": "E3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E3-03-r2",
+      "task_id": "E3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E3-03-r3",
+      "task_id": "E3-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E3-04-r1",
+      "task_id": "E3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E3-04-r2",
+      "task_id": "E3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E3-04-r3",
+      "task_id": "E3-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E4-01-r1",
+      "task_id": "E4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E4-01-r2",
+      "task_id": "E4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E4-01-r3",
+      "task_id": "E4-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E4-02-r1",
+      "task_id": "E4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E4-02-r2",
+      "task_id": "E4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E4-02-r3",
+      "task_id": "E4-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E4-03-r1",
+      "task_id": "E4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E4-03-r2",
+      "task_id": "E4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E4-03-r3",
+      "task_id": "E4-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E4-04-r1",
+      "task_id": "E4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E4-04-r2",
+      "task_id": "E4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E4-04-r3",
+      "task_id": "E4-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E5-01-r1",
+      "task_id": "E5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E5-01-r2",
+      "task_id": "E5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E5-01-r3",
+      "task_id": "E5-01"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E5-02-r1",
+      "task_id": "E5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E5-02-r2",
+      "task_id": "E5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E5-02-r3",
+      "task_id": "E5-02"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E5-03-r1",
+      "task_id": "E5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E5-03-r2",
+      "task_id": "E5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 3,
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E5-03-r3",
+      "task_id": "E5-03"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-E5-04-r1",
+      "task_id": "E5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-E5-04-r2",
+      "task_id": "E5-04"
+    },
+    {
+      "actual": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "attempt_no": 1,
+      "differences": {},
+      "expected": {
+        "candidate_nodes": 11,
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "EQUIVALENT",
+        "witness": null
+      },
+      "matches": true,
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-E5-04-r3",
+      "task_id": "E5-04"
+    }
+  ],
+  "complete": true,
+  "dependency_versions": {
+    "duckdb": "2.0.1",
+    "python": "3.13.7",
+    "sqlglot": "30.35.0",
+    "z3-solver": "5.4.1.0"
+  },
+  "exit_code": 0,
+  "format_version": "experiment-b-candidate-replay-v1",
+  "inputs": {
+    "experiment_a": {
+      "path": "evaluation/team100/experiment_a_production.json",
+      "sha256": "94dea3080a2729c4a0e5e00da9dbddc0007d27fa73a30955655ab0f63e46dc86"
+    },
+    "logs": [
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-01-r1.jsonl",
+        "sha256": "2435681e4d9ea615322ade39ba9df8531f09887a34426c684dbafddb637f7025"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-01-r2.jsonl",
+        "sha256": "9cbf722ca272bb6d05396022f4c6e3695a47e4d6c5e2e298f25c2f34caafee18"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-01-r3.jsonl",
+        "sha256": "08d217cf8d74e49fe29de0c1561d344804e17f2ded052473468f532a282b1493"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-02-r1.jsonl",
+        "sha256": "373f96a65fd41efa30a56981a4191652141a25b3c4a5da93d7522ac4a3af34be"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-02-r2.jsonl",
+        "sha256": "b8d5247531aecd118293e1491822a1ae7dab6a3bae716076bb26ecd9aba64cd2"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-02-r3.jsonl",
+        "sha256": "e7ede58224b67330e0ee9b57593cd0875be4f7531fe4ba66bf51ea3208b29f24"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-03-r1.jsonl",
+        "sha256": "a5d4f79f6c3c731461d2353d5f2ea21bfbe20043b9fee89894008e5f08592a8d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-03-r2.jsonl",
+        "sha256": "4d12171f41bba3f02d36f2f184b8decf6df525da85129031b77e96c2835ec636"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-03-r3.jsonl",
+        "sha256": "07905acd088d04a64427639f736854fe0c335d624355a4b05ab56c40173c2643"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-04-r1.jsonl",
+        "sha256": "51d33264bcb20bb79f673181babe9e0cc62910fdea4c733b920a635b51475fe3"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-04-r2.jsonl",
+        "sha256": "df50984cc21b7855372ba364559006c5fa9e44efa943d5060a7b1973b912dfe8"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A1-04-r3.jsonl",
+        "sha256": "8a1ab37442b9b84927c5a83ac0238bc156088facb6f83509bfc31c163717ad2e"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-01-r1.jsonl",
+        "sha256": "61bc06d833d890cd74d572159eb2974c68cf2426834b6ac5de0740b22002869c"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-01-r2.jsonl",
+        "sha256": "8568d38b0cf00cf4f8061ff3a0301cece98ee208397330d906c2cdbbec6ee72d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-01-r3.jsonl",
+        "sha256": "b05b2e690dd286ea54e5f25fd9c455f19d33365d1575574731fc60f5cdc209f8"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-02-r1.jsonl",
+        "sha256": "d144b1446325a486e228bcc6008bd3f03abdd9af736fb584b4e670365a5506be"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-02-r2.jsonl",
+        "sha256": "80287e9c533ac5a343b89fe475ff9c2ed55e208119db49cae721304873cb9a74"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-02-r3.jsonl",
+        "sha256": "e70919069240ee0e28e4f1503032ed5b91efd4188323ce4eec6b52c0e0edf82f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-03-r1.jsonl",
+        "sha256": "ca198e0a9c7fbe50aa34355ecdb2c6bb6550b50360f84ff4165d05b693b475c7"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-03-r2.jsonl",
+        "sha256": "e92d3577e0fdb877b31c83c53a04dc03a580da92b8fbc00d3aeb121a52c4ebb1"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-03-r3.jsonl",
+        "sha256": "ece7f1ba12813ee3a09b1995ff84e816890cebfc4bf7f6bffe826325e1173d3c"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-04-r1.jsonl",
+        "sha256": "3b8915555e157ecafb20ee296bd43db4c2717da3915b409b93be069563641a09"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-04-r2.jsonl",
+        "sha256": "c74ddc69e2e23eca4a89998a69e363401d5b2138994836841bb5fbcfc6c788f2"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A3-04-r3.jsonl",
+        "sha256": "24e1a014c8c4ffd156905ea71efcc29c9adda16e01f7307ff6337f113f6df369"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-01-r1.jsonl",
+        "sha256": "67e8c1de09842a16b996c6ed730735b31d9045aae38ec6d79f74f9985013fca9"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-01-r2.jsonl",
+        "sha256": "e46e7e7d553b1e49ec99d87efc8992b763de439d21a4cfbc41b3343d7762cd2a"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-01-r3.jsonl",
+        "sha256": "6be10a154b54d20010e7476b0ed2eceee4ceb76262ceef59dbf8d81043e45551"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-02-r1.jsonl",
+        "sha256": "b65515c378c0474b932402af819e93e01f1d9ebb05a804966865e25f76ed00d1"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-02-r2.jsonl",
+        "sha256": "f3733de3698478c7cfed717244a809a0b156759f152b7ec897e0333557bcabbe"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-02-r3.jsonl",
+        "sha256": "df24a8958acca8a0ac626406b708885ac41a2967fd36cfc1f5a272a2b64ff1bd"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-03-r1.jsonl",
+        "sha256": "bd359d7912ec92018b4761aee8aef75e6e91f5a27096762fecca2cdd03254430"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-03-r2.jsonl",
+        "sha256": "ecff05da3dbb5592d6902601303ca559bc22c8c99170009c5ce4bab5e687ad20"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-03-r3.jsonl",
+        "sha256": "22e41e99e714df170166a7e89ef341d9ab5b2758edfbba4875ddd1da73a6b514"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-04-r1.jsonl",
+        "sha256": "98a5c754ea27d473914a159370e3284c84c543d0e23f6e74537383a48e5eeead"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-04-r2.jsonl",
+        "sha256": "f93c90472802884e236fd340045f20dc02b5017e66094000b6e48918fdf738b7"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A4-04-r3.jsonl",
+        "sha256": "754d0a4122314e1a235823a3fb5a541d65fe74a9a5abb844786e467e18f252d2"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-01-r1.jsonl",
+        "sha256": "e26e197e1d927cf95066e813a660dc0a2d99d56ebe3c1a1453a082185c156c57"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-01-r2.jsonl",
+        "sha256": "905abd50813039a77eabc663adc2863cd11bbf42f1431d0b25fb39573aadfab1"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-01-r3.jsonl",
+        "sha256": "6dbde84115e9568cace1b12284bcf878c86d6c51cf9cce73651294801c2da3e3"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-02-r1.jsonl",
+        "sha256": "df9e6e89cc04e5d59ebaf5c2b6a323a55f5acce418abe5ee55735171bf6b2218"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-02-r2.jsonl",
+        "sha256": "f0662724044a38d53e501445e5c5498c16417eacf705c00ac7e426764b44827d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-02-r3.jsonl",
+        "sha256": "02215b871047cfd7ccace15a722873952de6a14ae1ed15b38abe6fef27750c06"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-03-r1.jsonl",
+        "sha256": "afa8282b898110e70d056d64a4757ad402df87ce312e889a9f7123beca258dc5"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-03-r2.jsonl",
+        "sha256": "c03a802890b6d409244af996e0d0b44ce54c529215a3fe1689800b79d1f6513a"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-03-r3.jsonl",
+        "sha256": "15fab06d7097455607cd9b52083aa2322a2d40b7bef95d3e80a1542178684771"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-04-r1.jsonl",
+        "sha256": "c4409d016db5ab6e2506b6e05cfdaed2cc031c9509cb082b007d42938f37af83"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-04-r2.jsonl",
+        "sha256": "e6fd5ac118928f02a41bfd16c624b90964c74b441bd30a86f7e337ee3635a7d6"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-A5-04-r3.jsonl",
+        "sha256": "482ffb937f6df4390cc277f4ed13bc35778bb41b61b81b07bf4df9f466d09b97"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-01-r1.jsonl",
+        "sha256": "0cbdabd6a9c573b03b71627baf722f8dbcd239c59c8b863728e07673fa371668"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-01-r2.jsonl",
+        "sha256": "7643f28d55aaef9a02c3db20908747d26ad530d10f90b3ccc140f2709c5e4e8d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-01-r3.jsonl",
+        "sha256": "adf379169f1d28ab0bec5abe63e578d3c17274762ed1768503bcfe85043e862f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-02-r1.jsonl",
+        "sha256": "d7ad3873cd7b0d32c8dbd0c0610c655fe8a4816b18233a5eb1de2d4c57749e27"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-02-r2.jsonl",
+        "sha256": "b494bfc1bc166822742f774f7ba18fc517b15a362f2965ec94588bd09ebc0111"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-02-r3.jsonl",
+        "sha256": "1379a5327c6f49eb2b63857e7a72af9d272491d3fb93ef463025559035a8fae0"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-03-r1.jsonl",
+        "sha256": "abe9d1c609b5c3abdfcfdeaf1a9b4cf8ef9ff7f74d0fb672cd3e5eeaa423126f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-03-r2.jsonl",
+        "sha256": "5b26639d7f5c96f8a3acdc2b008bb30f7e0c232eb53bb7ae03004d6d8f755b37"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-03-r3.jsonl",
+        "sha256": "0fed5e6b2670ebb8bf26c9729ea1ea58dc55974fb2e4a9c6898a33d91f481c52"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-04-r1.jsonl",
+        "sha256": "e302ab990f34bf88cc862cb5dca0a71819d5838bec56a28d8aac8ef07f2f90f0"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-04-r2.jsonl",
+        "sha256": "d83263d3cda480d688ac61ec23b57b97095bcdc38cc0c3945a370cd2a09b3bb6"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B1-04-r3.jsonl",
+        "sha256": "7684e89bf5eb6373c91fbfc3fe75e09bcf48b7e076ddaee0d824bc5b4903b624"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-01-r1.jsonl",
+        "sha256": "ebb5df5af15a3643c39d4ada7e53e701504e8d9b5812808f3b856aa4bf0319fe"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-01-r2.jsonl",
+        "sha256": "65f1a46a499902bad3675caf223b151f613ff6d760c4f4ebf5fc3273e8c99a58"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-01-r3.jsonl",
+        "sha256": "0a10f8f57f8f68037d031ec3f902dea90d1480b7c1a96e2680bbdcc4e4bc3723"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-02-r1.jsonl",
+        "sha256": "1f45f78d7283e30d8e95a743f51ee33984f6ba757141c544cac6f13f68830f40"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-02-r2.jsonl",
+        "sha256": "1b12319237383d346ab126d0c48118bc4ed4f4542e3445c6ffdd754431a4797f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-02-r3.jsonl",
+        "sha256": "68f934bbf631974f121ca02b3d77fefb740aaed8f630f67ef23b044c73f87465"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-03-r1.jsonl",
+        "sha256": "27699323c6de0f880757b36a595fa766be5ba51857fa461a0e9a8babc007da89"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-03-r2.jsonl",
+        "sha256": "84795fcb60c202c483100b949b7bcf8c036962fbc176f5c2c0efbb67572b500f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-03-r3.jsonl",
+        "sha256": "ae9303898b9102f4ddd1efb5cfa398760d1ee7a58142d08b561b284bc811855f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-04-r1.jsonl",
+        "sha256": "d2a1e0b74a15635ac919a5ebca49b69acdb0481ef0dcee564580af5a63cfaea9"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-04-r2.jsonl",
+        "sha256": "d68e622a61e38e5c72c86614a76ae6ebe944f031ae72460f860839aea0c78fcf"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B2-04-r3.jsonl",
+        "sha256": "21c2d29361398a6c662d9aa3e28f736226a556a74b8128fca2a295ab2b497d92"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-01-r1.jsonl",
+        "sha256": "af487e2fb4d8282c89e821d2142d29f6342b5d1446638c72cecbdce2ff2a6d6c"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-01-r2.jsonl",
+        "sha256": "c916c97dc61a9a97cb9e2f5e8652dfa91b2d5d7c23d275c868410bbcf63cc028"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-01-r3.jsonl",
+        "sha256": "ebf72c534624df6a91d4951e14e489e4a46b13267f988f97b2c7b5e4c93c8ac5"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-02-r1.jsonl",
+        "sha256": "8306d92f1c73ba913db70d5dd9b5bf82ae9fb8950a94bec44d230c950357148b"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-02-r2.jsonl",
+        "sha256": "3a0ac7a3e0746c75a054e48867df91714af58e7b9ecad87e115c155e2f7217d3"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-02-r3.jsonl",
+        "sha256": "130b7b600d021f9dac543e5a0178413b7a86c4d26188e73e525f87f7db139d31"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-03-r1.jsonl",
+        "sha256": "94b57c01405d09c099938b90a7bad2ba643b3c0bf1b96dc465bb9713cb54facd"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-03-r2.jsonl",
+        "sha256": "312b1cac89266b5d6108163db0e012ad8df88990639d016f731e4b1997b61878"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-03-r3.jsonl",
+        "sha256": "724e8c3899fed566612510f0ed3d25b1c7ca20a92ee848f57ed8b669ef4a0eff"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-04-r1.jsonl",
+        "sha256": "679dcb3cc154d6a2e5cc9439fd811dc1263952d68e125ff6f73d9ad83f1f22aa"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-04-r2.jsonl",
+        "sha256": "14e99f3fdbd88221a1358f5ed77df23ef9dfb7f004d3e98ca50f323ddc8d27ce"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B4-04-r3.jsonl",
+        "sha256": "372ad55a991d1b63e9ab548d19071f9f07c0193b7c002818d78ad2b3ffa3aa6a"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-01-r1.jsonl",
+        "sha256": "4cdc917edf6a5a2ab795f9bdf6851d3f5c518f615208a4a3cb7a4f1a04113089"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-01-r2.jsonl",
+        "sha256": "b523b78f3f099497182955f41c0959328ef52b2689ec13358afcce5f7d351e3b"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-01-r3.jsonl",
+        "sha256": "3277fb3df3f5b6a122f6f2d6d49225eb58bc276dac627169a9a882e57fa310aa"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-02-r1.jsonl",
+        "sha256": "4a19bd51dd685528f3b1526a4063aa585bca256c75db3803fdba3cb57ba28db1"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-02-r2.jsonl",
+        "sha256": "d13bea28adb842af5d24772aba9c39337a4fd07ea4e8312852152d7076553b6a"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-02-r3.jsonl",
+        "sha256": "dbd59de1c23d4fb42b86f8a52fead5ae12eca1dddf9ae394414762c09fc3a89e"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-03-r1.jsonl",
+        "sha256": "692dbf990ccf288e542eefdc6e66cdb9feb35d55202aad98cf16bd8692872206"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-03-r2.jsonl",
+        "sha256": "c25f5b722fd262025188eb9e8d21b6384ad23d445a1cab58ff42ce8f94a445c2"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-03-r3.jsonl",
+        "sha256": "76a8a577787f48fccd355b528de0943f5bb236d4227efeb45b1c50c634520cf9"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-04-r1.jsonl",
+        "sha256": "ea3bf73885ca11c16aa8f6c73f4654afed9e1d7f9daa4fb4ae185c651f8bac8c"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-04-r2.jsonl",
+        "sha256": "8d159cfa9039c9d7377dd1ab36bf1ce99828c2d00f928834e011853046bdbefd"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-B5-04-r3.jsonl",
+        "sha256": "4bb00712f18919d671ed266b2fb8cf0c9f923065481b355f704b0e38402e0122"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-01-r1.jsonl",
+        "sha256": "06443a72252b90924d27e73d7361235c8a510decebe4ab644764ff023d2a8fa8"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-01-r2.jsonl",
+        "sha256": "3b30992dc19b0b27a014c53d87acf41a71be0cef1339f4d0939a8a61aacc8942"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-01-r3.jsonl",
+        "sha256": "a46eda8acf8b99960bd480f5bb01efa5f960b7e47ff4ca6a9a8bb613b22e1755"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-02-r1.jsonl",
+        "sha256": "1f9ae20a40de149c8d9a9b0cedb866d37d7f0aec844b7be7b91633c570930c71"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-02-r2.jsonl",
+        "sha256": "264f19364c732ed55ccd03de5cc6e1794c1df62f7f51541ae5527829e957896d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-02-r3.jsonl",
+        "sha256": "8c6ca6fd73a546557fad32bef57a89cd5e0add38e1ac12eb29451bb9adda491a"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-03-r1.jsonl",
+        "sha256": "5dbcb0be8b30eced8859c36149e6d780b1159639a19aabd1540c896584c01725"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-03-r2.jsonl",
+        "sha256": "75391472c4224c08958c3a3f2a163fb3ba621720595377b22f8ea4d7581a961b"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-03-r3.jsonl",
+        "sha256": "7d7955a3409e4912c30eeece62ccdfc161b1838099857de8e8b97f2a83a33144"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-04-r1.jsonl",
+        "sha256": "097c2f7826304af2ca7c980f1e2ce39c836d56caa9cc6599f80508975a818110"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-04-r2.jsonl",
+        "sha256": "afca5b06a6abc0f64d619d57312a632796f112c25406ca436cf85c68571b0d3d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C2-04-r3.jsonl",
+        "sha256": "e555b7b3af71b24d750a2de618b3c545eabbb177675c810054267a7c2a5d3e79"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-01-r1.jsonl",
+        "sha256": "7f027db38a21b2127a6ff919b927b01c7c8d56955b21efe226cf9b4c2cdabaef"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-01-r2.jsonl",
+        "sha256": "f3bd2df554fc4c3d647e6692d3bcea92e86266ee3771adb0c600dc5510e007dc"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-01-r3.jsonl",
+        "sha256": "4d11e13519e3a1980a09e7c26a9948b07c90b2cd9fa6ffd2e7b6367f3c04d63e"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-02-r1.jsonl",
+        "sha256": "b50b9714287fd3d577de217dab870ee2de49bca27c3ed75ec3d8e3583c081ca3"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-02-r2.jsonl",
+        "sha256": "739f883b3f30098f1c18fd5b57bb14900927bbf3996e961487a8ebd28b647632"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-02-r3.jsonl",
+        "sha256": "8e6b4d826b33e95aaa73984d7c18691cda17e60b3996cac4c8ae7e3cf299c5e0"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-03-r1.jsonl",
+        "sha256": "5bdf5834c087b6a739b22b18ed170c277067e776a7a42f7004ebd9c3f942d6a5"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-03-r2.jsonl",
+        "sha256": "dc35acd669dcb68ec2b4d4dbfb4ab7d08712a872f4d17b5439774da6d9a709ca"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-03-r3.jsonl",
+        "sha256": "aead82ba11ff6daa765f5d75cc91dd3a5d5b5659c568bed5e97d2cc8ab9c5bcd"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-04-r1.jsonl",
+        "sha256": "5b1532f64b21b400e3adeaed83def4e5d3cdd5a1241066924cdf8e9cd52299dd"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-04-r2.jsonl",
+        "sha256": "eed46522d7fc9d97355ce7652c14a85fcc7d3b3206fef6bf26a67034c92f3399"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C3-04-r3.jsonl",
+        "sha256": "c1b43e1de99c34147211fc6b5683f75ca3e52246bca1a91d447e560b02cb4164"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-01-r1.jsonl",
+        "sha256": "ba3acea156c672a4c6757e95bb961ecbd9a06e52ba3f0980a144966074eca69d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-01-r2.jsonl",
+        "sha256": "a1cd729129030d1e6b2b069d460d0a3d52023f31696d3ba9f2e420f99723a2ea"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-01-r3.jsonl",
+        "sha256": "6843f700df7af6a198c2291e0ce158a1f6e0e62afa9b1c6bcef59477f4c837a1"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-02-r1.jsonl",
+        "sha256": "7727543cdb5f3c9a69be9a721a49a5ca079c670fa4fd83e3714956a12b02c95d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-02-r2.jsonl",
+        "sha256": "4aa75bcdbe0f53105b0c0f62cac2c726d8762e2dc0fffd522dbd6f37440a45bd"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-02-r3.jsonl",
+        "sha256": "651e96ed128b641efd0503f13b846139d4692bf92a309b550ed8b514642254c2"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-03-r1.jsonl",
+        "sha256": "747ce36fe2f4c6a729da78bdf638e5ccb45c8c2ae153328d149df367ed254afd"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-03-r2.jsonl",
+        "sha256": "b0c26433cee7f6ef5e1e9d903b4ef1a5c742c78c38562132b8f8c3c82dbf7e6b"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-03-r3.jsonl",
+        "sha256": "86da19caed8e4889cc37ac661f9edab6b33e1c0cb561ca679b409563df29f096"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-04-r1.jsonl",
+        "sha256": "1240fd0d726030e418c2cb7176524b414c401c46c7fa069bf80c9ce420f095a5"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-04-r2.jsonl",
+        "sha256": "2b2403e4f96b373e0dc6ee597e890a07f2081080f2bba693aebeabe97a090a36"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C4-04-r3.jsonl",
+        "sha256": "fb59739e7f02283143542bf7ab85650fef0f436534f12bddf9a04c7efb82ee2c"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-01-r1.jsonl",
+        "sha256": "b9d7f84ac7d82524202300176e9aaa1fea28305674903ba392c219601c574442"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-01-r2.jsonl",
+        "sha256": "03eecd5c6a7f50a1774247e215b3da6dad2240dcdf777b8cfd4cee9386ac1f2c"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-01-r3.jsonl",
+        "sha256": "06e9dc5f896c72be4f6d80d92e595d7976244aeef75fdef02e7baacabd7ae553"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-02-r1.jsonl",
+        "sha256": "5545e40a6460259bfdfd0d37c76c9662e0ba3ef18bc63092690e32d0239da3c4"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-02-r2.jsonl",
+        "sha256": "60a5e8fefba0444eb4ce5cdb6ec0443c92a7cf0f9f7cd80db8d1e83516d8f216"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-02-r3.jsonl",
+        "sha256": "3b1f677d937421bbb73d86d3f99943cec1aa2259811c9082c6d1e46c09c92042"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-03-r1.jsonl",
+        "sha256": "ca56bf8aba181808487e4323b60a9ba59fd81afdacd341b525fd9aafddf6a4ed"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-03-r2.jsonl",
+        "sha256": "8bfc6e9f59e2e637de1c9da379de77a2c2cdfd8df1b3292ed2e03a3c9f9ce164"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-03-r3.jsonl",
+        "sha256": "145e8b38457fc52bd8fe79a876d1e54b995d960c22818490ab985f7f8c61e256"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-04-r1.jsonl",
+        "sha256": "e89a61cbfd92c30e4c309a35bb4a314e877a55e47a467d0cb08edcb8026e29a6"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-04-r2.jsonl",
+        "sha256": "d49a28940b50541bf28a9fb51815420eb59f6a64f94d50e2403a782964fb65aa"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-C5-04-r3.jsonl",
+        "sha256": "f15bb62128e7fdfdc0eb7a2063dc3d74fa324970e57e7b11e12d799c1fe1b6a7"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-01-r1.jsonl",
+        "sha256": "581a53daffac9e13346c2504b3c2a9ace154e857a2d6fd376396303ac2d300d4"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-01-r2.jsonl",
+        "sha256": "24836ee9eea0cb622bd1af6c90aac9e251837b0a37c5d1d47a2d362ac36113da"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-01-r3.jsonl",
+        "sha256": "cc31295313b57a32c6b211ebe5264c1a1129605643523146dba3070878592ea0"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-02-r1.jsonl",
+        "sha256": "ab5c450210066bbe20fe9a5fde77eca8f3d84a99175420bec7cae76fefe2cafb"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-02-r2.jsonl",
+        "sha256": "5e74dc55a4c50ef60bb06b62c51104948bcb62c85a8f701364008ce42ee438eb"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-02-r3.jsonl",
+        "sha256": "c98612fae50bcf2a7d3b6c3068a9c0f3805b9df8ec1961f0096c043e2de6b3ca"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-03-r1.jsonl",
+        "sha256": "2a97679386e45e38fad95a5dfc76d97f9166a540102f54cfc69497fd70a3e74e"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-03-r2.jsonl",
+        "sha256": "97a411237be4a219f16abf5404e361da8674eafbe5b831c155b26ea5e8a943b4"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-03-r3.jsonl",
+        "sha256": "fb30b0ac33685fcbe1595bd90304255f8eb20357b575ff6c6664439b93be139b"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-04-r1.jsonl",
+        "sha256": "9a90b513a968836a2d34656fd460c4130e013a5d7ec8e4cf54d3cfc0005acd50"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-04-r2.jsonl",
+        "sha256": "79b8b61278f3313431515b5e7b7a2ece157598578bf2a03a1b21eb422a8ce3d1"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D2-04-r3.jsonl",
+        "sha256": "71ffff0bc3b9b1f0917b7ea5d21cb45056ac55854617a42951890f9df9a9462a"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-01-r1.jsonl",
+        "sha256": "c629be96b6f148ca7c348bf813899e35822abe883e07fe0099525d17c848028e"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-01-r2.jsonl",
+        "sha256": "c0f6b917f54ef5ebb6fdb443e129057126416c3097e0b4c76949ba2e1d81c6a1"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-01-r3.jsonl",
+        "sha256": "ae45d6da00f0fdd75f9e45a084c931933339e517b1578c53853aad6b82f62f41"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-02-r1.jsonl",
+        "sha256": "4e0ba01d270c79c39e621cc054497d0b3d541adf2dec164a6ab142bdca2a49e7"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-02-r2.jsonl",
+        "sha256": "a38adf4e6ecc46d8d3d42f6a96c189472ec85b247a58c02cd45bfdd0b51c40af"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-02-r3.jsonl",
+        "sha256": "218ed8b420dc6caef0abf154e7e3676916ad8d8384f59cf99e11e3beb826cca8"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-03-r1.jsonl",
+        "sha256": "368f8e540eae18d8fe1160e6743f05a6781d738e6e685a953cc763c05c7bd8a7"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-03-r2.jsonl",
+        "sha256": "bf0851737c92d22d9707d8572466ffb633ce2dc73cf8fa16f7d3614ac16b31ea"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-03-r3.jsonl",
+        "sha256": "086e37f823535cc703e20033ea1a40dc65db016eaa758633b14ef40340db7ffd"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-04-r1.jsonl",
+        "sha256": "16c3b09186540c539963222018cc5e7bb58acb3afb37dad3f75b735c75c47da9"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-04-r2.jsonl",
+        "sha256": "7280856c9c8b3c78d8d9709d998ace634d22f711725dd700bacb351028d9d324"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D3-04-r3.jsonl",
+        "sha256": "b1d9f8429c2e3553c3f09074fb1656cf23566843a92b5cf010fa5e3b2db7eed0"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-01-r1.jsonl",
+        "sha256": "3ba288d3a3d60f2dbc6a1ac8b84e4e198ce6506aed1aff1d6d2652019bebf1c6"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-01-r2.jsonl",
+        "sha256": "d2beb3ba5cf54a30edabc074f9742d040ee54668195e8c0996f7ce6db56b7c42"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-01-r3.jsonl",
+        "sha256": "465f79985dc7de2c4bb7f4f7f7b657d8a4b9b2e5fab224430f88557b7a3aa328"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-02-r1.jsonl",
+        "sha256": "f82a41d46afa47854d975a563f227cd36b3d911c0085558fe1a521e619044591"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-02-r2.jsonl",
+        "sha256": "68b2651c6b5bc5c5d42faa9750bb08be00e2611c32889b73b8f7c68055da50d2"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-02-r3.jsonl",
+        "sha256": "b973555d23333c9df275af49cadd9b7520d56e5e68d2215926dc956e43a50d75"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-03-r1.jsonl",
+        "sha256": "10cd21d0f139bc2da37672b7270b896a3d1ed3a13c88f22b7d7a0f6c5df290ed"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-03-r2.jsonl",
+        "sha256": "22829615de01decc763a556c155eb68d2792456db2487b0e061dd2d8c6ab1441"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-03-r3.jsonl",
+        "sha256": "eb1f5b56c1224f65f02fd7db25a38e2bff0ce66aa2afb252d095facdb63a784f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-04-r1.jsonl",
+        "sha256": "40ce0be337f07934054abf4f440cf2f79d9be3fb229489cc1d7ba16658816641"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-04-r2.jsonl",
+        "sha256": "38244a76e139ade7301f242bdc0d054d7f43f21289c42a484c8fb11d0030b598"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D4-04-r3.jsonl",
+        "sha256": "348a7d03eb0572e8c9df627faedb87149472a495079a38e611b0107eca915bb5"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-01-r1.jsonl",
+        "sha256": "0c37d2e1c2464040991e9d52506ae13516a3975fcc3e16643f306aabed431b19"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-01-r2.jsonl",
+        "sha256": "71e404610e34631b859973387de6f9a24f7566c54d2f3386b2dbbf9ff1ffe2c0"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-01-r3.jsonl",
+        "sha256": "1b06f85ae555c1d09d5dc490b69ec22d419b8ddf6bd7f92dbccffaf994ea889a"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-02-r1.jsonl",
+        "sha256": "4d6e7be004e35531b4b2f0917247f707fd82639c5d3bc10a1a7c356eacbb3006"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-02-r2.jsonl",
+        "sha256": "d8c08cb7511b231326ef6eee68ed15afbb133c588ac966718c3dfd41bc9a7d5c"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-02-r3.jsonl",
+        "sha256": "3ac32ae77980df96b848f142e9ab64a00592d7ed4c168b3c1cc6b6e3628edbbb"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-03-r1.jsonl",
+        "sha256": "d0297e42e7e2caf6608357a63f1b8bc07e97b951ca0f52cd4166b2dbd1a7b3e5"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-03-r2.jsonl",
+        "sha256": "4a31956e2e111bf21f56a611ac1687f0778646b3fa2401999623e2d58f3bbce5"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-03-r3.jsonl",
+        "sha256": "fcd988eb7c87d6e08985995802fd96deb02f519915ac179f410e9a3e14b7f98f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-04-r1.jsonl",
+        "sha256": "d283de05a30965cb3f6a2410b33b8e70a5e4c7f0a90233533b2a9f26811113e6"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-04-r2.jsonl",
+        "sha256": "5a1d7ac36113f181cb8b75d09d8a700b15c7aa8011fa661a27c2219979231d92"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-D5-04-r3.jsonl",
+        "sha256": "ce46cd88745b09c7a209e68b7402cef8f6c5823095fb615a952d31126dfb2397"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-01-r1.jsonl",
+        "sha256": "a9ecacafb4620938d1a911a73d090d12819232403c39ad7b4a663a4cc5ea7e48"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-01-r2.jsonl",
+        "sha256": "c946717fdfecda08a98654a98e0691e076e778e3c027523dddffcb443d3d5513"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-01-r3.jsonl",
+        "sha256": "91526554e7a3dd06eb15692533ef652adb4a691c543ad6c732068465fff76ade"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-02-r1.jsonl",
+        "sha256": "996daaeeadb79b5e15c5d7c3023139e016d681b8a4ac625e41738172421924a9"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-02-r2.jsonl",
+        "sha256": "551e848b58b30685ff12f117cb553cdf20e3c6334265ec104d048d8aafa9de8d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-02-r3.jsonl",
+        "sha256": "a244336774a62e4a8be8b60fc170edc15dec80186fa5f28f69160ffc18ef1be6"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-03-r1.jsonl",
+        "sha256": "5c434e19fb06a76328a2c3184522f07a6f204157a81b46c8e81d5f4f90d2e890"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-03-r2.jsonl",
+        "sha256": "7be0553375463986eec9a5e3dfcb6e8f5867479a6f3219042b300150bc575d83"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-03-r3.jsonl",
+        "sha256": "4bf21ca47b719961966ba0d6c52306651ddd0f0ce172f8206b4f1e288a5e398d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-04-r1.jsonl",
+        "sha256": "2201b67266e1a6b60c8d5eb3c71da618afb84d9cbe648db51bcdaad322fe6c86"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-04-r2.jsonl",
+        "sha256": "175996e8bcb5683d1b52fd32cdc3c8e4d813cda90518028626195e473e50347c"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E1-04-r3.jsonl",
+        "sha256": "893606801431b454ee5a6805948fa23dd0c3cf55b787b996b567bf03aa98d7e4"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-01-r1.jsonl",
+        "sha256": "41d738030bb82f067d316e5a634c9ef8d779008f26b8a05e44adfc2c912af267"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-01-r2.jsonl",
+        "sha256": "5550ddc5cbe2340230f0a3dfe2f25ae4711a79113ba33589fb7fe445e0268cff"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-01-r3.jsonl",
+        "sha256": "62d7a011db3dd5a0d9608f822e67d47b2c13d79e263a368a9d5866effab85187"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-02-r1.jsonl",
+        "sha256": "2c52a6fa9c53e984a51ff4037dbb3601a5f9915f01a129b98496322885c91ade"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-02-r2.jsonl",
+        "sha256": "cec0fe0d674015a0b30d8936364d3fb52aa8283ca4c6b8432e69420caf2571fc"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-02-r3.jsonl",
+        "sha256": "387dbc07855a11049f7a48d0161379f5e6cc7a7678da5517df57584c864d5cbb"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-03-r1.jsonl",
+        "sha256": "b725dd2d9075931ee1184ca571848927985f51e2e7807da31c9bb899f19a02b5"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-03-r2.jsonl",
+        "sha256": "e8151fd014967d5151f8aacd48c38f5af3f6648f36da965168312cdc004e1f64"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-03-r3.jsonl",
+        "sha256": "70e86ba719fa7a996a8c4addec98a91556a3f8abb958795c817a89db9651ce44"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-04-r1.jsonl",
+        "sha256": "6164f2f85a15083c1c2915c782fab10873d928757ddecbbb97d150765da45059"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-04-r2.jsonl",
+        "sha256": "9d63f48e158af3acc5df07a7502911bcf3ff0f99e735351f63f7644e5bf27133"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E3-04-r3.jsonl",
+        "sha256": "da162d11f1a6a0cecf7da468ac4d3ff2363c2577311cd49da903963b02714535"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-01-r1.jsonl",
+        "sha256": "30c20b6cdb5db7e0f618e7b6cbcc9d1bf26eceac72142e872c437572a2803386"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-01-r2.jsonl",
+        "sha256": "a9d22c0d01fc1c075fc0b99eae3c2db05ed815909e3fe31b626ddd2760b58c97"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-01-r3.jsonl",
+        "sha256": "083cb89b793daba9743915eb1f5378ac555e1ae36a78474e5ff6e58f49b9116f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-02-r1.jsonl",
+        "sha256": "0b5da8749dba60a3f52759e463f52ff840a218b1034435b0c2547a04641dfe22"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-02-r2.jsonl",
+        "sha256": "937421e4b0ea99ed0731141826883e91eb1437a9ed62d06589efc70387a0fb67"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-02-r3.jsonl",
+        "sha256": "a82a1e083291acf7f296ebb5f1014faf378d3f8299b0696c4ca1ab9ad41d5358"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-03-r1.jsonl",
+        "sha256": "33da7755c3083db634c8d3530d8d42437fa7e4fe8fafe292c6a2411a6822a4de"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-03-r2.jsonl",
+        "sha256": "6577d7eef8dbcfbac03086dbc211b14c06c06ceec038494e3f5f5cc45713ab41"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-03-r3.jsonl",
+        "sha256": "9263f55ef3965e774d57341c1d8ab54a2eaeaeb61bb655087ff032941314388f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-04-r1.jsonl",
+        "sha256": "002f38809ba6e47c2928764983bf85759332026b4e272181376619fb0829d4f3"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-04-r2.jsonl",
+        "sha256": "98177dd920fccca46cbff372d6e167f8768eb9d4ff20cbd43af877b5896412de"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E4-04-r3.jsonl",
+        "sha256": "00b5c89ddff7561e2215485d62451e7c9a81a0f9dfb90e3c39027c0d7cee0d79"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-01-r1.jsonl",
+        "sha256": "709e0f72f5047430a5cdbcd63b4afac0b3057bcb56a5036ddff814926c2aa482"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-01-r2.jsonl",
+        "sha256": "fdee760d1403bfd5a18879ea97af6467ab1c4131d4dbd977af5f4d1a851cfe3e"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-01-r3.jsonl",
+        "sha256": "ebe41c53cc44c718d9abb19389a0a0bb962f63d70928552b8d79f20f5aa7ccd7"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-02-r1.jsonl",
+        "sha256": "6b5581898d1221d5da5c596facd5b39bc402f612d6e6acbd2ec424b7181858e6"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-02-r2.jsonl",
+        "sha256": "8a672d2c04ba0d2fa673662575b6ce103daf29f953b65db002bd62afe659b2bf"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-02-r3.jsonl",
+        "sha256": "91fab4f20d8fc3ba5667e0e3c08d8d3883316eb76352e0d80c232bc774709a1d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-03-r1.jsonl",
+        "sha256": "11c81068b7270786a2f7e55708169786939100795b441586a933cbf7d317939f"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-03-r2.jsonl",
+        "sha256": "d7c03529ca570ff121449a20d8617548b0921a83424b13e4f48e6613d58f33e2"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-03-r3.jsonl",
+        "sha256": "5f81e111b7a223e3e7378f032586fa5b1f69210777cd1cfaae977a0b349fde0d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-04-r1.jsonl",
+        "sha256": "9108ccda11fdf7a564ed69b8619fe665ca7058ed3cdd0a48ca67a35d30dc5a7d"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-04-r2.jsonl",
+        "sha256": "6c6c6919fbcd6cf407d137db458285871903ff4bc0a6af1840e204efa1cff0ca"
+      },
+      {
+        "path": "results/team-test-terra-v1/team-test-terra-v1-E5-04-r3.jsonl",
+        "sha256": "f7af7076821d4034da885229d3618213198d20813e0656627d814b8439f0ead8"
+      }
+    ],
+    "manifest": {
+      "path": "evaluation/team100/team100.jsonl",
+      "sha256": "dbdf74076486dd20d925631e0bd1143aa8352334d60e185d51152163801e28fd"
+    }
+  },
+  "invalid_candidate_cases": [
+    {
+      "accepted_second_candidate_confirmed": true,
+      "accepted_second_candidate_sql": "SELECT row_id FROM windowed_gap WHERE x >= -3 AND x <= 3 AND x != 0;",
+      "actual_diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+      "diagnostics_match": true,
+      "first_candidate_sql": "SELECT row_id FROM windowed_gap WHERE x BETWEEN -3 AND 3 AND x != 0",
+      "logged_diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+      "original_sql": "SELECT row_id FROM windowed_gap WHERE (x >= -3 AND x <= 3) AND (x < 0 OR x > 0)",
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C3-04-r1",
+      "task_id": "C3-04"
+    },
+    {
+      "accepted_second_candidate_confirmed": true,
+      "accepted_second_candidate_sql": "SELECT row_id FROM windowed_gap WHERE x >= -3 AND x <= 3 AND x != 0;",
+      "actual_diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+      "diagnostics_match": true,
+      "first_candidate_sql": "SELECT row_id FROM windowed_gap WHERE x BETWEEN -3 AND 3 AND x != 0;",
+      "logged_diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+      "original_sql": "SELECT row_id FROM windowed_gap WHERE (x >= -3 AND x <= 3) AND (x < 0 OR x > 0)",
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C3-04-r2",
+      "task_id": "C3-04"
+    },
+    {
+      "accepted_second_candidate_confirmed": true,
+      "accepted_second_candidate_sql": "SELECT row_id FROM windowed_gap WHERE x >= -3 AND x <= 3 AND x != 0;",
+      "actual_diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+      "diagnostics_match": true,
+      "first_candidate_sql": "SELECT row_id FROM windowed_gap WHERE x BETWEEN -3 AND 3 AND x != 0;",
+      "logged_diagnostic": "Unsupported predicate: x BETWEEN -3 AND 3",
+      "original_sql": "SELECT row_id FROM windowed_gap WHERE (x >= -3 AND x <= 3) AND (x < 0 OR x > 0)",
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C3-04-r3",
+      "task_id": "C3-04"
+    },
+    {
+      "accepted_second_candidate_confirmed": true,
+      "accepted_second_candidate_sql": "SELECT row_id FROM surviving_ranges\nWHERE (x >= 0 AND x <= 2) OR (x >= 6 AND x <= 9)",
+      "actual_diagnostic": "Unsupported predicate: x BETWEEN 0 AND 2",
+      "diagnostics_match": true,
+      "first_candidate_sql": "SELECT row_id FROM surviving_ranges\nWHERE (x BETWEEN 0 AND 2 OR x BETWEEN 6 AND 9);",
+      "logged_diagnostic": "Unsupported predicate: x BETWEEN 0 AND 2",
+      "original_sql": "SELECT row_id FROM surviving_ranges WHERE (x <= -4 OR (x >= 0 AND x <= 2) OR (x >= 6 AND x <= 9)) AND x >= -1",
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C4-03-r1",
+      "task_id": "C4-03"
+    },
+    {
+      "accepted_second_candidate_confirmed": true,
+      "accepted_second_candidate_sql": "SELECT row_id\nFROM measurements\nWHERE ((reading > 0 AND reading <= 8) OR reading >= 14)\n  AND reading != 4;",
+      "actual_diagnostic": "Unsupported predicate: reading BETWEEN 1 AND 8",
+      "diagnostics_match": true,
+      "first_candidate_sql": "SELECT row_id FROM measurements WHERE (reading BETWEEN 1 AND 8 OR reading >= 14) AND reading != 4;",
+      "logged_diagnostic": "Unsupported predicate: reading BETWEEN 1 AND 8",
+      "original_sql": "SELECT row_id FROM measurements WHERE ((reading > 0 AND reading <= 8) OR reading >= 14) AND reading != 4 AND reading != 11",
+      "repeat": 1,
+      "run_id": "team-test-terra-v1-C5-01-r1",
+      "task_id": "C5-01"
+    },
+    {
+      "accepted_second_candidate_confirmed": true,
+      "accepted_second_candidate_sql": "SELECT row_id FROM excluded_branches\nWHERE (x >= -4 AND x <= 0 OR x >= 6 AND x <= 10)\n  AND x != -2 AND x != 8;",
+      "actual_diagnostic": "Unsupported predicate: x IN (-2, 8)",
+      "diagnostics_match": true,
+      "first_candidate_sql": "SELECT row_id\nFROM excluded_branches\nWHERE x >= -4 AND x <= 10\n  AND x NOT IN (-2, 8)\n  AND (x <= 0 OR x >= 6);",
+      "logged_diagnostic": "Unsupported predicate: x IN (-2, 8)",
+      "original_sql": "SELECT row_id FROM excluded_branches WHERE (((x >= -4 AND x <= 0) AND x != -2) OR ((x >= 6 AND x <= 10) AND x != 8)) AND x != 3",
+      "repeat": 2,
+      "run_id": "team-test-terra-v1-C5-03-r2",
+      "task_id": "C5-03"
+    },
+    {
+      "accepted_second_candidate_confirmed": true,
+      "accepted_second_candidate_sql": "SELECT row_id FROM excluded_branches\nWHERE ((x >= -4 AND x <= 0) OR (x >= 6 AND x <= 10))\n  AND x != -2 AND x != 8;",
+      "actual_diagnostic": "Unsupported predicate: x BETWEEN -4 AND 0",
+      "diagnostics_match": true,
+      "first_candidate_sql": "SELECT row_id FROM excluded_branches\nWHERE (x BETWEEN -4 AND 0 AND x != -2) OR (x >= 6 AND x <= 10 AND x != 8)",
+      "logged_diagnostic": "Unsupported predicate: x BETWEEN -4 AND 0",
+      "original_sql": "SELECT row_id FROM excluded_branches WHERE (((x >= -4 AND x <= 0) AND x != -2) OR ((x >= 6 AND x <= 10) AND x != 8)) AND x != 3",
+      "repeat": 3,
+      "run_id": "team-test-terra-v1-C5-03-r3",
+      "task_id": "C5-03"
+    }
+  ],
+  "issues": [],
+  "mode": "offline_real_verifier",
+  "model_calls_this_round": 0,
+  "network_access": "BLOCKED",
+  "preflights": [
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "A1-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "A1-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "A1-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "A1-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "A3-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "A3-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "READY"
+      },
+      "task_id": "A3-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "READY"
+      },
+      "task_id": "A3-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "READY"
+      },
+      "task_id": "A4-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 10,
+        "status": "READY"
+      },
+      "task_id": "A4-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "READY"
+      },
+      "task_id": "A4-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 14,
+        "status": "READY"
+      },
+      "task_id": "A4-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "READY"
+      },
+      "task_id": "A5-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 24,
+        "status": "READY"
+      },
+      "task_id": "A5-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 28,
+        "status": "READY"
+      },
+      "task_id": "A5-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 32,
+        "status": "READY"
+      },
+      "task_id": "A5-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "B1-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "B1-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "B1-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "B1-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "B2-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "B2-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "B2-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "B2-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "B4-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "B4-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "B4-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "B4-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "READY"
+      },
+      "task_id": "B5-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "READY"
+      },
+      "task_id": "B5-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 3,
+        "status": "READY"
+      },
+      "task_id": "B5-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "B5-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "C2-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "C2-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "C2-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 12,
+        "status": "READY"
+      },
+      "task_id": "C2-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "C3-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "READY"
+      },
+      "task_id": "C3-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "C3-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "C3-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "C4-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "C4-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "READY"
+      },
+      "task_id": "C4-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "C4-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "READY"
+      },
+      "task_id": "C5-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 23,
+        "status": "READY"
+      },
+      "task_id": "C5-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 27,
+        "status": "READY"
+      },
+      "task_id": "C5-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "C5-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "D2-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "D2-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "D2-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "READY"
+      },
+      "task_id": "D2-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "D3-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "D3-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "READY"
+      },
+      "task_id": "D3-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "READY"
+      },
+      "task_id": "D3-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "D4-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "READY"
+      },
+      "task_id": "D4-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 16,
+        "status": "READY"
+      },
+      "task_id": "D4-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "READY"
+      },
+      "task_id": "D4-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "D5-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "READY"
+      },
+      "task_id": "D5-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "READY"
+      },
+      "task_id": "D5-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 19,
+        "status": "READY"
+      },
+      "task_id": "D5-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "E1-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "E1-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "E1-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "READY"
+      },
+      "task_id": "E1-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "E3-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "E3-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "E3-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "E3-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "E4-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 11,
+        "status": "READY"
+      },
+      "task_id": "E4-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "E4-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "E4-04"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "E5-01"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 8,
+        "status": "READY"
+      },
+      "task_id": "E5-02"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 7,
+        "status": "READY"
+      },
+      "task_id": "E5-03"
+    },
+    {
+      "actual": {
+        "diagnostic": null,
+        "original_nodes": 15,
+        "status": "READY"
+      },
+      "task_id": "E5-04"
+    }
+  ],
+  "summary": {
+    "actual_status_counts": {
+      "EQUIVALENT": 240,
+      "INVALID_CANDIDATE": 7
+    },
+    "checked_attempts": 247,
+    "confirmed_accepted_runs": 240,
+    "expected_status_counts": {
+      "EQUIVALENT": 240,
+      "INVALID_CANDIDATE": 7
+    },
+    "invalid_candidate_cases": 7,
+    "matched_attempts": 247,
+    "preflight_checks": 80,
+    "run_files": 240,
+    "scheduled_runs": 240,
+    "unique_test_tasks": 80
+  },
+  "timeout_ms": 5000,
+  "verifier_provenance": {
+    "diagnostic": null,
+    "exports": {
+      "InputError": {
+        "file": "verifier/contracts.py",
+        "module": "verifier.contracts",
+        "qualname": "InputError"
+      },
+      "encode_query": {
+        "file": "verifier/encoding.py",
+        "module": "verifier.encoding",
+        "qualname": "encode_query"
+      },
+      "validate_input": {
+        "file": "verifier/checking.py",
+        "module": "verifier.checking",
+        "qualname": "validate_input"
+      },
+      "verify": {
+        "file": "verifier/checking.py",
+        "module": "verifier.checking",
+        "qualname": "verify"
+      }
+    },
+    "files": {
+      "verifier/__init__.py": "c2c92ec97a343965ca172c380d40ba0509621d2b5a03e9a201473ba76ff36d5a",
+      "verifier/__main__.py": "6810f721619af883b67147d665f8ab64f2458b373e07a961f91acf048a8e80cb",
+      "verifier/_replay.py": "2c6eeb33f9ea040c679e4917daeb5058372a36e8d4e97ad99b15970743b382cb",
+      "verifier/checking.py": "bdd0f3629aa4fe7729e95c3c9c5d4d7dd9b9080319968e79abb1c5f9bfc69710",
+      "verifier/contracts.py": "b92ab2d7dfbdefe0ca2d0613dd676fc99e9aa51a20af1bfb1224d47b21aa2a60",
+      "verifier/encoding.py": "46b6ebd398b03e897e57725b9b1e9febc4ee2284547c96a2a4b8b4e3af5bb522",
+      "verifier/tests/__init__.py": "fea69b13da2805995ddae00a151a2471247d381d1d91d05ca50fa9e7bcac6bd2",
+      "verifier/tests/test_checking.py": "e9aed68ae5948d4d1832e2acb9fb3d8d720bb12188df7f826f98380ce302d272",
+      "verifier/tests/test_cli.py": "eca99a377f0b75eb51f1808a8201678004d91e6873981f706ee6c703e64314b1",
+      "verifier/tests/test_schema.py": "aab584fe29eebe3ab9d872bef646b8ff3b098d103b8e63ab7651c7b3276583ff",
+      "verifier/tests/test_select.py": "698b4905abf6f651a1632676bd7d177980a959a759fe7b072df6a73f95fb8e2a",
+      "verifier/tests/test_verify.py": "42ec421fd849bb33b22ac3e0372d876b6f258d800c5040fd206fecdc03b0f0de"
+    },
+    "fingerprint": "7e14037aaa1fb80696e9c89f66a9ece287ce60852406bf6e911b187e5d32cf9b",
+    "module": "verifier",
+    "verified": true
+  }
+}

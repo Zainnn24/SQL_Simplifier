@@ -1,0 +1,8 @@
+Log integrity: COMPLETE; issues=0.
+Scripted groups are development evidence, separate from measured model groups.
+model team-test-terra-v1 repeat=1: scheduled=80; first-equivalent=77/80 (0.963); first-smaller=77/80 (0.963); final-smaller=80/80 (1.000); recovery=0/0 (N/A).
+  accepted=80; nodes-removed=485; accepted-mean-percent-reduction=50.78%; calls=83; elapsed_ms=112781.87690046616; known-input-tokens=14614; known-output-tokens=1920; token-accounting-complete=true.
+model team-test-terra-v1 repeat=2: scheduled=80; first-equivalent=78/80 (0.975); first-smaller=78/80 (0.975); final-smaller=80/80 (1.000); recovery=0/0 (N/A).
+  accepted=80; nodes-removed=484; accepted-mean-percent-reduction=50.74%; calls=82; elapsed_ms=95782.00430050492; known-input-tokens=14435; known-output-tokens=1920; token-accounting-complete=true.
+model team-test-terra-v1 repeat=3: scheduled=80; first-equivalent=78/80 (0.975); first-smaller=78/80 (0.975); final-smaller=80/80 (1.000); recovery=0/0 (N/A).
+  accepted=80; nodes-removed=485; accepted-mean-percent-reduction=50.78%; calls=82; elapsed_ms=89468.4042010922; known-input-tokens=14434; known-output-tokens=1905; token-accounting-complete=true.
