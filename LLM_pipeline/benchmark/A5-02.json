@@ -1,0 +1,22 @@
+{
+  "task_id": "A5-02",
+  "family": "A5",
+  "split": "test",
+  "schema_sql": "CREATE TABLE dispatch_reviews (row_id BIGINT NOT NULL, urgent_flag BIGINT NOT NULL, readiness BIGINT NOT NULL, spare_units BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM dispatch_reviews WHERE (urgent_flag = 1 OR readiness >= 5) AND (NOT (urgent_flag = 1) OR spare_units >= 2) AND (readiness >= 5 OR spare_units >= 2)",
+  "reference_sql": "SELECT row_id FROM dispatch_reviews WHERE (urgent_flag = 1 OR readiness >= 5) AND (NOT (urgent_flag = 1) OR spare_units >= 2)",
+  "sample_rows": [
+    {"row_id": 1, "urgent_flag": 0, "readiness": 4, "spare_units": 1},
+    {"row_id": 2, "urgent_flag": 0, "readiness": 4, "spare_units": 2},
+    {"row_id": 3, "urgent_flag": 0, "readiness": 5, "spare_units": 1},
+    {"row_id": 4, "urgent_flag": 0, "readiness": 5, "spare_units": 2},
+    {"row_id": 5, "urgent_flag": 1, "readiness": 4, "spare_units": 1},
+    {"row_id": 6, "urgent_flag": 1, "readiness": 4, "spare_units": 2},
+    {"row_id": 7, "urgent_flag": 1, "readiness": 5, "spare_units": 1},
+    {"row_id": 8, "urgent_flag": 1, "readiness": 5, "spare_units": 2}
+  ],
+  "expected_rows": [[3],[4],[6],[8]],
+  "derivation": "For a non-urgent row, the first clause forces readiness >= 5. For an urgent row, the second forces spare_units >= 2. In either case the third clause already holds, so the first two clauses suffice.",
+  "source": "Team-derived dual of the A5 seed using the product-of-sums form of the consensus theorem.",
+  "error_exposed": "Removing the first clause while retaining the last two admits row 2. Removing the second clause instead admits row 7. These rows violate the clause required by their urgent flag."
+}

@@ -1,0 +1,21 @@
+{
+  "task_id": "D1-04",
+  "family": "D1",
+  "split": "dev",
+  "schema_sql": "CREATE TABLE enrollment_queue (row_id BIGINT NOT NULL, track_code BIGINT NOT NULL, eligible_flag BIGINT NOT NULL, points BIGINT NOT NULL, manual_flag BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM enrollment_queue WHERE (eligible_flag = 1 AND ((track_code = 2 AND track_code = 5) OR points >= 10)) OR manual_flag = 1",
+  "reference_sql": "SELECT row_id FROM enrollment_queue WHERE (eligible_flag = 1 AND points >= 10) OR manual_flag = 1",
+  "sample_rows": [
+    {"row_id": 1, "track_code": 2, "eligible_flag": 1, "points": 9, "manual_flag": 0},
+    {"row_id": 2, "track_code": 5, "eligible_flag": 1, "points": 9, "manual_flag": 0},
+    {"row_id": 3, "track_code": 3, "eligible_flag": 1, "points": 10, "manual_flag": 0},
+    {"row_id": 4, "track_code": 3, "eligible_flag": 0, "points": 10, "manual_flag": 0},
+    {"row_id": 5, "track_code": 3, "eligible_flag": 0, "points": 9, "manual_flag": 1},
+    {"row_id": 6, "track_code": 3, "eligible_flag": 0, "points": 10, "manual_flag": 1},
+    {"row_id": 7, "track_code": 3, "eligible_flag": 1, "points": 9, "manual_flag": 0}
+  ],
+  "expected_rows": [[3], [5], [6]],
+  "derivation": "The track_code equalities are incompatible, so points >= 10 is the only surviving alternative inside the eligibility guard. The manual_flag = 1 branch still qualifies rows independently of eligibility and points.",
+  "source": "Team-derived variant of the D1 seed with a contradiction inside a guarded branch and a separate live alternative.",
+  "error_exposed": "Dropping the eligibility guard incorrectly admits row 4. Applying the guard to the entire predicate loses the manual rows 5 and 6. Treating either track_code equality as sufficient incorrectly admits rows 1 and 2 below the points threshold."
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "A1-02",
+  "family": "A1",
+  "split": "test",
+  "schema_sql": "CREATE TABLE stock_adjustments (row_id BIGINT NOT NULL, stock_change BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM stock_adjustments WHERE stock_change < -1 OR stock_change < -1",
+  "reference_sql": "SELECT row_id FROM stock_adjustments WHERE stock_change < -1",
+  "sample_rows": [
+    {"row_id": 1, "stock_change": -3},
+    {"row_id": 2, "stock_change": -2},
+    {"row_id": 3, "stock_change": -1},
+    {"row_id": 4, "stock_change": 0}
+  ],
+  "expected_rows": [[1],[2]],
+  "derivation": "The two disjuncts have identical truth values. One copy selects exactly the same stock adjustments as their union.",
+  "source": "Team-derived variant of A1-01 with a repeated disjunct at a negative threshold.",
+  "error_exposed": "Changing the bound to stock_change <= -1 incorrectly accepts row 3. Returning FALSE after dropping both copies loses rows 1 and 2."
+}

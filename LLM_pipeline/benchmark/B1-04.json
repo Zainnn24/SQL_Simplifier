@@ -1,0 +1,20 @@
+{
+  "task_id": "B1-04",
+  "family": "B1",
+  "split": "test",
+  "schema_sql": "CREATE TABLE expedite_queue (row_id BIGINT NOT NULL, duration_min BIGINT NOT NULL, urgent_flag BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM expedite_queue WHERE (duration_min >= 15 AND duration_min >= 5) OR urgent_flag = 1",
+  "reference_sql": "SELECT row_id FROM expedite_queue WHERE duration_min >= 15 OR urgent_flag = 1",
+  "sample_rows": [
+    {"row_id": 1, "duration_min": 4, "urgent_flag": 0},
+    {"row_id": 2, "duration_min": 5, "urgent_flag": 0},
+    {"row_id": 3, "duration_min": 14, "urgent_flag": 0},
+    {"row_id": 4, "duration_min": 15, "urgent_flag": 0},
+    {"row_id": 5, "duration_min": 4, "urgent_flag": 1},
+    {"row_id": 6, "duration_min": 14, "urgent_flag": 1}
+  ],
+  "expected_rows": [[4],[5],[6]],
+  "derivation": "The duration bound at 15 already implies the bound at 5 inside the first branch. The urgent alternative still selects rows independently of duration.",
+  "source": "Team-derived variant of the B1 seed with a stronger bound inside one branch of a union.",
+  "error_exposed": "Keeping the weaker duration bound admits rows 2 and 3. Dropping the urgent alternative loses rows 5 and 6."
+}

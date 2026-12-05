@@ -1,0 +1,18 @@
+{
+  "task_id": "A2-03",
+  "family": "A2",
+  "split": "dev",
+  "schema_sql": "CREATE TABLE monitored_readings (row_id BIGINT NOT NULL, signal_level BIGINT NOT NULL, drift BIGINT NOT NULL, confirmed BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM monitored_readings WHERE (signal_level >= 5 AND drift <= 2) OR ((signal_level >= 5 AND drift <= 2) AND confirmed = 1)",
+  "reference_sql": "SELECT row_id FROM monitored_readings WHERE signal_level >= 5 AND drift <= 2",
+  "sample_rows": [
+    {"row_id": 1, "signal_level": 5, "drift": 2, "confirmed": 0},
+    {"row_id": 2, "signal_level": 5, "drift": 3, "confirmed": 1},
+    {"row_id": 3, "signal_level": 4, "drift": 2, "confirmed": 1},
+    {"row_id": 4, "signal_level": 5, "drift": 2, "confirmed": 1}
+  ],
+  "expected_rows": [[1], [4]],
+  "derivation": "The shared condition P contains both signal_level >= 5 and drift <= 2. Every row satisfying P AND confirmed = 1 already satisfies P, so P absorbs the confirmed branch with both comparisons intact.",
+  "source": "Team-derived variant of the A2 seed with a compound shared condition.",
+  "error_exposed": "Keeping only the confirmed branch loses row 1 at both inclusive endpoints. Keeping only signal_level >= 5 incorrectly includes row 2, and keeping only drift <= 2 incorrectly includes row 3."
+}

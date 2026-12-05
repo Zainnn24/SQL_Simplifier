@@ -104,6 +104,8 @@ Write one attempt record per dispatched request and one run_end record per run, 
 
 Journal dispatches before requests, save completed attempts before retrying, and reconcile uncertain dispatches after crashes. Preserve first attempts and final failure reasons. An unresolved dispatched request becomes INCOMPLETE and consumes a call; automatic transport retries must not exceed the cap. Use the durable `(run_id, attempt_no)` key and exactly one terminal record per run.
 
+To recover an interrupted run or batch, repeat the same command with `--resume` and the original output directory, manifest and config. Keep the hidden `.runner.sqlite3` journal in that directory until the run is complete. The runner preserves completed runs, accounts for unresolved requests as `INCOMPLETE`, and starts any remaining tasks or repetitions that have not run. Score the exported JSONL files as usual.
+
 **Hand off:** runner, config/prompt/parser artifacts, the scripted E2 trace, a copy-on-first-attempt trace and live development pilot logs to evaluation. Collaborate on freezing the experiment, then let evaluation run/scoring use the same runner rather than building another execution loop.
 
 **Acceptance:** evaluation scores the E2 trace without any model call: first-equivalent 0, first-smaller 0, final success 1, recovery 1/1, two calls and four nodes removed. A copied first answer gives first-equivalent 1 and first-smaller 0. A teammate can run one case, inspect its first candidate, reconstruct feedback and identify accepted SQL versus fallback. Supply the runnable E2 demonstration for the final project demo.

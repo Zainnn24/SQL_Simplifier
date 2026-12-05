@@ -1,0 +1,21 @@
+{
+  "task_id": "A5-03",
+  "family": "A5",
+  "split": "test",
+  "schema_sql": "CREATE TABLE active_requests (row_id BIGINT NOT NULL, active_flag BIGINT NOT NULL, expedited_flag BIGINT NOT NULL, wait_min BIGINT NOT NULL, backlog BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM active_requests WHERE active_flag = 1 AND ((expedited_flag = 1 AND wait_min >= 12) OR (NOT (expedited_flag = 1) AND backlog >= 3) OR (wait_min >= 12 AND backlog >= 3))",
+  "reference_sql": "SELECT row_id FROM active_requests WHERE active_flag = 1 AND ((expedited_flag = 1 AND wait_min >= 12) OR (NOT (expedited_flag = 1) AND backlog >= 3))",
+  "sample_rows": [
+    {"row_id": 1, "active_flag": 0, "expedited_flag": 1, "wait_min": 12, "backlog": 3},
+    {"row_id": 2, "active_flag": 1, "expedited_flag": 1, "wait_min": 12, "backlog": 2},
+    {"row_id": 3, "active_flag": 1, "expedited_flag": 0, "wait_min": 11, "backlog": 3},
+    {"row_id": 4, "active_flag": 1, "expedited_flag": 1, "wait_min": 11, "backlog": 3},
+    {"row_id": 5, "active_flag": 1, "expedited_flag": 0, "wait_min": 12, "backlog": 2},
+    {"row_id": 6, "active_flag": 1, "expedited_flag": 0, "wait_min": 12, "backlog": 3},
+    {"row_id": 7, "active_flag": 1, "expedited_flag": 1, "wait_min": 12, "backlog": 3}
+  ],
+  "expected_rows": [[2],[3],[6],[7]],
+  "derivation": "Inside the guard, a row satisfying both wait and backlog already qualifies through one of the two expedited cases. The active flag still applies to the entire union.",
+  "source": "Team-derived variant of A5-01 with an independent guard on the whole expression.",
+  "error_exposed": "Dropping the active guard admits row 1. Keeping only the guarded wait-and-backlog branch loses rows 2 and 3, which each qualify through one selector case."
+}

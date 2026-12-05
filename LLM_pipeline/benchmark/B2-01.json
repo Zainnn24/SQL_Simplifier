@@ -1,0 +1,18 @@
+{
+  "task_id": "B2-01",
+  "family": "B2",
+  "split": "test",
+  "schema_sql": "CREATE TABLE students (row_id BIGINT NOT NULL, grade_level BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM students WHERE grade_level = 8 AND grade_level < 12",
+  "reference_sql": "SELECT row_id FROM students WHERE grade_level = 8",
+  "sample_rows": [
+    {"row_id": 1, "grade_level": 7},
+    {"row_id": 2, "grade_level": 8},
+    {"row_id": 3, "grade_level": 11},
+    {"row_id": 4, "grade_level": 12}
+  ],
+  "expected_rows": [[2]],
+  "derivation": "A row satisfying grade_level = 8 already satisfies grade_level < 12. The equality alone determines which rows pass.",
+  "source": "B2 seed in data/SQL_Predicate_Family_Examples.sql, applying fixed-value comparison semantics from Jarke and Koch, Query Optimization in Database Systems.",
+  "error_exposed": "Keeping only grade_level < 12 incorrectly accepts rows 1 and 3, which are below the upper bound with different grades."
+}

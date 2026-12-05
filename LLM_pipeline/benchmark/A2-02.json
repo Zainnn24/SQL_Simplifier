@@ -1,0 +1,18 @@
+{
+  "task_id": "A2-02",
+  "family": "A2",
+  "split": "dev",
+  "schema_sql": "CREATE TABLE bulk_orders (row_id BIGINT NOT NULL, units BIGINT NOT NULL, discount_pct BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM bulk_orders WHERE units >= 10 AND (units >= 10 OR discount_pct > 0)",
+  "reference_sql": "SELECT row_id FROM bulk_orders WHERE units >= 10",
+  "sample_rows": [
+    {"row_id": 1, "units": 9, "discount_pct": 0},
+    {"row_id": 2, "units": 9, "discount_pct": 5},
+    {"row_id": 3, "units": 10, "discount_pct": 0},
+    {"row_id": 4, "units": 10, "discount_pct": 5}
+  ],
+  "expected_rows": [[3], [4]],
+  "derivation": "The leading units >= 10 condition is required. Whenever it holds, the disjunction already holds through its first branch. This gives the dual absorption rule P AND (P OR Q) = P.",
+  "source": "Team-derived dual of the A2 seed, following the A2 variant in LLM_pipeline/02_LLM_Pipeline_Plan.md.",
+  "error_exposed": "Keeping only discount_pct > 0 wrongly accepts row 2 (units = 9, discount_pct = 5) and loses row 3 (units = 10, discount_pct = 0). Dropping the leading units >= 10 condition also wrongly accepts row 2."
+}

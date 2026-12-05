@@ -1,0 +1,19 @@
+{
+  "task_id": "B1-02",
+  "family": "B1",
+  "split": "test",
+  "schema_sql": "CREATE TABLE chilled_bins (row_id BIGINT NOT NULL, temperature_c BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM chilled_bins WHERE temperature_c < 8 AND temperature_c <= 12",
+  "reference_sql": "SELECT row_id FROM chilled_bins WHERE temperature_c < 8",
+  "sample_rows": [
+    {"row_id": 1, "temperature_c": 7},
+    {"row_id": 2, "temperature_c": 8},
+    {"row_id": 3, "temperature_c": 9},
+    {"row_id": 4, "temperature_c": 12},
+    {"row_id": 5, "temperature_c": 13}
+  ],
+  "expected_rows": [[1]],
+  "derivation": "A temperature below 8 is already at most 12. The strict upper cutoff at 8 selects the same rows as both upper bounds together.",
+  "source": "Team-derived variant of the B1 seed with two upper bounds.",
+  "error_exposed": "Keeping only temperature_c <= 12 wrongly admits rows 2, 3, and 4. Making the stronger bound inclusive also wrongly admits row 2 at temperature 8."
+}

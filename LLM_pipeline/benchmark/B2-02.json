@@ -1,0 +1,20 @@
+{
+  "task_id": "B2-02",
+  "family": "B2",
+  "split": "test",
+  "schema_sql": "CREATE TABLE balances (row_id BIGINT NOT NULL, balance_cents BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM balances WHERE balance_cents = -4 AND balance_cents >= -9",
+  "reference_sql": "SELECT row_id FROM balances WHERE balance_cents = -4",
+  "sample_rows": [
+    {"row_id": 1, "balance_cents": -10},
+    {"row_id": 2, "balance_cents": -9},
+    {"row_id": 3, "balance_cents": -5},
+    {"row_id": 4, "balance_cents": -4},
+    {"row_id": 5, "balance_cents": -3},
+    {"row_id": 6, "balance_cents": 0}
+  ],
+  "expected_rows": [[4]],
+  "derivation": "The fixed value -4 satisfies the lower bound at -9. The lower bound adds no restriction to the equality.",
+  "source": "Team-derived variant of the B2 seed with a fixed negative value and a redundant lower bound.",
+  "error_exposed": "Keeping only balance_cents >= -9 wrongly admits rows 2, 3, 5, and 6. Row 4 is the only sample at the fixed value."
+}

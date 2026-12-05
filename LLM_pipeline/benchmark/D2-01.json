@@ -1,0 +1,19 @@
+{
+  "task_id": "D2-01",
+  "family": "D2",
+  "split": "test",
+  "schema_sql": "CREATE TABLE deliveries (row_id BIGINT NOT NULL, late_days BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM deliveries WHERE late_days < 3 AND late_days > 10",
+  "reference_sql": "SELECT row_id FROM deliveries WHERE FALSE",
+  "sample_rows": [
+    {"row_id": 1, "late_days": 2},
+    {"row_id": 2, "late_days": 3},
+    {"row_id": 3, "late_days": 7},
+    {"row_id": 4, "late_days": 10},
+    {"row_id": 5, "late_days": 11}
+  ],
+  "expected_rows": [],
+  "derivation": "A value below 3 cannot also be above 10. Their conjunction is false for every legal row.",
+  "source": "D2 seed in data/SQL_Predicate_Family_Examples.sql, adapted from Apache Calcite RexProgramTest.java testSimplifyFilter at commit 57ad4ff.",
+  "error_exposed": "Keeping only late_days < 3 accepts row 1. Keeping only late_days > 10 accepts row 5. Joining the bounds by OR accepts both."
+}

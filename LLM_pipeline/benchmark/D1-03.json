@@ -1,0 +1,19 @@
+{
+  "task_id": "D1-03",
+  "family": "D1",
+  "split": "dev",
+  "schema_sql": "CREATE TABLE coded_readings (row_id BIGINT NOT NULL, code BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM coded_readings WHERE NOT (code = -3 AND code = 0)",
+  "reference_sql": "SELECT row_id FROM coded_readings WHERE TRUE",
+  "sample_rows": [
+    {"row_id": 1, "code": -4},
+    {"row_id": 2, "code": -3},
+    {"row_id": 3, "code": -1},
+    {"row_id": 4, "code": 0},
+    {"row_id": 5, "code": 1}
+  ],
+  "expected_rows": [[1], [2], [3], [4], [5]],
+  "derivation": "The non-null code cannot equal both -3 and 0. The inner conjunction is always false, so the outer NOT makes the predicate true for every legal row.",
+  "source": "Team-derived variant of the D1 seed with the incompatible equalities under NOT.",
+  "error_exposed": "Changing the inner AND to OR rejects rows 2 and 4, which each satisfy one equality. Dropping the outer NOT rejects all five legal sample rows."
+}

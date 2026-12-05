@@ -1,0 +1,20 @@
+{
+  "task_id": "A3-04",
+  "family": "A3",
+  "split": "test",
+  "schema_sql": "CREATE TABLE audit_queue (row_id BIGINT NOT NULL, enabled_flag BIGINT NOT NULL, tier BIGINT NOT NULL, due_days BIGINT NOT NULL, cost_cents BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM audit_queue WHERE (enabled_flag = 1 AND tier >= 2 AND due_days > 7) OR (enabled_flag = 1 AND tier >= 2 AND cost_cents >= 1000)",
+  "reference_sql": "SELECT row_id FROM audit_queue WHERE enabled_flag = 1 AND tier >= 2 AND (due_days > 7 OR cost_cents >= 1000)",
+  "sample_rows": [
+    {"row_id": 1, "enabled_flag": 0, "tier": 2, "due_days": 8, "cost_cents": 1000},
+    {"row_id": 2, "enabled_flag": 1, "tier": 1, "due_days": 8, "cost_cents": 1000},
+    {"row_id": 3, "enabled_flag": 1, "tier": 2, "due_days": 7, "cost_cents": 999},
+    {"row_id": 4, "enabled_flag": 1, "tier": 2, "due_days": 8, "cost_cents": 999},
+    {"row_id": 5, "enabled_flag": 1, "tier": 2, "due_days": 7, "cost_cents": 1000},
+    {"row_id": 6, "enabled_flag": 1, "tier": 2, "due_days": 8, "cost_cents": 1000}
+  ],
+  "expected_rows": [[4],[5],[6]],
+  "derivation": "The factor shared by both branches is the conjunction of enabled_flag = 1 and tier >= 2. Keeping both parts outside the disjunction leaves two independent ways to meet the remaining condition.",
+  "source": "Team-derived variant of A3-01 with a compound factor shared by both alternatives.",
+  "error_exposed": "Dropping the enabled requirement admits row 1, and dropping the tier requirement admits row 2. Requiring both alternatives loses rows 4 and 5."
+}

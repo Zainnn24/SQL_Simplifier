@@ -1,0 +1,18 @@
+{
+  "task_id": "A1-03",
+  "family": "A1",
+  "split": "test",
+  "schema_sql": "CREATE TABLE service_samples (row_id BIGINT NOT NULL, latency_ms BIGINT NOT NULL, error_count BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM service_samples WHERE (latency_ms >= 80 AND error_count > 0) AND (latency_ms >= 80 AND error_count > 0)",
+  "reference_sql": "SELECT row_id FROM service_samples WHERE latency_ms >= 80 AND error_count > 0",
+  "sample_rows": [
+    {"row_id": 1, "latency_ms": 79, "error_count": 0},
+    {"row_id": 2, "latency_ms": 79, "error_count": 1},
+    {"row_id": 3, "latency_ms": 80, "error_count": 0},
+    {"row_id": 4, "latency_ms": 80, "error_count": 1}
+  ],
+  "expected_rows": [[4]],
+  "derivation": "The repeated condition is the conjunction of the latency and error comparisons. Removing one copy preserves both requirements in the surviving condition.",
+  "source": "Team-derived variant of A1-01 with a repeated compound conjunct.",
+  "error_exposed": "Keeping only latency_ms >= 80 incorrectly accepts row 3 with no errors. Keeping only error_count > 0 incorrectly accepts row 2 below the latency threshold."
+}
