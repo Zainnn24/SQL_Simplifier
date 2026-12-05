@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "actual_exit": 1,
+      "attempt_no": 1,
+      "complete": false,
+      "detected_difference": {
+        "actual": "EQUIVALENT",
+        "expected": "DIFFERENT"
+      },
+      "expected_exit": "nonzero",
+      "identity_localized": true,
+      "mutation": "status",
+      "passed": true,
+      "run_id": "team-test-terra-v1-A1-01-r1"
+    },
+    {
+      "actual_exit": 1,
+      "attempt_no": 1,
+      "complete": false,
+      "detected_difference": {
+        "actual": 3,
+        "expected": 4
+      },
+      "expected_exit": "nonzero",
+      "identity_localized": true,
+      "mutation": "candidate_nodes",
+      "passed": true,
+      "run_id": "team-test-terra-v1-A1-01-r1"
+    }
+  ],
+  "model_calls_this_round": 0,
+  "passed": true,
+  "positive_logs_unchanged": true
+}

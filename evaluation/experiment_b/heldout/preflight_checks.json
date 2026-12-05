@@ -1,0 +1,134 @@
+{
+  "checks": [
+    {
+      "client_factory_calls": 0,
+      "dev_runs": 0,
+      "journal_calls": 0,
+      "name": "actual_pinned_runner_pure_schedule_matches",
+      "network_connect_attempts": 0,
+      "passed": true,
+      "repetition_counts": {
+        "1": 80,
+        "2": 80,
+        "3": 80
+      },
+      "run_task_calls": 0,
+      "sdk_imports_succeeded": true,
+      "unique_slots": 240,
+      "unique_test_ids": 80
+    },
+    {
+      "exit_code": 1,
+      "issue_codes": [
+        "CONFIG_MISMATCH"
+      ],
+      "name": "wrong_manifest_sha",
+      "observed_status": "BLOCKED",
+      "passed": true
+    },
+    {
+      "exit_code": 1,
+      "issue_codes": [
+        "CONFIG_MISMATCH"
+      ],
+      "name": "wrong_python_version",
+      "observed_status": "BLOCKED",
+      "passed": true
+    },
+    {
+      "exit_code": 1,
+      "issue_codes": [
+        "CONFIG_MISMATCH"
+      ],
+      "name": "wrong_verifier_fingerprint",
+      "observed_status": "BLOCKED",
+      "passed": true
+    },
+    {
+      "exit_code": 1,
+      "issue_codes": [
+        "SOURCE_BYTES_MISMATCH",
+        "VERIFIER_IMPORT_SKIPPED"
+      ],
+      "name": "actual_verifier_crlf_drift",
+      "observed_status": "BLOCKED",
+      "passed": true
+    },
+    {
+      "exit_code": 1,
+      "issue_codes": [
+        "UNSAFE_OUTPUT"
+      ],
+      "name": "input_overwrite_rejected",
+      "observed_status": "BLOCKED",
+      "passed": true
+    },
+    {
+      "config_receipt_plan_byte_identical": true,
+      "exit_code": 0,
+      "heldout_output_directory_created": false,
+      "name": "restored_frozen_environment_is_stable",
+      "passed": true,
+      "status": "FROZEN_OFFLINE_READY"
+    },
+    {
+      "exit_code": 1,
+      "issue_codes": [
+        "UNSAFE_OUTPUT"
+      ],
+      "name": "case_insensitive_output_guard__env",
+      "passed": true
+    },
+    {
+      "exit_code": 1,
+      "issue_codes": [
+        "UNSAFE_OUTPUT"
+      ],
+      "name": "case_insensitive_output_guard__runner_sqlite3",
+      "passed": true
+    },
+    {
+      "exit_code": 1,
+      "issue_codes": [
+        "UNSAFE_OUTPUT"
+      ],
+      "name": "case_insensitive_output_guard__runner_lock",
+      "passed": true
+    },
+    {
+      "exit_code": 0,
+      "historical_model_calls": 20,
+      "integrity_complete": true,
+      "issues": 0,
+      "model_api_calls_this_round": 0,
+      "name": "saved_pilot_score_is_repeatable",
+      "passed": true,
+      "score_and_summary_byte_identical": true
+    },
+    {
+      "all_saved_results_exactly_match": true,
+      "exit_code": 0,
+      "model_api_calls": 0,
+      "name": "read_only_pilot_recheck_positive",
+      "passed": true,
+      "production_checks": 20
+    },
+    {
+      "diagnostic": "FAIL: ValueError: A2-01: raw source-log bytes differ",
+      "exit_code": 1,
+      "name": "tampered_pilot_log_rejected",
+      "original_logs_unchanged": true,
+      "passed": true
+    }
+  ],
+  "config_sha256": "c660b49a81c08197949314015e4850fd238af537af715080cf9bb72850ef62c0",
+  "evaluation_regression": {
+    "exit_code": 0,
+    "passed": 202,
+    "total": 202
+  },
+  "heldout_batch_executed": false,
+  "model_api_calls": 0,
+  "preflight_tool_sha256": "9a941824378c0294a9d24ebea8317ccac27a3029fc1c38661bf25cfde8cbb791",
+  "status": "PASS"
+}
