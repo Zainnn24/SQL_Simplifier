@@ -1,0 +1,18 @@
+{
+  "task_id": "D4-03",
+  "family": "D4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE revision_values (row_id BIGINT NOT NULL, draft_value BIGINT NOT NULL, final_value BIGINT NOT NULL, locked BIGINT NOT NULL)",
+  "original_sql": "SELECT final_value, row_id FROM revision_values WHERE NOT (draft_value = final_value AND draft_value = -2 AND final_value = 1) AND locked = 0",
+  "reference_sql": "SELECT final_value, row_id FROM revision_values WHERE locked = 0",
+  "sample_rows": [
+    {"row_id": 1, "draft_value": -2, "final_value": 1, "locked": 0},
+    {"row_id": 2, "draft_value": -2, "final_value": -2, "locked": 0},
+    {"row_id": 3, "draft_value": 1, "final_value": 1, "locked": 1},
+    {"row_id": 4, "draft_value": 1, "final_value": 1, "locked": 0}
+  ],
+  "expected_rows": [[1, 1], [-2, 2], [1, 4]],
+  "derivation": "The two assigned values disagree, so the equality conjunction is false on every row. Its negation leaves the unlocked test.",
+  "source": "Team-authored variant of D4-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Apache Calcite's RexProgramTest.testSimplifyFilter tests that equated columns assigned unequal constants yield FALSE (https://github.com/apache/calcite/blob/57ad4ffb1ed9b86d18fcfd7627fdf5c4227bc172/core/src/test/java/org/apache/calcite/rex/RexProgramTest.java#L1111-L1113). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Dropping the column equality inside NOT incorrectly removes row 1. Returning TRUE includes locked row 3."
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "E5-03",
+  "family": "E5",
+  "split": "test",
+  "schema_sql": "CREATE TABLE approval_requests (row_id BIGINT NOT NULL, amount_cents BIGINT NOT NULL, approval_level BIGINT NOT NULL, CHECK (amount_cents < 1000 OR approval_level >= 2))",
+  "original_sql": "SELECT row_id FROM approval_requests WHERE amount_cents >= 1000 AND approval_level >= 2",
+  "reference_sql": "SELECT row_id FROM approval_requests WHERE amount_cents >= 1000",
+  "sample_rows": [
+    {"row_id": 1, "amount_cents": 999, "approval_level": 1},
+    {"row_id": 2, "amount_cents": 999, "approval_level": 2},
+    {"row_id": 3, "amount_cents": 1000, "approval_level": 2},
+    {"row_id": 4, "amount_cents": 1001, "approval_level": 3}
+  ],
+  "expected_rows": [[3], [4]],
+  "derivation": "An amount of at least 1000 makes the first CHECK disjunct false, so the approval level must already be at least 2.",
+  "source": "Team-authored variant of E5-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Using a strict amount bound loses row 3 at exactly 1000. Keeping only the approval bound adds row 2."
+}

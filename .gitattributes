@@ -18,3 +18,12 @@
 /data/SQL_Predicate_Family_Examples.sql text eol=lf
 /evaluation/results/benchmark_draft.json text eol=lf
 /evaluation/results/benchmark_formal.json text eol=lf
+
+# Published team benchmark and byte-hashed reports use portable LF bytes.
+/evaluation/team100/* text eol=lf
+
+# Frozen Experiment B evidence and configuration retain their hashed LF bytes.
+/evaluation/experiment_b/** text eol=lf
+
+# Preserve the exact original Experiment B JSONL trace bytes on Windows.
+/results/team-test-terra-v1/*.jsonl text eol=lf

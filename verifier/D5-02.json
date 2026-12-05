@@ -1,0 +1,19 @@
+{
+  "task_id": "D5-02",
+  "family": "D5",
+  "split": "test",
+  "schema_sql": "CREATE TABLE audit_routes (row_id BIGINT NOT NULL, submitted_day BIGINT NOT NULL, received_day BIGINT NOT NULL, routed_day BIGINT NOT NULL, audit_flag BIGINT NOT NULL, reopen_flag BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM audit_routes WHERE audit_flag = 1 AND ((submitted_day >= received_day AND received_day >= routed_day AND routed_day > submitted_day) OR reopen_flag = 1)",
+  "reference_sql": "SELECT row_id FROM audit_routes WHERE audit_flag = 1 AND reopen_flag = 1",
+  "sample_rows": [
+    {"row_id": 1, "submitted_day": 4, "received_day": 4, "routed_day": 4, "audit_flag": 1, "reopen_flag": 0},
+    {"row_id": 2, "submitted_day": 7, "received_day": 6, "routed_day": 5, "audit_flag": 1, "reopen_flag": 0},
+    {"row_id": 3, "submitted_day": 5, "received_day": 4, "routed_day": 3, "audit_flag": 1, "reopen_flag": 1},
+    {"row_id": 4, "submitted_day": 3, "received_day": 4, "routed_day": 5, "audit_flag": 0, "reopen_flag": 1},
+    {"row_id": 5, "submitted_day": 6, "received_day": 6, "routed_day": 6, "audit_flag": 1, "reopen_flag": 1}
+  ],
+  "expected_rows": [[3], [5]],
+  "derivation": "The descending chain requires submitted_day >= routed_day, which contradicts the strict closing edge. The reopen condition still needs the audit guard.",
+  "source": "Team-authored variant of D5-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke and Koch, Query Optimization in Database Systems (1984), Section 3.2, discusses transitivity in predicate simplification (https://www.csd.uoc.gr/~hy460/pdf/computersurveys84.pdf#page=13). Jarke, External Semantic Query Simplification (1984), Section 4.2 and Figure 8, shows how a strict inequality cycle creates a contradiction (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=19). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Weakening the closing edge to >= adds the all-equal row 1. Dropping the audit guard adds row 4."
+}

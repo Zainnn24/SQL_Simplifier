@@ -1,0 +1,187 @@
+{
+  "complete": true,
+  "exit_code": 0,
+  "issues": 0,
+  "log_hashes_matched": 240,
+  "missing_runs": 0,
+  "mode": "offline_fresh_git_checkout",
+  "model_calls_this_round": 0,
+  "no_environment_journal_lock_or_production_verifier_required": true,
+  "repetitions": [
+    {
+      "config_id": "team-test-terra-v1",
+      "final_simplification": {
+        "denominator": 80,
+        "numerator": 80,
+        "rate": 1.0
+      },
+      "first_equivalence": {
+        "denominator": 80,
+        "numerator": 77,
+        "rate": 0.9625
+      },
+      "first_simplification": {
+        "denominator": 80,
+        "numerator": 77,
+        "rate": 0.9625
+      },
+      "missing_runs": 0,
+      "observed_runs": 80,
+      "outcomes": {
+        "attempts": {
+          "EQUIVALENT": 80,
+          "INVALID_CANDIDATE": 3
+        },
+        "runs": {
+          "ACCEPTED": 80
+        }
+      },
+      "recovery": {
+        "denominator": 0,
+        "numerator": 0,
+        "rate": null
+      },
+      "reductions": {
+        "accepted_runs": 80,
+        "mean_nodes_removed": 6.0625,
+        "mean_percent_reduction": 50.77618428310291,
+        "nodes_removed_total": 485
+      },
+      "repeat": 1,
+      "resources": {
+        "calls": 83,
+        "calls_accounting_complete": true,
+        "elapsed_ms": 112781.87690046616,
+        "elapsed_unknown_runs": 0,
+        "input_tokens_known": 14614,
+        "input_tokens_unknown_attempts": 0,
+        "output_tokens_known": 1920,
+        "output_tokens_unknown_attempts": 0,
+        "token_accounting_complete": true
+      },
+      "run_kind": "model",
+      "scheduled_runs": 80,
+      "valid_runs": 80
+    },
+    {
+      "config_id": "team-test-terra-v1",
+      "final_simplification": {
+        "denominator": 80,
+        "numerator": 80,
+        "rate": 1.0
+      },
+      "first_equivalence": {
+        "denominator": 80,
+        "numerator": 78,
+        "rate": 0.975
+      },
+      "first_simplification": {
+        "denominator": 80,
+        "numerator": 78,
+        "rate": 0.975
+      },
+      "missing_runs": 0,
+      "observed_runs": 80,
+      "outcomes": {
+        "attempts": {
+          "EQUIVALENT": 80,
+          "INVALID_CANDIDATE": 2
+        },
+        "runs": {
+          "ACCEPTED": 80
+        }
+      },
+      "recovery": {
+        "denominator": 0,
+        "numerator": 0,
+        "rate": null
+      },
+      "reductions": {
+        "accepted_runs": 80,
+        "mean_nodes_removed": 6.05,
+        "mean_percent_reduction": 50.73712178310291,
+        "nodes_removed_total": 484
+      },
+      "repeat": 2,
+      "resources": {
+        "calls": 82,
+        "calls_accounting_complete": true,
+        "elapsed_ms": 95782.00430050492,
+        "elapsed_unknown_runs": 0,
+        "input_tokens_known": 14435,
+        "input_tokens_unknown_attempts": 0,
+        "output_tokens_known": 1920,
+        "output_tokens_unknown_attempts": 0,
+        "token_accounting_complete": true
+      },
+      "run_kind": "model",
+      "scheduled_runs": 80,
+      "valid_runs": 80
+    },
+    {
+      "config_id": "team-test-terra-v1",
+      "final_simplification": {
+        "denominator": 80,
+        "numerator": 80,
+        "rate": 1.0
+      },
+      "first_equivalence": {
+        "denominator": 80,
+        "numerator": 78,
+        "rate": 0.975
+      },
+      "first_simplification": {
+        "denominator": 80,
+        "numerator": 78,
+        "rate": 0.975
+      },
+      "missing_runs": 0,
+      "observed_runs": 80,
+      "outcomes": {
+        "attempts": {
+          "EQUIVALENT": 80,
+          "INVALID_CANDIDATE": 2
+        },
+        "runs": {
+          "ACCEPTED": 80
+        }
+      },
+      "recovery": {
+        "denominator": 0,
+        "numerator": 0,
+        "rate": null
+      },
+      "reductions": {
+        "accepted_runs": 80,
+        "mean_nodes_removed": 6.0625,
+        "mean_percent_reduction": 50.77618428310291,
+        "nodes_removed_total": 485
+      },
+      "repeat": 3,
+      "resources": {
+        "calls": 82,
+        "calls_accounting_complete": true,
+        "elapsed_ms": 89468.4042010922,
+        "elapsed_unknown_runs": 0,
+        "input_tokens_known": 14434,
+        "input_tokens_unknown_attempts": 0,
+        "output_tokens_known": 1905,
+        "output_tokens_unknown_attempts": 0,
+        "token_accounting_complete": true
+      },
+      "run_kind": "model",
+      "scheduled_runs": 80,
+      "valid_runs": 80
+    }
+  ],
+  "scheduled": 240,
+  "score_and_summary_byte_identical": true,
+  "score_sha256": "abd77caa96d3c6d1c6739a1b9a10e46133211bb9636ed018947f170fe4a780e7",
+  "source": {
+    "checkout_method": "local shared Git clone, candidate Git tree read-tree and checkout-index with core.autocrlf=false",
+    "python": "3.13.7",
+    "scorer_commit": "6385eaa631c7abcb58a5fb293ec42cd84627a1f2"
+  },
+  "summary_sha256": "3db936c134fbbb79d6c8b265ba3dd61a42a48ac04b6c0f20f739980930e2b53f",
+  "terminal_runs": 240
+}

@@ -217,6 +217,14 @@ A **candidate counterexample** is a row legal under the original schema on which
 
 For E2-01, the direct-check request includes the timeout so it can be passed as `verify(**request)`. The 5000 ms value here is an illustrative development setting, not a measured/frozen experiment choice.
 
+Run the [E2 request](verifier/examples/e2-wrong.json) from the repository root:
+
+```sh
+python -m verifier --case verifier/examples/e2-wrong.json
+```
+
+The command writes one `CheckResult` JSON object to stdout and exits with code 0 for any verifier verdict. An unreadable file or malformed request produces a diagnostic on stderr and exit code 2.
+
 ```json
 {
   "schema_sql": "CREATE TABLE jobs (row_id BIGINT NOT NULL, start_day BIGINT NOT NULL, end_day BIGINT NOT NULL, CHECK (start_day <= end_day))",

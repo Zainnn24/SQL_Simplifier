@@ -1,0 +1,19 @@
+{
+  "task_id": "E4-02",
+  "family": "E4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE parcel_states (row_id BIGINT NOT NULL, state_code BIGINT NOT NULL, CHECK (state_code = 2 OR state_code = 5 OR state_code = 9 OR state_code = 14))",
+  "original_sql": "SELECT state_code FROM parcel_states WHERE state_code = 2 OR state_code = 9 OR state_code = 14",
+  "reference_sql": "SELECT state_code FROM parcel_states WHERE state_code != 5",
+  "sample_rows": [
+    {"row_id": 1, "state_code": 2},
+    {"row_id": 2, "state_code": 5},
+    {"row_id": 3, "state_code": 9},
+    {"row_id": 4, "state_code": 14},
+    {"row_id": 5, "state_code": 14}
+  ],
+  "expected_rows": [[2], [9], [14], [14]],
+  "derivation": "The legal domain contains exactly the three selected codes and 5. Excluding 5 preserves the allowed codes and both occurrences of code 14.",
+  "source": "Team-authored variant of E4-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke, External Semantic Query Simplification (1984), Section 2, explains how restricting legal values can simplify equivalent predicates (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Using state_code > 5 loses code 2. Returning TRUE includes the excluded code 5."
+}

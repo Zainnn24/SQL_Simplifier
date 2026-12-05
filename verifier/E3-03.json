@@ -1,0 +1,17 @@
+{
+  "task_id": "E3-03",
+  "family": "E3",
+  "split": "test",
+  "schema_sql": "CREATE TABLE published_quantities (row_id BIGINT NOT NULL, requested_qty BIGINT NOT NULL, staged_qty BIGINT NOT NULL, published_qty BIGINT NOT NULL, CHECK (requested_qty = staged_qty), CHECK (staged_qty = published_qty))",
+  "original_sql": "SELECT published_qty, requested_qty FROM published_quantities WHERE requested_qty >= 8 AND published_qty <= 8",
+  "reference_sql": "SELECT published_qty, requested_qty FROM published_quantities WHERE requested_qty = 8",
+  "sample_rows": [
+    {"row_id": 1, "requested_qty": 7, "staged_qty": 7, "published_qty": 7},
+    {"row_id": 2, "requested_qty": 8, "staged_qty": 8, "published_qty": 8},
+    {"row_id": 3, "requested_qty": 9, "staged_qty": 9, "published_qty": 9}
+  ],
+  "expected_rows": [[8, 8]],
+  "derivation": "Both CHECKs imply equality of requested and published quantities. The two inclusive bounds therefore pin the common value to 8.",
+  "source": "Team-authored variant of E3-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Section 4.2 also discusses identifying equal variables for substitution (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=19)",
+  "error_exposed": "Keeping only the upper bound accepts row 1. Keeping only the lower bound accepts row 3."
+}

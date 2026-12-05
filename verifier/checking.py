@@ -9,12 +9,15 @@ from .contracts import CheckResult, CheckStatus, InputError, ValidationResult, W
 from .encoding import _EncodedSelect, _PreparedSchema, _encode_schema, _encode_select
 
 
-def _schema_solver(schema: _PreparedSchema, *, timeout_ms: int) -> z3.Solver:
-    """Start each solver check with the same legal rows and its own time allowance."""
+def _validate_timeout_ms(timeout_ms: int) -> None:
     # Z3 takes an unsigned 32-bit timeout in milliseconds. Zero disables it.
     if type(timeout_ms) is not int or not 0 < timeout_ms < 2**32:
         raise ValueError("timeout_ms must be an integer from 1 to 4294967295.")
 
+
+def _schema_solver(schema: _PreparedSchema, *, timeout_ms: int) -> z3.Solver:
+    """Start each solver check with the same legal rows and its own time allowance."""
+    _validate_timeout_ms(timeout_ms)
     solver = z3.Solver(ctx=schema.schema_constraint.ctx)
     solver.set(timeout=timeout_ms)
     solver.add(schema.schema_constraint)

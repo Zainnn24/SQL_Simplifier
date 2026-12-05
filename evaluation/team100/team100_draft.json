@@ -1,0 +1,5582 @@
+{
+  "check_removal_checks": [
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"products\" with expression CHECK((stock >= 0))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            5
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (stock >= 0)",
+      "row": {
+        "price_cents": 501,
+        "row_id": 5,
+        "stock": -1
+      },
+      "schema_without_check_sql": "CREATE TABLE products (row_id BIGINT NOT NULL, stock BIGINT NOT NULL, price_cents BIGINT NOT NULL)",
+      "task_id": "E1-01"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"shipping_lots\" with expression CHECK((defect_count <= 40))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            5
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (defect_count <= 40)",
+      "row": {
+        "defect_count": 41,
+        "emergency": 0,
+        "row_id": 5,
+        "shipment_count": 10
+      },
+      "schema_without_check_sql": "CREATE TABLE shipping_lots (row_id BIGINT NOT NULL, defect_count BIGINT NOT NULL, shipment_count BIGINT NOT NULL, emergency BIGINT NOT NULL)",
+      "task_id": "E1-02"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"funded_requests\" with expression CHECK((funded >= 1))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            5
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (funded >= 1)",
+      "row": {
+        "funded": 0,
+        "risk_score": 4,
+        "row_id": 5,
+        "total_cents": 450
+      },
+      "schema_without_check_sql": "CREATE TABLE funded_requests (row_id BIGINT NOT NULL, funded BIGINT NOT NULL, total_cents BIGINT NOT NULL, risk_score BIGINT NOT NULL)",
+      "task_id": "E1-03"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"score_offsets\" with expression CHECK((offset_value >= -10))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            5
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (offset_value >= -10)",
+      "row": {
+        "offset_value": -11,
+        "row_id": 5,
+        "score": 6
+      },
+      "schema_without_check_sql": "CREATE TABLE score_offsets (row_id BIGINT NOT NULL, offset_value BIGINT NOT NULL, score BIGINT NOT NULL)",
+      "task_id": "E1-04"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"jobs\" with expression CHECK((start_day <= end_day))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            1
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (start_day <= end_day)",
+      "row": {
+        "end_day": 9,
+        "row_id": 1,
+        "start_day": 10
+      },
+      "schema_without_check_sql": "CREATE TABLE jobs (row_id BIGINT NOT NULL, start_day BIGINT NOT NULL, end_day BIGINT NOT NULL)",
+      "task_id": "E2-01"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"jobs\" with expression CHECK((start_day <= end_day))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            4
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (start_day <= end_day)",
+      "row": {
+        "end_day": 20,
+        "row_id": 4,
+        "start_day": 21,
+        "urgent": 0
+      },
+      "schema_without_check_sql": "CREATE TABLE jobs (row_id BIGINT NOT NULL, start_day BIGINT NOT NULL, end_day BIGINT NOT NULL, urgent BIGINT NOT NULL)",
+      "task_id": "E2-02"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"jobs\" with expression CHECK((start_day < end_day))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            5
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (start_day < end_day)",
+      "row": {
+        "end_day": 10,
+        "row_id": 5,
+        "start_day": 10
+      },
+      "schema_without_check_sql": "CREATE TABLE jobs (row_id BIGINT NOT NULL, start_day BIGINT NOT NULL, end_day BIGINT NOT NULL)",
+      "task_id": "E2-03"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"jobs\" with expression CHECK((start_day <= end_day))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            5
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (start_day <= end_day)",
+      "row": {
+        "active": 1,
+        "end_day": 9,
+        "queued_day": 10,
+        "row_id": 5,
+        "start_day": 11
+      },
+      "schema_without_check_sql": "CREATE TABLE jobs (row_id BIGINT NOT NULL, queued_day BIGINT NOT NULL, start_day BIGINT NOT NULL, end_day BIGINT NOT NULL, active BIGINT NOT NULL, CHECK (queued_day <= start_day))",
+      "task_id": "E2-04"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"invoices\" with expression CHECK((billed_cents = posted_cents))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            4
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (billed_cents = posted_cents)",
+      "row": {
+        "billed_cents": 50,
+        "posted_cents": 51,
+        "row_id": 4
+      },
+      "schema_without_check_sql": "CREATE TABLE invoices (row_id BIGINT NOT NULL, billed_cents BIGINT NOT NULL, posted_cents BIGINT NOT NULL)",
+      "task_id": "E3-01"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            5
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"audit_readings\" with expression CHECK((measured_value = posted_value))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (measured_value = posted_value)",
+      "row": {
+        "audited": 1,
+        "measured_value": -8,
+        "posted_value": -7,
+        "row_id": 5
+      },
+      "schema_without_check_sql": "CREATE TABLE audit_readings (row_id BIGINT NOT NULL, measured_value BIGINT NOT NULL, posted_value BIGINT NOT NULL, audited BIGINT NOT NULL)",
+      "task_id": "E3-02"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            8,
+            9
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"published_quantities\" with expression CHECK((staged_qty = published_qty))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (staged_qty = published_qty)",
+      "row": {
+        "published_qty": 8,
+        "requested_qty": 9,
+        "row_id": 4,
+        "staged_qty": 9
+      },
+      "schema_without_check_sql": "CREATE TABLE published_quantities (row_id BIGINT NOT NULL, requested_qty BIGINT NOT NULL, staged_qty BIGINT NOT NULL, published_qty BIGINT NOT NULL, CHECK (requested_qty = staged_qty))",
+      "task_id": "E3-03"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            6
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"dispatch_routes\" with expression CHECK((driver_code = confirmed_code))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (driver_code = confirmed_code)",
+      "row": {
+        "confirmed_code": 4,
+        "distance_km": 88,
+        "driver_code": 3,
+        "priority_flag": 1,
+        "row_id": 6
+      },
+      "schema_without_check_sql": "CREATE TABLE dispatch_routes (row_id BIGINT NOT NULL, driver_code BIGINT NOT NULL, confirmed_code BIGINT NOT NULL, distance_km BIGINT NOT NULL, priority_flag BIGINT NOT NULL)",
+      "task_id": "E3-04"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"orders\" with expression CHECK(((status_code = 10) OR (status_code = 20) OR (status_code = 30)))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            5
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (status_code = 10 OR status_code = 20 OR status_code = 30)",
+      "row": {
+        "row_id": 5,
+        "status_code": 40
+      },
+      "schema_without_check_sql": "CREATE TABLE orders (row_id BIGINT NOT NULL, status_code BIGINT NOT NULL)",
+      "task_id": "E4-01"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"parcel_states\" with expression CHECK(((state_code = 2) OR (state_code = 5) OR (state_code = 9) OR (state_code = 14)))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            7
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (state_code = 2 OR state_code = 5 OR state_code = 9 OR state_code = 14)",
+      "row": {
+        "row_id": 6,
+        "state_code": 7
+      },
+      "schema_without_check_sql": "CREATE TABLE parcel_states (row_id BIGINT NOT NULL, state_code BIGINT NOT NULL)",
+      "task_id": "E4-02"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"routing_codes\" with expression CHECK(((route_code = -4) OR (route_code = -3) OR (route_code = 0) OR (route_code = 3) OR (route_code = 4)))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            6
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (route_code = -4 OR route_code = -3 OR route_code = 0 OR route_code = 3 OR route_code = 4)",
+      "row": {
+        "route_code": 1,
+        "row_id": 6
+      },
+      "schema_without_check_sql": "CREATE TABLE routing_codes (row_id BIGINT NOT NULL, route_code BIGINT NOT NULL)",
+      "task_id": "E4-03"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"request_modes\" with expression CHECK(((mode_code = 10) OR (mode_code = 11) OR (mode_code = 15)))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            6
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (mode_code = 10 OR mode_code = 11 OR mode_code = 15)",
+      "row": {
+        "emergency": 0,
+        "mode_code": 12,
+        "permission_flag": 1,
+        "row_id": 6
+      },
+      "schema_without_check_sql": "CREATE TABLE request_modes (row_id BIGINT NOT NULL, mode_code BIGINT NOT NULL, permission_flag BIGINT NOT NULL, emergency BIGINT NOT NULL)",
+      "task_id": "E4-04"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"entries\" with expression CHECK(((entry_kind != 1) OR (amount_cents >= 0)))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            6
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (entry_kind <> 1 OR amount_cents >= 0)",
+      "row": {
+        "amount_cents": -5,
+        "entry_kind": 1,
+        "row_id": 6
+      },
+      "schema_without_check_sql": "CREATE TABLE entries (row_id BIGINT NOT NULL, entry_kind BIGINT NOT NULL, amount_cents BIGINT NOT NULL)",
+      "task_id": "E5-01"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"settlement_entries\" with expression CHECK(((entry_kind != 2) OR (amount_cents <= 0)))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            6
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (entry_kind != 2 OR amount_cents <= 0)",
+      "row": {
+        "amount_cents": 1,
+        "entry_kind": 2,
+        "row_id": 6
+      },
+      "schema_without_check_sql": "CREATE TABLE settlement_entries (row_id BIGINT NOT NULL, entry_kind BIGINT NOT NULL, amount_cents BIGINT NOT NULL)",
+      "task_id": "E5-02"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"approval_requests\" with expression CHECK(((amount_cents < 1000) OR (approval_level >= 2)))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            5
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (amount_cents < 1000 OR approval_level >= 2)",
+      "row": {
+        "amount_cents": 1000,
+        "approval_level": 1,
+        "row_id": 5
+      },
+      "schema_without_check_sql": "CREATE TABLE approval_requests (row_id BIGINT NOT NULL, amount_cents BIGINT NOT NULL, approval_level BIGINT NOT NULL)",
+      "task_id": "E5-03"
+    },
+    {
+      "original": {
+        "diagnostic": null,
+        "predicate_truth": false,
+        "rows": [],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "original_schema": {
+        "diagnostic": "Constraint Error: CHECK constraint failed on table \"account_charges\" with expression CHECK(((review_level >= 3) OR (charge_cents <= 500)))",
+        "predicate_truth": null,
+        "rows": null,
+        "schema_holds": false,
+        "status": "REJECTED_CHECK"
+      },
+      "passed": true,
+      "reference": {
+        "diagnostic": null,
+        "predicate_truth": true,
+        "rows": [
+          [
+            6
+          ]
+        ],
+        "schema_holds": true,
+        "status": "OBSERVED"
+      },
+      "removed_check_sql": "CHECK (review_level >= 3 OR charge_cents <= 500)",
+      "row": {
+        "account_open": 1,
+        "charge_cents": 501,
+        "manual_hold": 0,
+        "review_level": 2,
+        "row_id": 6
+      },
+      "schema_without_check_sql": "CREATE TABLE account_charges (row_id BIGINT NOT NULL, charge_cents BIGINT NOT NULL, review_level BIGINT NOT NULL, account_open BIGINT NOT NULL, manual_hold BIGINT NOT NULL)",
+      "task_id": "E5-04"
+    }
+  ],
+  "coverage": {
+    "by_owner": {
+      "evaluation": 32,
+      "llm": 36,
+      "verifier": 32
+    },
+    "expected": 100,
+    "families": {
+      "A1": [
+        "A1-01",
+        "A1-02",
+        "A1-03",
+        "A1-04"
+      ],
+      "A2": [
+        "A2-01",
+        "A2-02",
+        "A2-03",
+        "A2-04"
+      ],
+      "A3": [
+        "A3-01",
+        "A3-02",
+        "A3-03",
+        "A3-04"
+      ],
+      "A4": [
+        "A4-01",
+        "A4-02",
+        "A4-03",
+        "A4-04"
+      ],
+      "A5": [
+        "A5-01",
+        "A5-02",
+        "A5-03",
+        "A5-04"
+      ],
+      "B1": [
+        "B1-01",
+        "B1-02",
+        "B1-03",
+        "B1-04"
+      ],
+      "B2": [
+        "B2-01",
+        "B2-02",
+        "B2-03",
+        "B2-04"
+      ],
+      "B3": [
+        "B3-01",
+        "B3-02",
+        "B3-03",
+        "B3-04"
+      ],
+      "B4": [
+        "B4-01",
+        "B4-02",
+        "B4-03",
+        "B4-04"
+      ],
+      "B5": [
+        "B5-01",
+        "B5-02",
+        "B5-03",
+        "B5-04"
+      ],
+      "C1": [
+        "C1-01",
+        "C1-02",
+        "C1-03",
+        "C1-04"
+      ],
+      "C2": [
+        "C2-01",
+        "C2-02",
+        "C2-03",
+        "C2-04"
+      ],
+      "C3": [
+        "C3-01",
+        "C3-02",
+        "C3-03",
+        "C3-04"
+      ],
+      "C4": [
+        "C4-01",
+        "C4-02",
+        "C4-03",
+        "C4-04"
+      ],
+      "C5": [
+        "C5-01",
+        "C5-02",
+        "C5-03",
+        "C5-04"
+      ],
+      "D1": [
+        "D1-01",
+        "D1-02",
+        "D1-03",
+        "D1-04"
+      ],
+      "D2": [
+        "D2-01",
+        "D2-02",
+        "D2-03",
+        "D2-04"
+      ],
+      "D3": [
+        "D3-01",
+        "D3-02",
+        "D3-03",
+        "D3-04"
+      ],
+      "D4": [
+        "D4-01",
+        "D4-02",
+        "D4-03",
+        "D4-04"
+      ],
+      "D5": [
+        "D5-01",
+        "D5-02",
+        "D5-03",
+        "D5-04"
+      ],
+      "E1": [
+        "E1-01",
+        "E1-02",
+        "E1-03",
+        "E1-04"
+      ],
+      "E2": [
+        "E2-01",
+        "E2-02",
+        "E2-03",
+        "E2-04"
+      ],
+      "E3": [
+        "E3-01",
+        "E3-02",
+        "E3-03",
+        "E3-04"
+      ],
+      "E4": [
+        "E4-01",
+        "E4-02",
+        "E4-03",
+        "E4-04"
+      ],
+      "E5": [
+        "E5-01",
+        "E5-02",
+        "E5-03",
+        "E5-04"
+      ]
+    },
+    "missing_ids": [],
+    "received": 100,
+    "split_counts": {
+      "dev": 20,
+      "test": 80
+    }
+  },
+  "dependency_versions": {
+    "duckdb": "2.0.1",
+    "python": "3.13.7",
+    "sqlglot": "30.35.0",
+    "z3-solver": "5.4.1.0"
+  },
+  "duplicate_screen": {
+    "method": "Existing author_checks.structural_signature for unconstrained predicates; shared column/literal context for predicates with schema CHECKs",
+    "scope": "Normalization heuristic over names, commuted operands, literal relationships and BIGINT endpoint roles; flagged task IDs require independent review of schema and boundary intent"
+  },
+  "duplicate_signatures": [],
+  "exit_code": 0,
+  "experiment_a_evidence": {
+    "accepted": false
+  },
+  "input_sha256": {
+    "experiment_a_report": null,
+    "manifest": "dbdf74076486dd20d925631e0bd1143aa8352334d60e185d51152163801e28fd",
+    "reviews": "d35e31ad95943d691e27559c36e4bfdcc7ff6f29ea75935ca48612bac64df220",
+    "seed_file": "a53c128f15f1e915d7498ada096dca76dd2377f00b8657c9b33fe7b8b0a2f1f6"
+  },
+  "issues": [],
+  "mode": "draft",
+  "production": {
+    "checks": [],
+    "missing_interfaces": [],
+    "run_status": "NOT_RUN",
+    "test_standin": false
+  },
+  "reviews": {
+    "pending_ids": [],
+    "received": 100,
+    "status_counts": {
+      "APPROVED": 100
+    },
+    "unmatched_ids": []
+  },
+  "sample_checks": [
+    {
+      "actual_rows": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "A1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A1-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A1-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A1-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A1-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A1-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A1-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          9,
+          0
+        ],
+        [
+          2,
+          9,
+          5
+        ],
+        [
+          3,
+          10,
+          0
+        ],
+        [
+          4,
+          10,
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "A2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A2-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A2-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A2-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A2-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A2-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A2-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          0,
+          40,
+          14
+        ],
+        [
+          2,
+          0,
+          40,
+          15
+        ],
+        [
+          3,
+          0,
+          41,
+          14
+        ],
+        [
+          4,
+          0,
+          41,
+          15
+        ],
+        [
+          5,
+          1,
+          40,
+          14
+        ],
+        [
+          6,
+          1,
+          40,
+          15
+        ],
+        [
+          7,
+          1,
+          41,
+          14
+        ],
+        [
+          8,
+          1,
+          41,
+          15
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "A3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A3-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A3-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A3-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A3-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A3-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A3-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          70,
+          199
+        ],
+        [
+          2,
+          70,
+          200
+        ],
+        [
+          3,
+          71,
+          199
+        ],
+        [
+          4,
+          71,
+          200
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "A4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A4-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A4-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A4-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A4-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A4-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A4-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          0,
+          9,
+          0
+        ],
+        [
+          2,
+          0,
+          9,
+          1
+        ],
+        [
+          3,
+          0,
+          10,
+          0
+        ],
+        [
+          4,
+          0,
+          10,
+          1
+        ],
+        [
+          5,
+          1,
+          9,
+          0
+        ],
+        [
+          6,
+          1,
+          9,
+          1
+        ],
+        [
+          7,
+          1,
+          10,
+          0
+        ],
+        [
+          8,
+          1,
+          10,
+          1
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "A5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A5-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A5-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A5-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A5-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "A5-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "A5-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          4,
+          21
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "B1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B1-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B1-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B1-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B1-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B1-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B1-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          12
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "B2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B2-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B2-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B2-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B2-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B2-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B2-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          4,
+          15
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "B3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B3-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B3-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B3-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B3-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B3-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B3-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "B4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B4-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B4-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B4-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B4-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B4-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B4-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          -9223372036854775808
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          9223372036854775806
+        ],
+        [
+          5,
+          9223372036854775807
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "B5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B5-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B5-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B5-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B5-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "B5-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "B5-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          6,
+          21
+        ],
+        [
+          7,
+          25
+        ],
+        [
+          8,
+          26
+        ],
+        [
+          9,
+          39
+        ],
+        [
+          10,
+          40
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "C1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          10
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          10
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C1-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C1-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C1-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C1-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C1-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C1-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "C2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C2-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C2-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C2-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C2-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C2-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C2-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "C3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C3-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C3-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C3-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C3-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C3-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C3-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          10
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "C4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C4-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C4-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C4-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C4-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C4-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C4-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "C5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          10
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          10
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C5-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C5-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C5-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C5-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "C5-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "C5-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "D1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D1-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D1-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D1-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D1-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D1-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D1-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          11
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "D2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D2-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D2-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D2-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D2-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D2-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D2-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "D3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D3-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D3-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          -6
+        ],
+        [
+          -5
+        ],
+        [
+          -4
+        ],
+        [
+          -3
+        ],
+        [
+          -4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D3-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          -6
+        ],
+        [
+          -5
+        ],
+        [
+          -4
+        ],
+        [
+          -3
+        ],
+        [
+          -4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D3-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D3-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D3-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          2,
+          4,
+          1
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "D4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D4-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D4-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          1
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D4-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          1
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D4-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D4-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D4-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "D5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D5-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D5-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D5-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D5-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "D5-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "D5-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          0,
+          500
+        ],
+        [
+          2,
+          0,
+          501
+        ],
+        [
+          3,
+          4,
+          700
+        ],
+        [
+          4,
+          3,
+          499
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "E1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E1-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E1-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E1-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E1-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E1-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E1-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E1-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          9,
+          9
+        ],
+        [
+          2,
+          9,
+          10
+        ],
+        [
+          3,
+          10,
+          10
+        ],
+        [
+          4,
+          10,
+          12
+        ],
+        [
+          5,
+          11,
+          12
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "E2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E2-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E2-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E2-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E2-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E2-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E2-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E2-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          49,
+          49
+        ],
+        [
+          2,
+          50,
+          50
+        ],
+        [
+          3,
+          51,
+          51
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "E3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E3-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E3-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E3-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          8,
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E3-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          8,
+          8
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E3-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E3-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E3-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          4,
+          30
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "E4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E4-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          9
+        ],
+        [
+          14
+        ],
+        [
+          14
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E4-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          9
+        ],
+        [
+          14
+        ],
+        [
+          14
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E4-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E4-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E4-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E4-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E4-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          10
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          -5
+        ],
+        [
+          5,
+          3,
+          -1
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "seed_rows",
+      "task_id": "E5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E5-01",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E5-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E5-02",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E5-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E5-03",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "original_sql",
+      "task_id": "E5-04",
+      "unexpected": []
+    },
+    {
+      "actual_rows": [
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "error": null,
+      "missing": [],
+      "passed": true,
+      "source": "reference_sql",
+      "task_id": "E5-04",
+      "unexpected": []
+    }
+  ],
+  "seed_checks": [
+    {
+      "passed": true,
+      "task_id": "A1-01"
+    },
+    {
+      "passed": true,
+      "task_id": "A2-01"
+    },
+    {
+      "passed": true,
+      "task_id": "A3-01"
+    },
+    {
+      "passed": true,
+      "task_id": "A4-01"
+    },
+    {
+      "passed": true,
+      "task_id": "A5-01"
+    },
+    {
+      "passed": true,
+      "task_id": "B1-01"
+    },
+    {
+      "passed": true,
+      "task_id": "B2-01"
+    },
+    {
+      "passed": true,
+      "task_id": "B3-01"
+    },
+    {
+      "passed": true,
+      "task_id": "B4-01"
+    },
+    {
+      "passed": true,
+      "task_id": "B5-01"
+    },
+    {
+      "passed": true,
+      "task_id": "C1-01"
+    },
+    {
+      "passed": true,
+      "task_id": "C2-01"
+    },
+    {
+      "passed": true,
+      "task_id": "C3-01"
+    },
+    {
+      "passed": true,
+      "task_id": "C4-01"
+    },
+    {
+      "passed": true,
+      "task_id": "C5-01"
+    },
+    {
+      "passed": true,
+      "task_id": "D1-01"
+    },
+    {
+      "passed": true,
+      "task_id": "D2-01"
+    },
+    {
+      "passed": true,
+      "task_id": "D3-01"
+    },
+    {
+      "passed": true,
+      "task_id": "D4-01"
+    },
+    {
+      "passed": true,
+      "task_id": "D5-01"
+    },
+    {
+      "passed": true,
+      "task_id": "E1-01"
+    },
+    {
+      "passed": true,
+      "task_id": "E2-01"
+    },
+    {
+      "passed": true,
+      "task_id": "E3-01"
+    },
+    {
+      "passed": true,
+      "task_id": "E4-01"
+    },
+    {
+      "passed": true,
+      "task_id": "E5-01"
+    }
+  ],
+  "status": "DRAFT",
+  "timeout_ms": 5000
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "E4-01",
+  "family": "E4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE orders ( row_id BIGINT NOT NULL, status_code BIGINT NOT NULL, CHECK (status_code = 10 OR status_code = 20 OR status_code = 30) )",
+  "original_sql": "SELECT row_id FROM orders WHERE status_code = 10 OR status_code = 30",
+  "reference_sql": "SELECT row_id FROM orders WHERE status_code != 20",
+  "sample_rows": [
+    {"row_id": 1, "status_code": 10},
+    {"row_id": 2, "status_code": 20},
+    {"row_id": 3, "status_code": 30},
+    {"row_id": 4, "status_code": 30}
+  ],
+  "expected_rows": [[1], [3], [4]],
+  "derivation": "The CHECK allows exactly 10, 20, and 30. Excluding 20 keeps the rows with the other two codes.",
+  "source": "E4 seed in data/SQL_Predicate_Family_Examples.sql. Jarke, External Semantic Query Simplification (1984), Section 2, explains how restricting legal values can simplify equivalent predicates (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Returning TRUE also keeps row 2. Keeping only status_code < 20 loses the two rows with status 30."
+}

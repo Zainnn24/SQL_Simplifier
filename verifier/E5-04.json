@@ -1,0 +1,19 @@
+{
+  "task_id": "E5-04",
+  "family": "E5",
+  "split": "test",
+  "schema_sql": "CREATE TABLE account_charges (row_id BIGINT NOT NULL, charge_cents BIGINT NOT NULL, review_level BIGINT NOT NULL, account_open BIGINT NOT NULL, manual_hold BIGINT NOT NULL, CHECK (review_level >= 3 OR charge_cents <= 500))",
+  "original_sql": "SELECT row_id FROM account_charges WHERE (charge_cents > 500 AND review_level >= 3 AND account_open = 1) OR manual_hold = 1",
+  "reference_sql": "SELECT row_id FROM account_charges WHERE (charge_cents > 500 AND account_open = 1) OR manual_hold = 1",
+  "sample_rows": [
+    {"row_id": 1, "charge_cents": 500, "review_level": 0, "account_open": 1, "manual_hold": 0},
+    {"row_id": 2, "charge_cents": 501, "review_level": 3, "account_open": 1, "manual_hold": 0},
+    {"row_id": 3, "charge_cents": 700, "review_level": 3, "account_open": 0, "manual_hold": 0},
+    {"row_id": 4, "charge_cents": 500, "review_level": 0, "account_open": 0, "manual_hold": 1},
+    {"row_id": 5, "charge_cents": 501, "review_level": 3, "account_open": 0, "manual_hold": 1}
+  ],
+  "expected_rows": [[2], [4], [5]],
+  "derivation": "A charge over 500 implies review level at least 3 under the CHECK. The account condition still applies to that branch, and a manual hold independently keeps a row.",
+  "source": "Team-authored variant of E5-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Dropping account_open adds row 3. Dropping the manual hold branch loses rows 4 and 5. Using charge_cents >= 500 adds row 1."
+}

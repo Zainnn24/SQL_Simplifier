@@ -161,12 +161,14 @@
   "duplicate_signatures": [],
   "exit_code": 2,
   "experiment_a_evidence": {
-    "accepted": false
+    "accepted": true,
+    "sha256": "a9e5f6bc6f752616949a25d681ca4099b9f085c90f38f49ae1a88d06a193a0a7",
+    "verifier_fingerprint": "5d729a3e5a946607482ecb4219962b2525153261bffaecc025b2f2383cb29c92"
   },
   "input_sha256": {
-    "experiment_a_report": "00644df3ebfc21242efcd15be16abe02e901ddc91de97d3960a0e354d495d7ba",
+    "experiment_a_report": "a9e5f6bc6f752616949a25d681ca4099b9f085c90f38f49ae1a88d06a193a0a7",
     "manifest": "d0855520fb49d9270fa92d2b388afdd1b43a3a038d0786604d740b4de4fcb89d",
-    "reviews": "6e2cca7741b87093af1bf9c607bf1f78f03760c09db189a0bb93a083e22c9678",
+    "reviews": "8ec47a75f3927c755273dcfb5d585272d8938de5f25defd66cf94551a9d7218e",
     "seed_file": "a53c128f15f1e915d7498ada096dca76dd2377f00b8657c9b33fe7b8b0a2f1f6"
   },
   "issues": [
@@ -244,107 +246,541 @@
         "E5-04"
       ],
       "severity": "blocker"
-    },
-    {
-      "code": "PENDING_REVIEWS",
-      "message": "Every formal benchmark task needs an independent APPROVED review with notes",
-      "severity": "blocker",
-      "task_ids": [
-        "B3-01",
-        "B3-02",
-        "B3-03",
-        "B3-04",
-        "B4-01",
-        "B4-02",
-        "B4-03",
-        "B4-04",
-        "B5-01",
-        "B5-02",
-        "B5-03",
-        "B5-04",
-        "C1-01",
-        "C1-02",
-        "C1-03",
-        "C1-04",
-        "C2-01",
-        "C2-02",
-        "C2-03",
-        "C2-04",
-        "C3-01",
-        "C3-02",
-        "C3-03",
-        "C3-04",
-        "C4-01",
-        "C4-02",
-        "C4-03",
-        "C4-04",
-        "C5-01",
-        "C5-02",
-        "C5-03",
-        "C5-04"
-      ]
-    },
-    {
-      "code": "PRODUCTION_UNAVAILABLE",
-      "message": "Production verifier is missing required interfaces: validate_input (must be callable), verify (must be callable), encode_query (must be callable), InputError (must be a ValueError subclass)",
-      "severity": "blocker"
-    },
-    {
-      "code": "EXPERIMENT_A_EVIDENCE",
-      "message": "Current successful Experiment A evidence is required independently of API availability: Experiment A must be an actual successful production run, not an offline/test report",
-      "severity": "blocker"
     }
   ],
   "mode": "formal",
   "production": {
-    "checks": [],
-    "missing_interfaces": [
-      "validate_input",
-      "verify",
-      "encode_query",
-      "InputError"
+    "checks": [
+      {
+        "result": {
+          "candidate_nodes": 3,
+          "diagnostic": null,
+          "original_nodes": 7,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B3-01",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 7,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 3,
+          "diagnostic": null,
+          "original_nodes": 8,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B3-02",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 8,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 11,
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B3-03",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 7,
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B3-04",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 3,
+          "diagnostic": null,
+          "original_nodes": 7,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B4-01",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 7,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 3,
+          "diagnostic": null,
+          "original_nodes": 7,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B4-02",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 7,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 7,
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B4-03",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 7,
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B4-04",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 1,
+          "diagnostic": null,
+          "original_nodes": 3,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B5-01",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 3,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 1,
+          "diagnostic": null,
+          "original_nodes": 3,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B5-02",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 3,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 1,
+          "diagnostic": null,
+          "original_nodes": 3,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B5-03",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 3,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 3,
+          "diagnostic": null,
+          "original_nodes": 7,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "B5-04",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 7,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 11,
+          "diagnostic": null,
+          "original_nodes": 19,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C1-01",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 19,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 7,
+          "diagnostic": null,
+          "original_nodes": 23,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C1-02",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 23,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 15,
+          "diagnostic": null,
+          "original_nodes": 23,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C1-03",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 23,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 15,
+          "diagnostic": null,
+          "original_nodes": 23,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C1-04",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 23,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 7,
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C2-01",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 7,
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C2-02",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 11,
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C2-03",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 8,
+          "diagnostic": null,
+          "original_nodes": 12,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C2-04",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 12,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 3,
+          "diagnostic": null,
+          "original_nodes": 7,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C3-01",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 7,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 3,
+          "diagnostic": null,
+          "original_nodes": 8,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C3-02",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 8,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 7,
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C3-03",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 11,
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C3-04",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 3,
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C4-01",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 11,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 7,
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C4-02",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 15,
+          "diagnostic": null,
+          "original_nodes": 23,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C4-03",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 23,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 7,
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C4-04",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 15,
+          "diagnostic": null,
+          "original_nodes": 19,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C5-01",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 19,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 15,
+          "diagnostic": null,
+          "original_nodes": 23,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C5-02",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 23,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 23,
+          "diagnostic": null,
+          "original_nodes": 27,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C5-03",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 27,
+          "status": "READY"
+        }
+      },
+      {
+        "result": {
+          "candidate_nodes": 11,
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "EQUIVALENT",
+          "witness": null
+        },
+        "task_id": "C5-04",
+        "validation": {
+          "diagnostic": null,
+          "original_nodes": 15,
+          "status": "READY"
+        }
+      }
     ],
-    "run_status": "NOT_RUN",
+    "missing_interfaces": [],
+    "provenance": {
+      "diagnostic": null,
+      "exports": {
+        "InputError": {
+          "file": "verifier/contracts.py",
+          "module": "verifier.contracts",
+          "qualname": "InputError"
+        },
+        "encode_query": {
+          "file": "verifier/encoding.py",
+          "module": "verifier.encoding",
+          "qualname": "encode_query"
+        },
+        "validate_input": {
+          "file": "verifier/checking.py",
+          "module": "verifier.checking",
+          "qualname": "validate_input"
+        },
+        "verify": {
+          "file": "verifier/checking.py",
+          "module": "verifier.checking",
+          "qualname": "verify"
+        }
+      },
+      "files": {
+        "verifier/__init__.py": "72df8520b5f7196e09d4f8ba928bca21021d5a7a9988e97fb7c6fc7f31f09745",
+        "verifier/_replay.py": "1bcd9c20e4344d2f035fcc950204e060805a91d5116b814b845aca277e0d078d",
+        "verifier/checking.py": "5126da0391a210efdeaa53f8b4d34f90a8d61bcad322249d4d8af2248aa4cf8f",
+        "verifier/contracts.py": "6ed7c50ee507c5cc125689f528a2a1f0fb95e830e54f112f10bbf5fd975ceac8",
+        "verifier/encoding.py": "1bd261941eaae53b7782537f5ff992cc5f5eabd87d5cb150fd99f70d3a0710d6",
+        "verifier/tests/__init__.py": "c8ed3573a5043bf5608ad847d1f7bedb2ed187d132b3a86918d35cd25059a6f4",
+        "verifier/tests/test_checking.py": "cacb383f3b67a7ee1a43c872fbc9e6554c9cc05fae701c1f448a5a8ffc7db08f",
+        "verifier/tests/test_schema.py": "5e304c30acb360fea3c8b7834149b866e27eff34ee23447dd67edcd1c9929fb1",
+        "verifier/tests/test_select.py": "b2655cb2880066d4c51892d301313bbb478f0cfad4e68aa6f552e130e61e6939",
+        "verifier/tests/test_verify.py": "4654b4b69adb38c3eb61c7ab3178e4773bbbe8d55831326fc65596ab88c2a595"
+      },
+      "fingerprint": "5d729a3e5a946607482ecb4219962b2525153261bffaecc025b2f2383cb29c92",
+      "module": "verifier",
+      "verified": true
+    },
+    "run_status": "COMPLETED",
     "test_standin": false
   },
   "reviews": {
-    "pending_ids": [
-      "B3-01",
-      "B3-02",
-      "B3-03",
-      "B3-04",
-      "B4-01",
-      "B4-02",
-      "B4-03",
-      "B4-04",
-      "B5-01",
-      "B5-02",
-      "B5-03",
-      "B5-04",
-      "C1-01",
-      "C1-02",
-      "C1-03",
-      "C1-04",
-      "C2-01",
-      "C2-02",
-      "C2-03",
-      "C2-04",
-      "C3-01",
-      "C3-02",
-      "C3-03",
-      "C3-04",
-      "C4-01",
-      "C4-02",
-      "C4-03",
-      "C4-04",
-      "C5-01",
-      "C5-02",
-      "C5-03",
-      "C5-04"
-    ],
+    "pending_ids": [],
     "received": 32,
     "status_counts": {
-      "PENDING": 32
+      "APPROVED": 32
     },
     "unmatched_ids": []
   },

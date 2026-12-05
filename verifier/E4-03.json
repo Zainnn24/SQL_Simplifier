@@ -1,0 +1,19 @@
+{
+  "task_id": "E4-03",
+  "family": "E4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE routing_codes (row_id BIGINT NOT NULL, route_code BIGINT NOT NULL, CHECK (route_code = -4 OR route_code = -3 OR route_code = 0 OR route_code = 3 OR route_code = 4))",
+  "original_sql": "SELECT row_id FROM routing_codes WHERE (route_code >= -4 AND route_code <= -3) OR (route_code >= 3 AND route_code <= 4)",
+  "reference_sql": "SELECT row_id FROM routing_codes WHERE route_code != 0",
+  "sample_rows": [
+    {"row_id": 1, "route_code": -4},
+    {"row_id": 2, "route_code": -3},
+    {"row_id": 3, "route_code": 0},
+    {"row_id": 4, "route_code": 3},
+    {"row_id": 5, "route_code": 4}
+  ],
+  "expected_rows": [[1], [2], [4], [5]],
+  "derivation": "The two intervals cover four of the five legal codes. The only legal code outside both intervals is 0.",
+  "source": "Team-authored variant of E4-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke, External Semantic Query Simplification (1984), Section 2, explains how restricting legal values can simplify equivalent predicates (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Merging the intervals into one range accepts row 3, which has code 0. Dropping either interval loses rows belonging to that side."
+}
