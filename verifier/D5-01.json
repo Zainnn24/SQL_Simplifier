@@ -1,0 +1,18 @@
+{
+  "task_id": "D5-01",
+  "family": "D5",
+  "split": "test",
+  "schema_sql": "CREATE TABLE milestones ( row_id BIGINT NOT NULL, opened_day BIGINT NOT NULL, reviewed_day BIGINT NOT NULL, closed_day BIGINT NOT NULL, urgent BIGINT NOT NULL )",
+  "original_sql": "SELECT row_id FROM milestones WHERE (opened_day <= reviewed_day AND reviewed_day < closed_day AND closed_day <= opened_day) OR urgent = 1",
+  "reference_sql": "SELECT row_id FROM milestones WHERE urgent = 1",
+  "sample_rows": [
+    {"row_id": 1, "opened_day": 1, "reviewed_day": 1, "closed_day": 1, "urgent": 0},
+    {"row_id": 2, "opened_day": 1, "reviewed_day": 2, "closed_day": 3, "urgent": 0},
+    {"row_id": 3, "opened_day": 3, "reviewed_day": 2, "closed_day": 1, "urgent": 1},
+    {"row_id": 4, "opened_day": 4, "reviewed_day": 4, "closed_day": 4, "urgent": 1}
+  ],
+  "expected_rows": [[3], [4]],
+  "derivation": "The cycle and its strict comparison imply opened_day < opened_day. The urgent branch remains sufficient.",
+  "source": "D5 seed in data/SQL_Predicate_Family_Examples.sql. Jarke and Koch, Query Optimization in Database Systems (1984), Section 3.2, discusses transitivity in predicate simplification (https://www.csd.uoc.gr/~hy460/pdf/computersurveys84.pdf#page=13). Jarke, External Semantic Query Simplification (1984), Section 4.2 and Figure 8, shows how a strict inequality cycle creates a contradiction (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=19). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Weakening reviewed_day < closed_day to <= admits row 1. Returning FALSE loses both urgent rows."
+}

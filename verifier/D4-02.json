@@ -1,0 +1,19 @@
+{
+  "task_id": "D4-02",
+  "family": "D4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE route_scans (row_id BIGINT NOT NULL, source_zone BIGINT NOT NULL, hub_zone BIGINT NOT NULL, destination_zone BIGINT NOT NULL, verified BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM route_scans WHERE (source_zone = hub_zone AND hub_zone = destination_zone AND source_zone = 8 AND destination_zone = 9) OR verified > 0",
+  "reference_sql": "SELECT row_id FROM route_scans WHERE verified > 0",
+  "sample_rows": [
+    {"row_id": 1, "source_zone": 8, "hub_zone": 8, "destination_zone": 9, "verified": 0},
+    {"row_id": 2, "source_zone": 8, "hub_zone": 9, "destination_zone": 9, "verified": 0},
+    {"row_id": 3, "source_zone": 8, "hub_zone": 8, "destination_zone": 8, "verified": 0},
+    {"row_id": 4, "source_zone": 9, "hub_zone": 9, "destination_zone": 9, "verified": 1},
+    {"row_id": 5, "source_zone": 8, "hub_zone": 9, "destination_zone": 9, "verified": 1}
+  ],
+  "expected_rows": [[4], [5]],
+  "derivation": "The two equalities force the source and destination zones to agree. They cannot then be 8 and 9 respectively, so only the verified branch survives.",
+  "source": "Team-authored variant of D4-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Apache Calcite's RexProgramTest.testSimplifyFilter tests that equated columns assigned unequal constants yield FALSE (https://github.com/apache/calcite/blob/57ad4ffb1ed9b86d18fcfd7627fdf5c4227bc172/core/src/test/java/org/apache/calcite/rex/RexProgramTest.java#L1111-L1113). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Omitting the hub-to-destination equality adds row 1. Omitting the source-to-hub equality adds row 2."
+}

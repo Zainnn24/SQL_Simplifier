@@ -1,0 +1,18 @@
+{
+  "task_id": "D5-03",
+  "family": "D5",
+  "split": "test",
+  "schema_sql": "CREATE TABLE sort_timelines (row_id BIGINT NOT NULL, first_scan BIGINT NOT NULL, check_scan BIGINT NOT NULL, sort_scan BIGINT NOT NULL, final_scan BIGINT NOT NULL, reroute BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM sort_timelines WHERE (first_scan <= check_scan AND check_scan <= sort_scan AND sort_scan < final_scan AND final_scan <= first_scan) OR reroute = 1",
+  "reference_sql": "SELECT row_id FROM sort_timelines WHERE reroute = 1",
+  "sample_rows": [
+    {"row_id": 1, "first_scan": 6, "check_scan": 6, "sort_scan": 6, "final_scan": 6, "reroute": 0},
+    {"row_id": 2, "first_scan": 4, "check_scan": 4, "sort_scan": 5, "final_scan": 6, "reroute": 0},
+    {"row_id": 3, "first_scan": 7, "check_scan": 6, "sort_scan": 5, "final_scan": 4, "reroute": 1},
+    {"row_id": 4, "first_scan": 2, "check_scan": 2, "sort_scan": 2, "final_scan": 2, "reroute": 1}
+  ],
+  "expected_rows": [[3], [4]],
+  "derivation": "The strict edge makes first_scan < final_scan through the four-column chain, contradicting final_scan <= first_scan. The reroute branch still applies.",
+  "source": "Team-authored variant of D5-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke and Koch, Query Optimization in Database Systems (1984), Section 3.2, discusses transitivity in predicate simplification (https://www.csd.uoc.gr/~hy460/pdf/computersurveys84.pdf#page=13). Jarke, External Semantic Query Simplification (1984), Section 4.2 and Figure 8, shows how a strict inequality cycle creates a contradiction (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=19). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Weakening the strict edge adds row 1. Dropping the closing comparison adds row 2."
+}

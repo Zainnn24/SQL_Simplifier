@@ -1,0 +1,19 @@
+{
+  "task_id": "E5-01",
+  "family": "E5",
+  "split": "test",
+  "schema_sql": "CREATE TABLE entries ( row_id BIGINT NOT NULL, entry_kind BIGINT NOT NULL, amount_cents BIGINT NOT NULL, CHECK (entry_kind != 1 OR amount_cents >= 0) )",
+  "original_sql": "SELECT row_id FROM entries WHERE entry_kind != 1 AND amount_cents < 0",
+  "reference_sql": "SELECT row_id FROM entries WHERE amount_cents < 0",
+  "sample_rows": [
+    {"row_id": 1, "entry_kind": 1, "amount_cents": 0},
+    {"row_id": 2, "entry_kind": 1, "amount_cents": 10},
+    {"row_id": 3, "entry_kind": 2, "amount_cents": 0},
+    {"row_id": 4, "entry_kind": 2, "amount_cents": -5},
+    {"row_id": 5, "entry_kind": 3, "amount_cents": -1}
+  ],
+  "expected_rows": [[4], [5]],
+  "derivation": "A negative amount makes amount_cents >= 0 false in the CHECK. Every legal negative entry must therefore have a kind other than 1.",
+  "source": "E5 seed in data/SQL_Predicate_Family_Examples.sql. Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Using amount_cents <= 0 includes rows 1 and 3 with zero amounts."
+}

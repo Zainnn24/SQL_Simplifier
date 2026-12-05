@@ -1,0 +1,18 @@
+{
+  "task_id": "D4-01",
+  "family": "D4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE parcels ( row_id BIGINT NOT NULL, sent_zone BIGINT NOT NULL, received_zone BIGINT NOT NULL, express_flag BIGINT NOT NULL )",
+  "original_sql": "SELECT row_id FROM parcels WHERE (sent_zone = received_zone AND sent_zone = 2 AND received_zone = 4) OR express_flag = 1",
+  "reference_sql": "SELECT row_id FROM parcels WHERE express_flag = 1",
+  "sample_rows": [
+    {"row_id": 1, "sent_zone": 2, "received_zone": 4, "express_flag": 0},
+    {"row_id": 2, "sent_zone": 2, "received_zone": 2, "express_flag": 0},
+    {"row_id": 3, "sent_zone": 4, "received_zone": 4, "express_flag": 1},
+    {"row_id": 4, "sent_zone": 2, "received_zone": 4, "express_flag": 1}
+  ],
+  "expected_rows": [[3], [4]],
+  "derivation": "The two zones cannot be equal while one is 2 and the other is 4. The express branch remains sufficient.",
+  "source": "D4 seed in data/SQL_Predicate_Family_Examples.sql, adapted from the Calcite filter test with an added express branch. Apache Calcite's RexProgramTest.testSimplifyFilter tests that equated columns assigned unequal constants yield FALSE (https://github.com/apache/calcite/blob/57ad4ffb1ed9b86d18fcfd7627fdf5c4227bc172/core/src/test/java/org/apache/calcite/rex/RexProgramTest.java#L1111-L1113). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Dropping the column equality admits row 1. Returning FALSE loses the express parcels in rows 3 and 4."
+}

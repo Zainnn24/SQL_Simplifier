@@ -1,0 +1,19 @@
+{
+  "task_id": "D4-04",
+  "family": "D4",
+  "split": "test",
+  "schema_sql": "CREATE TABLE transfer_orders (row_id BIGINT NOT NULL, from_bucket BIGINT NOT NULL, to_bucket BIGINT NOT NULL, enabled BIGINT NOT NULL, priority BIGINT NOT NULL)",
+  "original_sql": "SELECT row_id FROM transfer_orders WHERE enabled = 1 AND ((from_bucket = to_bucket AND from_bucket = -3 AND to_bucket = -1) OR priority >= 5)",
+  "reference_sql": "SELECT row_id FROM transfer_orders WHERE enabled = 1 AND priority >= 5",
+  "sample_rows": [
+    {"row_id": 1, "from_bucket": -3, "to_bucket": -3, "enabled": 0, "priority": 7},
+    {"row_id": 2, "from_bucket": -3, "to_bucket": -1, "enabled": 1, "priority": 4},
+    {"row_id": 3, "from_bucket": -3, "to_bucket": -1, "enabled": 1, "priority": 5},
+    {"row_id": 4, "from_bucket": -1, "to_bucket": -1, "enabled": 1, "priority": 6},
+    {"row_id": 5, "from_bucket": -3, "to_bucket": -3, "enabled": 1, "priority": 4}
+  ],
+  "expected_rows": [[3], [4]],
+  "derivation": "A single bucket cannot be both -3 and -1 under the column equality. Removing that impossible branch leaves the priority filter inside the enabled guard.",
+  "source": "Team-authored variant of D4-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Apache Calcite's RexProgramTest.testSimplifyFilter tests that equated columns assigned unequal constants yield FALSE (https://github.com/apache/calcite/blob/57ad4ffb1ed9b86d18fcfd7627fdf5c4227bc172/core/src/test/java/org/apache/calcite/rex/RexProgramTest.java#L1111-L1113). Brass and Goldberg, Semantic Errors in SQL Queries, Section 2.4, Error 8, discusses inconsistent and implied SQL subconditions (https://dbs.informatik.uni-halle.de/sqllint/qsic04.pdf#page=3)",
+  "error_exposed": "Removing the enabled guard adds row 1. Ignoring the conflicting equality adds row 2. Making priority strict loses row 3."
+}

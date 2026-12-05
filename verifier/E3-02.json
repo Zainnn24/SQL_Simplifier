@@ -1,0 +1,18 @@
+{
+  "task_id": "E3-02",
+  "family": "E3",
+  "split": "test",
+  "schema_sql": "CREATE TABLE audit_readings (row_id BIGINT NOT NULL, measured_value BIGINT NOT NULL, posted_value BIGINT NOT NULL, audited BIGINT NOT NULL, CHECK (measured_value = posted_value))",
+  "original_sql": "SELECT row_id FROM audit_readings WHERE (measured_value > -7 OR posted_value = -7) AND audited = 1",
+  "reference_sql": "SELECT row_id FROM audit_readings WHERE measured_value >= -7 AND audited = 1",
+  "sample_rows": [
+    {"row_id": 1, "measured_value": -8, "posted_value": -8, "audited": 1},
+    {"row_id": 2, "measured_value": -7, "posted_value": -7, "audited": 1},
+    {"row_id": 3, "measured_value": -6, "posted_value": -6, "audited": 1},
+    {"row_id": 4, "measured_value": -7, "posted_value": -7, "audited": 0}
+  ],
+  "expected_rows": [[2], [3]],
+  "derivation": "The posted value equals the measured value under the CHECK. Combining equality at -7 with the strict lower bound yields an inclusive lower bound. The audit guard still applies.",
+  "source": "Team-authored variant of E3-01 from data/SQL_Predicate_Family_Examples.sql, following verifier/01_SQL_Verifier_Plan.md (D4). Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Section 4.2 also discusses identifying equal variables for substitution (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=19)",
+  "error_exposed": "Using measured_value > -7 loses row 2. Removing the audit guard accepts row 4."
+}

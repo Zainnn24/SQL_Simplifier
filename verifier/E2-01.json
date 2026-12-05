@@ -1,0 +1,19 @@
+{
+  "task_id": "E2-01",
+  "family": "E2",
+  "split": "dev",
+  "schema_sql": "CREATE TABLE jobs (row_id BIGINT NOT NULL, start_day BIGINT NOT NULL, end_day BIGINT NOT NULL, CHECK (start_day <= end_day))",
+  "original_sql": "SELECT row_id FROM jobs WHERE start_day >= 10 AND end_day >= 10",
+  "reference_sql": "SELECT row_id FROM jobs WHERE start_day >= 10",
+  "sample_rows": [
+    {"row_id": 1, "start_day": 9, "end_day": 9},
+    {"row_id": 2, "start_day": 9, "end_day": 10},
+    {"row_id": 3, "start_day": 10, "end_day": 10},
+    {"row_id": 4, "start_day": 10, "end_day": 12},
+    {"row_id": 5, "start_day": 11, "end_day": 12}
+  ],
+  "expected_rows": [[3], [4], [5]],
+  "derivation": "The ordering CHECK gives end_day >= start_day. Every job starting on or after day 10 therefore ends on or after day 10.",
+  "source": "data/SQL_Predicate_Family_Examples.sql, E2. Jobs example from the project proposal. Jarke, External Semantic Query Simplification (1984), Section 2, explains how integrity constraints justify removing redundant predicate terms (https://archive.nyu.edu/bitstream/2451/14565/1/IS-84-51.pdf#page=6). Jarke and Koch, Query Optimization in Database Systems (1984), Section 3.2, discusses transitivity in predicate simplification (https://www.csd.uoc.gr/~hy460/pdf/computersurveys84.pdf#page=13)",
+  "error_exposed": "Keeping only end_day >= 10 incorrectly selects row 2, which starts on day 9 and ends on day 10."
+}
